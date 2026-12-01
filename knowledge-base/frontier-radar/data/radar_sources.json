@@ -1,0 +1,175 @@
+[
+  {
+    "id": "arxiv_cs.AI",
+    "name": "arXiv cs.AI",
+    "source_type": "paper",
+    "track": "通用人工智能",
+    "endpoint": "https://rss.arxiv.org/rss/cs.AI",
+    "format": "xml"
+  },
+  {
+    "id": "arxiv_cs.LG",
+    "name": "arXiv cs.LG",
+    "source_type": "paper",
+    "track": "机器学习",
+    "endpoint": "https://rss.arxiv.org/rss/cs.LG",
+    "format": "xml"
+  },
+  {
+    "id": "arxiv_cs.CL",
+    "name": "arXiv cs.CL",
+    "source_type": "paper",
+    "track": "语言与大模型",
+    "endpoint": "https://rss.arxiv.org/rss/cs.CL",
+    "format": "xml"
+  },
+  {
+    "id": "arxiv_cs.CV",
+    "name": "arXiv cs.CV",
+    "source_type": "paper",
+    "track": "视觉与多模态",
+    "endpoint": "https://rss.arxiv.org/rss/cs.CV",
+    "format": "xml"
+  },
+  {
+    "id": "arxiv_cs.RO",
+    "name": "arXiv cs.RO",
+    "source_type": "paper",
+    "track": "具身智能",
+    "endpoint": "https://rss.arxiv.org/rss/cs.RO",
+    "format": "xml"
+  },
+  {
+    "id": "arxiv_cs.MA",
+    "name": "arXiv cs.MA",
+    "source_type": "paper",
+    "track": "多智能体",
+    "endpoint": "https://rss.arxiv.org/rss/cs.MA",
+    "format": "xml"
+  },
+  {
+    "id": "arxiv_cs.SD",
+    "name": "arXiv cs.SD",
+    "source_type": "paper",
+    "track": "语音与音频",
+    "endpoint": "https://rss.arxiv.org/rss/cs.SD",
+    "format": "xml"
+  },
+  {
+    "id": "arxiv_stat.ML",
+    "name": "arXiv stat.ML",
+    "source_type": "paper",
+    "track": "统计学习",
+    "endpoint": "https://rss.arxiv.org/rss/stat.ML",
+    "format": "xml"
+  },
+  {
+    "id": "openai_news",
+    "name": "OpenAI News",
+    "source_type": "company_release",
+    "track": "基础模型与产品",
+    "endpoint": "https://openai.com/news/rss.xml",
+    "format": "xml"
+  },
+  {
+    "id": "deepmind_blog",
+    "name": "Google DeepMind Blog",
+    "source_type": "company_release",
+    "track": "基础模型与科学智能",
+    "endpoint": "https://deepmind.google/blog/rss.xml",
+    "format": "xml"
+  },
+  {
+    "id": "meta_ml",
+    "name": "Meta Engineering 机器学习",
+    "source_type": "company_release",
+    "track": "工业应用与系统工程",
+    "endpoint": "https://engineering.fb.com/category/ml-applications/feed/",
+    "format": "xml"
+  },
+  {
+    "id": "google_ai",
+    "name": "Google AI Blog",
+    "source_type": "company_release",
+    "track": "产品与 AI 治理",
+    "endpoint": "https://blog.google/technology/ai/rss/",
+    "format": "xml"
+  },
+  {
+    "id": "hf_blog",
+    "name": "Hugging Face Blog",
+    "source_type": "company_release",
+    "track": "开源模型与工具",
+    "endpoint": "https://huggingface.co/blog/feed.xml",
+    "format": "xml"
+  },
+  {
+    "id": "metr",
+    "name": "METR Research",
+    "source_type": "independent_eval",
+    "track": "评测与真实使用",
+    "endpoint": "https://metr.org/feed.xml",
+    "format": "xml"
+  },
+  {
+    "id": "repo_vllm",
+    "name": "vLLM Releases",
+    "source_type": "company_release",
+    "track": "推理系统",
+    "endpoint": "https://github.com/vllm-project/vllm/releases.atom",
+    "format": "xml"
+  },
+  {
+    "id": "repo_transformers",
+    "name": "Transformers Releases",
+    "source_type": "company_release",
+    "track": "开源模型与工具",
+    "endpoint": "https://github.com/huggingface/transformers/releases.atom",
+    "format": "xml"
+  },
+  {
+    "id": "repo_codex",
+    "name": "OpenAI Codex Releases",
+    "source_type": "company_release",
+    "track": "智能体运行工程",
+    "endpoint": "https://github.com/openai/codex/releases.atom",
+    "format": "xml"
+  },
+  {
+    "id": "repo_claude_code",
+    "name": "Claude Code Releases",
+    "source_type": "company_release",
+    "track": "智能体运行工程",
+    "endpoint": "https://github.com/anthropics/claude-code/releases.atom",
+    "format": "xml"
+  },
+  {
+    "id": "willison_blog",
+    "name": "Simon Willison 技术博客",
+    "source_type": "practitioner_post",
+    "track": "研究者工程笔记",
+    "endpoint": "https://simonwillison.net/atom/everything/",
+    "format": "xml"
+  },
+  {
+    "id": "anthropic_sitemap",
+    "name": "Anthropic 新闻、研究与工程目录",
+    "source_type": "company_release",
+    "track": "模型与智能体工程",
+    "endpoint": "https://www.anthropic.com/sitemap.xml",
+    "format": "sitemap",
+    "path_prefixes": [
+      "/news/",
+      "/engineering/",
+      "/research/"
+    ]
+  },
+  {
+    "id": "willison_social",
+    "name": "Simon Willison Bluesky 原帖",
+    "source_type": "practitioner_post",
+    "track": "研究者公开线索",
+    "endpoint": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=simonwillison.net&limit=30",
+    "format": "bluesky"
+  }
+]
