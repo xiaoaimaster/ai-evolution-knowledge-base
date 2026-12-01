@@ -1,0 +1,44 @@
+{
+  "decisions": [
+    {
+      "delta_summary": "IBM Docling 团队发布 2B 和 500M 两款视觉语言模型，把文档页转换为结构化 DocLang，保留表格、公式、图片及阅读顺序。",
+      "delta_type": "incremental_gain",
+      "dimension": "D1_representation_architecture",
+      "evidence_grade": "研发团队发布",
+      "id": "fu_radar_d8ce1ccdf4ac4fcbf88f2cde",
+      "published_date": "2026-11-30",
+      "reason": "对照 IBM Docling 团队原始发布页、版本介绍及输出格式说明。",
+      "source_locator": "开篇发布说明、2B 和 500M 型号介绍、DocLang 输出说明",
+      "source_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "status": "verified",
+      "title": "IBM 发布 Granite Docling V2 结构化文档转换模型",
+      "track": "视觉与多模态文档处理",
+      "verification_boundary": "可核实范围是发布的型号、开放许可和文档输出方式。基准和速度数据属于发布团队在其测试条件下的报告。",
+      "version_tag": "Granite Docling V2"
+    }
+  ],
+  "items": [
+    {
+      "captured_date": "2026-12-01",
+      "dedup_key": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "delta_summary": "IBM Docling 团队发布 2B 和 500M 两款视觉语言模型，把文档页转换为结构化 DocLang，保留表格、公式、图片及阅读顺序。",
+      "delta_type": "incremental_gain",
+      "dimension": "D1_representation_architecture",
+      "eval_condition": null,
+      "evidence_grade": "研发团队发布",
+      "id": "fu_radar_d8ce1ccdf4ac4fcbf88f2cde",
+      "published_date": "2026-11-30",
+      "review_status": "verified",
+      "source_type": "company_release",
+      "source_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "target_entity_id": null,
+      "title": "IBM 发布 Granite Docling V2 结构化文档转换模型",
+      "track": "视觉与多模态文档处理",
+      "verification_boundary": "可核实范围是发布的型号、开放许可和文档输出方式。基准和速度数据属于发布团队在其测试条件下的报告。 原文位置：开篇发布说明、2B 和 500M 型号介绍、DocLang 输出说明",
+      "version_tag": "Granite Docling V2"
+    }
+  ],
+  "review_file": "review.json",
+  "schema_version": 1,
+  "source_count": 1
+}

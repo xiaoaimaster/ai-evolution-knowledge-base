@@ -1,3 +1,4 @@
+
 -- Shared, normalized history used by the reader and the frontier importer.
 CREATE TABLE IF NOT EXISTS technology_routes (
     id TEXT PRIMARY KEY,

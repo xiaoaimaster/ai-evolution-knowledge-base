@@ -1,3 +1,4 @@
+
 BEGIN IMMEDIATE;
 PRAGMA defer_foreign_keys = ON;
 
