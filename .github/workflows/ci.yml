@@ -15,9 +15,11 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Run Frontier Radar AI & Queue Unit Tests
-        run: python -m unittest discover -s frontier-radar/tests -v
+      - name: Rebuild Knowledge Base from Empty DB
+        run: python knowledge-base/rebuild_knowledge_base.py --db knowledge-base/ai_knowledge.db
       - name: Run Knowledge Base Frontier Importer Self-Test
         run: python knowledge-base/import_frontier.py --db knowledge-base/ai_knowledge.db --self-test
-      - name: Verify Full Knowledge Base Rebuild from Seeds & SQL Patches
+      - name: Run Frontier Radar AI & Queue Unit Tests
+        run: python -m unittest discover -s frontier-radar/tests -v
+      - name: Verify Full Release Output Generation
         run: python knowledge-base/rebuild_knowledge_base.py --output-dir /tmp/kb-rebuilt-ci
