@@ -2,6 +2,9 @@ __pycache__/
 *.py[cod]
 .DS_Store
 .env
+knowledge-base/ai_knowledge.db
+knowledge-base/AI技术演化知识库_2026增量完整版.html
 knowledge-base/rebuilt/
 knowledge-base/.kb-*/
 knowledge-base/.frontier-html-*/
+frontier-radar/runs/
