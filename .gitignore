@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+knowledge-base/rebuilt/
+knowledge-base/.kb-*/
+knowledge-base/.frontier-html-*/
