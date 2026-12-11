@@ -8,3 +8,5 @@ knowledge-base/rebuilt/
 knowledge-base/.kb-*/
 knowledge-base/.frontier-html-*/
 frontier-radar/runs/
+reports/
+.pytest_cache/

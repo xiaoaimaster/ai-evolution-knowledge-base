@@ -1,0 +1,15 @@
+services:
+  ai-kb-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ai-evolution-kb-api
+    ports:
+      - "8000:8000"
+    environment:
+      - AI_KB_DB_PATH=/app/knowledge-base/ai_knowledge.db
+      # Optional: configure OpenAI-compatible LLM endpoint for live RAG synthesis
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+      - OPENAI_BASE_URL=${OPENAI_BASE_URL:-https://api.openai.com/v1}
+      - OPENAI_MODEL=${OPENAI_MODEL:-gpt-4o-mini}
+    restart: unless-stopped
