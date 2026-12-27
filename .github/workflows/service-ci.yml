@@ -26,10 +26,10 @@ jobs:
       - name: Rebuild Knowledge Base from Empty DB
         run: python knowledge-base/rebuild_knowledge_base.py --db knowledge-base/ai_knowledge.db
 
-      - name: Run Pytest API & RAG contract suite with HTML report
+      - name: Run Pytest API & RAG eval suites with HTML report
         run: |
           mkdir -p reports
-          pytest tests/test_api_contract.py \
+          pytest tests/test_api_contract.py tests/test_rag_eval.py \
             --html=reports/pytest_api_report.html \
             --self-contained-html \
             --junitxml=reports/junit.xml

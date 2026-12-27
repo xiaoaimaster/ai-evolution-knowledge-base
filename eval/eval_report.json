@@ -1,0 +1,6569 @@
+{
+  "dataset": "ai-evolution-knowledge-base-rag-eval-60",
+  "version": "1.0.0",
+  "total_queries": 60,
+  "positive_queries": 50,
+  "negative_queries": 10,
+  "strategies": {
+    "bm25_baseline": {
+      "overall_positive": {
+        "hit1": 0.98,
+        "hit3": 1.0,
+        "hit5": 1.0,
+        "recall5": 0.98,
+        "mrr5": 0.99,
+        "ndcg5": 0.9769,
+        "false_abstention_rate": 0.0
+      },
+      "overall_negative": {
+        "abstention_accuracy": 0.0
+      },
+      "citation_grounding_rate": 1.0,
+      "latency_ms": {
+        "p50": 1.83,
+        "p95": 3.7
+      },
+      "by_category": {
+        "exact_technical": {
+          "count": 15,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0
+        },
+        "semantic_paraphrase": {
+          "count": 20,
+          "hit1": 0.95,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 0.975,
+          "ndcg5": 0.9866
+        },
+        "lineage_multi_hop": {
+          "count": 15,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 0.9333,
+          "mrr5": 1.0,
+          "ndcg5": 0.9409
+        },
+        "out_of_kb_negative": {
+          "count": 10,
+          "abstention_accuracy": 0.0
+        }
+      },
+      "per_query": [
+        {
+          "id": "Q01",
+          "category": "exact_technical",
+          "question": "FlashAttention 如何在不改变数学结果的前提下减少显存读写？",
+          "expected": [
+            "sys_flashattention_2022"
+          ],
+          "retrieved": [
+            "sys_flashattention_2022",
+            "model_deepseek_r1_2025",
+            "sys_recsys_andromeda_2026",
+            "algo_speculative_decoding_2023",
+            "fo_logic_formal"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.97,
+          "diag": {
+            "max_bm25": 31.8165
+          }
+        },
+        {
+          "id": "Q02",
+          "category": "exact_technical",
+          "question": "MCP 模型上下文协议解决了什么集成痛点？",
+          "expected": [
+            "proto_mcp_2024"
+          ],
+          "retrieved": [
+            "proto_mcp_2024",
+            "arch_context_engineering_2025",
+            "sys_codex_app_server_2026",
+            "model_gpt3_2020",
+            "algo_sleeptime_compute_2025"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.86,
+          "diag": {
+            "max_bm25": 80.4622
+          }
+        },
+        {
+          "id": "Q03",
+          "category": "exact_technical",
+          "question": "PagedAttention 和 vLLM 是如何优化大模型推理显存利用率的？",
+          "expected": [
+            "sys_paged_attention_vllm_2023"
+          ],
+          "retrieved": [
+            "sys_paged_attention_vllm_2023",
+            "paradigm_rlvr_reasoning_2024",
+            "algo_speculative_decoding_2023",
+            "paradigm_rlhf_dpo_2023",
+            "algo_ppo_2017"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.51,
+          "diag": {
+            "max_bm25": 53.908
+          }
+        },
+        {
+          "id": "Q04",
+          "category": "exact_technical",
+          "question": "HNSW 分层可导航小世界图是如何实现高效向量近邻检索的？",
+          "expected": [
+            "algo_hnsw_2018"
+          ],
+          "retrieved": [
+            "algo_hnsw_2018",
+            "algo_graphrag_2024",
+            "sys_recsys_andromeda_2024",
+            "model_pi05_vla_2025",
+            "algo_bm25_1994"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.02,
+          "diag": {
+            "max_bm25": 157.9675
+          }
+        },
+        {
+          "id": "Q05",
+          "category": "exact_technical",
+          "question": "Agent Harness 智能体运行脚手架包含哪些核心工程机制？",
+          "expected": [
+            "arch_agent_harness_2024"
+          ],
+          "retrieved": [
+            "arch_agent_harness_2024",
+            "sys_codex_app_server_2026",
+            "sys_agent_recovery_guardrails",
+            "eval_osworld_2024",
+            "sys_dreaming_memory_2026"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.88,
+          "diag": {
+            "max_bm25": 114.5528
+          }
+        },
+        {
+          "id": "Q06",
+          "category": "exact_technical",
+          "question": "DeepSeek-V3 全栈工程主线在集群训练和部署上做了哪些优化？",
+          "expected": [
+            "sys_deepseek_v3_pipeline_2024"
+          ],
+          "retrieved": [
+            "sys_deepseek_v3_pipeline_2024",
+            "sys_michelangelo_eta_2017",
+            "econ_compute_energy_iea",
+            "model_llama_2023",
+            "sys_distbelief_2012"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.65,
+          "diag": {
+            "max_bm25": 132.0475
+          }
+        },
+        {
+          "id": "Q07",
+          "category": "exact_technical",
+          "question": "ALCE 基准如何评测检索增强生成中的幻觉抑制与带引文生成？",
+          "expected": [
+            "eval_alce_citation_rag_2023"
+          ],
+          "retrieved": [
+            "eval_alce_citation_rag_2023",
+            "model_rag_2020",
+            "sec_robustness_hallucination_defense",
+            "algo_graphrag_2024",
+            "gov_nist_rmf_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.72,
+          "diag": {
+            "max_bm25": 141.0196
+          }
+        },
+        {
+          "id": "Q08",
+          "category": "exact_technical",
+          "question": "LoRA 低秩适配与权重量化如何降低大模型微调和部署成本？",
+          "expected": [
+            "algo_lora_quant_2021"
+          ],
+          "retrieved": [
+            "algo_lora_quant_2021",
+            "model_llama_2023",
+            "model_vla_generalist_2024",
+            "sys_recsys_andromeda_2026",
+            "sys_deepseek_v3_pipeline_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.82,
+          "diag": {
+            "max_bm25": 136.7832
+          }
+        },
+        {
+          "id": "Q09",
+          "category": "exact_technical",
+          "question": "Mamba 选择性状态空间模型相比传统注意力机制有什么优势？",
+          "expected": [
+            "arch_mamba_ssm_2023"
+          ],
+          "retrieved": [
+            "arch_mamba_ssm_2023",
+            "arch_nsa_2025",
+            "arch_mla_nsa_2024",
+            "arch_transformer_2017",
+            "model_video_world_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.85,
+          "diag": {
+            "max_bm25": 117.4783
+          }
+        },
+        {
+          "id": "Q10",
+          "category": "exact_technical",
+          "question": "Speculative Decoding 投机采样怎样在不损精度前提下加速解码？",
+          "expected": [
+            "algo_speculative_decoding_2023"
+          ],
+          "retrieved": [
+            "algo_speculative_decoding_2023",
+            "model_unet_2015",
+            "algo_vae_2013",
+            "model_ldm_sd_2022",
+            "model_deepseek_r1_2025"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.53,
+          "diag": {
+            "max_bm25": 90.0402
+          }
+        },
+        {
+          "id": "Q11",
+          "category": "exact_technical",
+          "question": "LongMemEval 基准从哪些维度评测智能体的跨会话长期记忆？",
+          "expected": [
+            "eval_longmemeval_2025"
+          ],
+          "retrieved": [
+            "eval_longmemeval_2025",
+            "sys_cross_session_memory_arch",
+            "arch_short_term_working_memory",
+            "sys_dreaming_preview_2026_05",
+            "eval_osworld_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.8,
+          "diag": {
+            "max_bm25": 97.999
+          }
+        },
+        {
+          "id": "Q12",
+          "category": "exact_technical",
+          "question": "MemGPT 是如何借鉴操作系统虚拟内存来管理大模型上下文的？",
+          "expected": [
+            "arch_memgpt_2023"
+          ],
+          "retrieved": [
+            "arch_memgpt_2023",
+            "sys_paged_attention_vllm_2023",
+            "proto_mcp_2024",
+            "algo_sleeptime_compute_2025",
+            "arch_context_engineering_2025"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.75,
+          "diag": {
+            "max_bm25": 86.4153
+          }
+        },
+        {
+          "id": "Q13",
+          "category": "exact_technical",
+          "question": "MYCIN 专家系统如何用确定性因子处理医疗诊断中的不确定性？",
+          "expected": [
+            "sys_mycin_1976"
+          ],
+          "retrieved": [
+            "sys_mycin_1976",
+            "sys_r1_xcon_1982",
+            "event_ai_winters_1973_1988",
+            "theory_info_shannon_1948",
+            "gov_nist_rmf_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.49,
+          "diag": {
+            "max_bm25": 122.0665
+          }
+        },
+        {
+          "id": "Q14",
+          "category": "exact_technical",
+          "question": "3D Gaussian Splatting 如何实现实时辐射场光栅化渲染？",
+          "expected": [
+            "model_3dgs_2023"
+          ],
+          "retrieved": [
+            "model_3dgs_2023",
+            "model_nerf_2020",
+            "model_clip_2021",
+            "sys_realtime_voice_2024",
+            "eval_metr_field_2025"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.12,
+          "diag": {
+            "max_bm25": 158.5211
+          }
+        },
+        {
+          "id": "Q15",
+          "category": "exact_technical",
+          "question": "Sparse Autoencoder 稀疏自编码器在机制可解释性中起什么作用？",
+          "expected": [
+            "interp_sae_2023"
+          ],
+          "retrieved": [
+            "interp_sae_2023",
+            "algo_vae_2013",
+            "model_moe_mixtral_2024",
+            "arch_nsa_2025",
+            "model_ldm_sd_2022"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.31,
+          "diag": {
+            "max_bm25": 131.4583
+          }
+        },
+        {
+          "id": "Q16",
+          "category": "semantic_paraphrase",
+          "question": "不用每次换任务都重新收集标注数据微调权重，只在提示词里给几个示例就能干活的是什么范式？",
+          "expected": [
+            "model_gpt3_2020"
+          ],
+          "retrieved": [
+            "model_gpt3_2020",
+            "paradigm_scaling_pretrain_2020",
+            "algo_lora_quant_2021",
+            "model_whisper_2022",
+            "paradigm_cot_prompt_2022"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.52,
+          "diag": {
+            "max_bm25": 124.2597
+          }
+        },
+        {
+          "id": "Q17",
+          "category": "semantic_paraphrase",
+          "question": "大模型只靠内部自言自语推理很容易把错误放大，怎么把思考步骤和调用外部环境观察交替起来？",
+          "expected": [
+            "paradigm_react_2022"
+          ],
+          "retrieved": [
+            "paradigm_react_2022",
+            "paradigm_cot_prompt_2022",
+            "sys_agent_recovery_guardrails",
+            "paradigm_test_time_compute_2024",
+            "sys_shakey_1969"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.7,
+          "diag": {
+            "max_bm25": 124.7687
+          }
+        },
+        {
+          "id": "Q18",
+          "category": "semantic_paraphrase",
+          "question": "把模型能力拆成外挂知识库与参数记忆两部分，先检索实时事实再生成回答以减少胡说八道的方法是什么？",
+          "expected": [
+            "model_rag_2020"
+          ],
+          "retrieved": [
+            "model_rag_2020",
+            "algo_graphrag_2024",
+            "eval_longmemeval_2025",
+            "sys_cross_session_memory_arch",
+            "eval_alce_citation_rag_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.86,
+          "diag": {
+            "max_bm25": 106.1241
+          }
+        },
+        {
+          "id": "Q19",
+          "category": "semantic_paraphrase",
+          "question": "深层网络层数一多梯度传不下去甚至训练退化，靠恒等跳跃连接把输入直接加到输出上的是哪种网络？",
+          "expected": [
+            "arch_resnet_2015"
+          ],
+          "retrieved": [
+            "arch_resnet_2015",
+            "model_unet_2015",
+            "algo_backprop_1986",
+            "model_alexnet_2012",
+            "algo_flow_matching_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.06,
+          "diag": {
+            "max_bm25": 98.0775
+          }
+        },
+        {
+          "id": "Q20",
+          "category": "semantic_paraphrase",
+          "question": "不用写死每个客户端连接 GitHub 和数据库的胶水代码，号称 AI 领域 USB-C 的统一接口标准是什么？",
+          "expected": [
+            "proto_mcp_2024"
+          ],
+          "retrieved": [
+            "proto_mcp_2024",
+            "sys_codex_app_server_2026",
+            "arch_agent_skills_2025",
+            "algo_perceptron_1958",
+            "algo_dreamerv3_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.11,
+          "diag": {
+            "max_bm25": 81.4304
+          }
+        },
+        {
+          "id": "Q21",
+          "category": "semantic_paraphrase",
+          "question": "千万级高维向量做暴力余弦扫描太慢，借鉴跳表多层高速路思路加快近似近邻查找的是什么索引结构？",
+          "expected": [
+            "algo_hnsw_2018"
+          ],
+          "retrieved": [
+            "algo_hnsw_2018",
+            "algo_graphrag_2024",
+            "sys_xgboost_2016",
+            "sys_lightgbm_2017",
+            "algo_word2vec_2013"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.58,
+          "diag": {
+            "max_bm25": 146.9386
+          }
+        },
+        {
+          "id": "Q22",
+          "category": "semantic_paraphrase",
+          "question": "在真实电脑桌面环境中评测智能体操作软件、浏览器和文件系统的基准叫什么？",
+          "expected": [
+            "eval_osworld_2024"
+          ],
+          "retrieved": [
+            "eval_osworld_2024",
+            "eval_longmemeval_2025",
+            "agent_computer_use_2024",
+            "sys_agent_sandbox_permissions",
+            "sys_codex_app_server_2026"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.01,
+          "diag": {
+            "max_bm25": 141.8631
+          }
+        },
+        {
+          "id": "Q23",
+          "category": "semantic_paraphrase",
+          "question": "通过让一个小模型快速起草多个 token、再由大模型一次并行校验接受来提速的技术是什么？",
+          "expected": [
+            "algo_speculative_decoding_2023"
+          ],
+          "retrieved": [
+            "algo_speculative_decoding_2023",
+            "paradigm_cot_prompt_2022",
+            "algo_world_model_control_2020",
+            "eval_metr_frontier_2026",
+            "eval_ai_trends_2025_2026"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.54,
+          "diag": {
+            "max_bm25": 85.1925
+          }
+        },
+        {
+          "id": "Q24",
+          "category": "semantic_paraphrase",
+          "question": "不断拿模型自己生成的数据去训练下一代模型，导致分布尾部长尾信息丢失、输出越来越退化是什么现象？",
+          "expected": [
+            "paradigm_synthetic_collapse_2024"
+          ],
+          "retrieved": [
+            "paradigm_synthetic_collapse_2024",
+            "arch_memgpt_2023",
+            "paradigm_test_time_compute_2024",
+            "theory_vc_1971",
+            "data_datacomp_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.92,
+          "diag": {
+            "max_bm25": 106.2112
+          }
+        },
+        {
+          "id": "Q25",
+          "category": "semantic_paraphrase",
+          "question": "在聊天间隙趁用户不在线时，后台偷偷整理历史记忆、核对原文并纠正错误记忆的机制有哪些？",
+          "expected": [
+            "sys_dreaming_memory_2026",
+            "sys_dreaming_preview_2026_05",
+            "algo_sleeptime_compute_2025"
+          ],
+          "retrieved": [
+            "sys_cross_session_memory_arch",
+            "sys_dreaming_memory_2026",
+            "sys_dreaming_preview_2026_05",
+            "algo_sleeptime_compute_2025",
+            "arch_memgpt_2023"
+          ],
+          "abstained": false,
+          "hit1": 0.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 0.5,
+          "ndcg5": 0.7328,
+          "latency_ms": 2.21,
+          "diag": {
+            "max_bm25": 96.0955
+          }
+        },
+        {
+          "id": "Q26",
+          "category": "semantic_paraphrase",
+          "question": "把工具说明书和工作流封装成模块化技能包，按需渐进加载避免一次性塞爆上下文的是什么设计？",
+          "expected": [
+            "arch_agent_skills_2025"
+          ],
+          "retrieved": [
+            "arch_agent_skills_2025",
+            "arch_context_engineering_2025",
+            "proto_mcp_2024",
+            "proto_function_calling_2023",
+            "arch_agent_harness_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.47,
+          "diag": {
+            "max_bm25": 152.7242
+          }
+        },
+        {
+          "id": "Q27",
+          "category": "semantic_paraphrase",
+          "question": "限制智能体在隔离环境里执行命令，并在删文件、外部写入前强制人类审批确认的工程护栏是什么？",
+          "expected": [
+            "sys_agent_sandbox_permissions"
+          ],
+          "retrieved": [
+            "sys_agent_sandbox_permissions",
+            "arch_agent_harness_2024",
+            "arch_context_engineering_2025",
+            "sys_codex_app_server_2026",
+            "sys_agent_recovery_guardrails"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.24,
+          "diag": {
+            "max_bm25": 105.3739
+          }
+        },
+        {
+          "id": "Q28",
+          "category": "semantic_paraphrase",
+          "question": "用客观可自动判对错的数学和代码测试结果当奖励信号做强化学习，让模型涌现长推理链的范式是什么？",
+          "expected": [
+            "paradigm_rlvr_reasoning_2024",
+            "model_deepseek_r1_2025"
+          ],
+          "retrieved": [
+            "paradigm_rlvr_reasoning_2024",
+            "model_deepseek_r1_2025",
+            "paradigm_test_time_compute_2024",
+            "model_gpt3_2020",
+            "algo_world_model_control_2020"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.43,
+          "diag": {
+            "max_bm25": 106.713
+          }
+        },
+        {
+          "id": "Q29",
+          "category": "semantic_paraphrase",
+          "question": "随机对照现场实验实测开源开发者使用 AI 编程工具到底有没有变快、反而耗时增加的研究是哪个？",
+          "expected": [
+            "eval_metr_field_2025"
+          ],
+          "retrieved": [
+            "eval_metr_field_2025",
+            "eval_ai_trends_2025_2026",
+            "eval_metr_frontier_2026",
+            "gov_ethics_socioeconomic_impact",
+            "sys_dreaming_memory_2026"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.24,
+          "diag": {
+            "max_bm25": 143.343
+          }
+        },
+        {
+          "id": "Q30",
+          "category": "semantic_paraphrase",
+          "question": "把图像切成小块当成词元序列，直接用标准注意力机制统一处理视觉任务而不依赖卷积的是哪个模型？",
+          "expected": [
+            "model_vit_2020"
+          ],
+          "retrieved": [
+            "model_vit_2020",
+            "model_dit_2022",
+            "arch_transformer_2017",
+            "sys_flashattention_2022",
+            "arch_mla_nsa_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.97,
+          "diag": {
+            "max_bm25": 103.531
+          }
+        },
+        {
+          "id": "Q31",
+          "category": "semantic_paraphrase",
+          "question": "把文本描述和图片映射到同一个向量空间，通过对比学习实现零样本图文匹配的代表模型是什么？",
+          "expected": [
+            "model_clip_2021"
+          ],
+          "retrieved": [
+            "model_clip_2021",
+            "algo_tsne_2008",
+            "model_whisper_2022",
+            "model_blip2_2023",
+            "model_native_omni_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.51,
+          "diag": {
+            "max_bm25": 76.1541
+          }
+        },
+        {
+          "id": "Q32",
+          "category": "semantic_paraphrase",
+          "question": "每轮训练一棵新浅树去拟合当前损失函数的负梯度残差，逐步累加提升预测精度的树集成方法是什么？",
+          "expected": [
+            "algo_gbdt_2001"
+          ],
+          "retrieved": [
+            "algo_gbdt_2001",
+            "arch_resnet_2015",
+            "algo_random_forest_2001",
+            "sys_lightgbm_2017",
+            "paradigm_scaling_pretrain_2020"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.6,
+          "diag": {
+            "max_bm25": 189.5818
+          }
+        },
+        {
+          "id": "Q33",
+          "category": "semantic_paraphrase",
+          "question": "用已走真实代价加上到终点的乐观启发式估计来引导最短路径搜索、避免盲目扩散的经典算法是什么？",
+          "expected": [
+            "algo_astar_1968"
+          ],
+          "retrieved": [
+            "algo_astar_1968",
+            "algo_uninformed_search_bfs_dfs",
+            "algo_nsga2_evolutionary_2002",
+            "algo_flow_matching_2023",
+            "algo_mcts_uct_2006"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.44,
+          "diag": {
+            "max_bm25": 179.3372
+          }
+        },
+        {
+          "id": "Q34",
+          "category": "semantic_paraphrase",
+          "question": "把生成器和判别器放到零和博弈里互相较量，逼着模型学会合成逼真样本的生成模型叫什么？",
+          "expected": [
+            "algo_gan_2014"
+          ],
+          "retrieved": [
+            "algo_gan_2014",
+            "paradigm_synthetic_collapse_2024",
+            "algo_ddpm_2020",
+            "model_encodec_2022",
+            "model_whisper_2022"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.44,
+          "diag": {
+            "max_bm25": 98.0605
+          }
+        },
+        {
+          "id": "Q35",
+          "category": "semantic_paraphrase",
+          "question": "在工厂流水线上做表面瑕疵异常检测，只用正常样本特征库做近邻比对的工业视觉基准与方法是什么？",
+          "expected": [
+            "app_industrial_vision_mvtec_2021"
+          ],
+          "retrieved": [
+            "app_industrial_vision_mvtec_2021",
+            "algo_sift_2004",
+            "app_bmw_figure_humanoid_pilot_2024",
+            "data_imagenet_2009",
+            "sys_lightgbm_2017"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.31,
+          "diag": {
+            "max_bm25": 123.4413
+          }
+        },
+        {
+          "id": "Q36",
+          "category": "lineage_multi_hop",
+          "question": "从 RNN、LSTM 到 Seq2Seq 注意力再到 Transformer，序列建模演进的关键节点有哪些？",
+          "expected": [
+            "arch_rnn_bptt_1990",
+            "arch_lstm_1997",
+            "arch_seq2seq_bahdanau_2014",
+            "arch_transformer_2017"
+          ],
+          "retrieved": [
+            "arch_transformer_2017",
+            "paradigm_shifts_history",
+            "model_vit_2020",
+            "arch_nsa_2025",
+            "arch_mamba_ssm_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 0.25,
+          "mrr5": 1.0,
+          "ndcg5": 0.3904,
+          "latency_ms": 1.54,
+          "diag": {
+            "max_bm25": 54.1112
+          }
+        },
+        {
+          "id": "Q37",
+          "category": "lineage_multi_hop",
+          "question": "RAG 体系中，基础 RAG、语义分块与元数据过滤、GraphRAG 和引文幻觉抑制分别解决什么问题？",
+          "expected": [
+            "model_rag_2020",
+            "sys_rag_chunking_filtering",
+            "algo_graphrag_2024",
+            "eval_alce_citation_rag_2023"
+          ],
+          "retrieved": [
+            "sys_rag_chunking_filtering",
+            "eval_alce_citation_rag_2023",
+            "sec_robustness_hallucination_defense",
+            "algo_graphrag_2024",
+            "model_rag_2020"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 0.9558,
+          "latency_ms": 1.91,
+          "diag": {
+            "max_bm25": 107.4855
+          }
+        },
+        {
+          "id": "Q38",
+          "category": "lineage_multi_hop",
+          "question": "大模型后训练从指令微调 SFT、偏好对齐 RLHF/DPO 到推理时计算扩展是如何演进的？",
+          "expected": [
+            "paradigm_sft_instruct_2022",
+            "paradigm_rlhf_dpo_2023",
+            "paradigm_test_time_compute_2024"
+          ],
+          "retrieved": [
+            "paradigm_rlhf_dpo_2023",
+            "paradigm_sft_instruct_2022",
+            "paradigm_test_time_compute_2024",
+            "model_llava_2023",
+            "model_deepseek_r1_2025"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.06,
+          "diag": {
+            "max_bm25": 78.6553
+          }
+        },
+        {
+          "id": "Q39",
+          "category": "lineage_multi_hop",
+          "question": "目标检测从两阶段 Faster R-CNN 到单阶段实时检测 YOLO 的核心思路差异是什么？",
+          "expected": [
+            "model_faster_rcnn_2015",
+            "model_yolo_2016"
+          ],
+          "retrieved": [
+            "model_yolo_2016",
+            "model_faster_rcnn_2015",
+            "app_industrial_vision_mvtec_2021",
+            "sys_deepseek_v3_pipeline_2024",
+            "algo_sleeptime_compute_2025"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.67,
+          "diag": {
+            "max_bm25": 134.8282
+          }
+        },
+        {
+          "id": "Q40",
+          "category": "lineage_multi_hop",
+          "question": "梯度提升树从 GBDT 演进到 XGBoost 和 LightGBM 做了哪些工程与算法加速？",
+          "expected": [
+            "algo_gbdt_2001",
+            "sys_xgboost_2016",
+            "sys_lightgbm_2017"
+          ],
+          "retrieved": [
+            "algo_gbdt_2001",
+            "sys_lightgbm_2017",
+            "sys_xgboost_2016",
+            "gov_ethics_socioeconomic_impact",
+            "algo_nsga2_evolutionary_2002"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.46,
+          "diag": {
+            "max_bm25": 67.8237
+          }
+        },
+        {
+          "id": "Q41",
+          "category": "lineage_multi_hop",
+          "question": "智能体工具调用生态中，Function Calling、MCP 协议与 Agent Skills 各自承担什么层次的职责？",
+          "expected": [
+            "proto_function_calling_2023",
+            "proto_mcp_2024",
+            "arch_agent_skills_2025"
+          ],
+          "retrieved": [
+            "proto_mcp_2024",
+            "proto_function_calling_2023",
+            "sys_codex_app_server_2026",
+            "arch_agent_skills_2025",
+            "arch_agent_harness_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 0.9675,
+          "latency_ms": 1.56,
+          "diag": {
+            "max_bm25": 66.2442
+          }
+        },
+        {
+          "id": "Q42",
+          "category": "lineage_multi_hop",
+          "question": "智能体记忆架构如何划分短期工作记忆、跨会话长期记忆和后台记忆整理？",
+          "expected": [
+            "arch_short_term_working_memory",
+            "sys_cross_session_memory_arch",
+            "sys_dreaming_memory_2026"
+          ],
+          "retrieved": [
+            "sys_cross_session_memory_arch",
+            "arch_short_term_working_memory",
+            "sys_dreaming_memory_2026",
+            "sys_dreaming_preview_2026_05",
+            "eval_longmemeval_2025"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.95,
+          "diag": {
+            "max_bm25": 166.7378
+          }
+        },
+        {
+          "id": "Q43",
+          "category": "lineage_multi_hop",
+          "question": "视觉语言模型从 CLIP 图文对齐到 BLIP-2 和 LLaVA 视觉指令微调是怎么衔接的？",
+          "expected": [
+            "model_clip_2021",
+            "model_blip2_2023",
+            "model_llava_2023"
+          ],
+          "retrieved": [
+            "model_llava_2023",
+            "model_blip2_2023",
+            "model_clip_2021",
+            "model_rt2_vla_2023",
+            "paradigm_sft_instruct_2022"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.62,
+          "diag": {
+            "max_bm25": 115.345
+          }
+        },
+        {
+          "id": "Q44",
+          "category": "lineage_multi_hop",
+          "question": "扩散生成模型从 DDPM、潜空间 Stable Diffusion 到 DiT 和 Flow Matching 的演进脉络是什么？",
+          "expected": [
+            "algo_ddpm_2020",
+            "model_ldm_sd_2022",
+            "model_dit_2022",
+            "algo_flow_matching_2023"
+          ],
+          "retrieved": [
+            "model_ldm_sd_2022",
+            "model_dit_2022",
+            "algo_ddpm_2020",
+            "algo_flow_matching_2023",
+            "algo_world_model_control_2020"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.44,
+          "diag": {
+            "max_bm25": 95.3429
+          }
+        },
+        {
+          "id": "Q45",
+          "category": "lineage_multi_hop",
+          "question": "具身智能 VLA 模型从 RT-2 到 OpenVLA 和 pi0.5 经历了哪些升级？",
+          "expected": [
+            "model_rt2_vla_2023",
+            "model_vla_generalist_2024",
+            "model_pi05_vla_2025"
+          ],
+          "retrieved": [
+            "model_vla_generalist_2024",
+            "model_rt2_vla_2023",
+            "app_bmw_figure_humanoid_pilot_2024",
+            "model_pi05_vla_2025",
+            "paradigm_shifts_history"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 0.9675,
+          "latency_ms": 1.22,
+          "diag": {
+            "max_bm25": 43.5174
+          }
+        },
+        {
+          "id": "Q46",
+          "category": "lineage_multi_hop",
+          "question": "神经辐射场 NeRF 和 3D Gaussian Splatting 在三维重建与渲染速度上有什么区别？",
+          "expected": [
+            "model_nerf_2020",
+            "model_3dgs_2023"
+          ],
+          "retrieved": [
+            "model_nerf_2020",
+            "model_3dgs_2023",
+            "app_alphafold2_2021",
+            "algo_flow_matching_2023",
+            "sys_megatron_lm_2019"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.35,
+          "diag": {
+            "max_bm25": 121.1228
+          }
+        },
+        {
+          "id": "Q47",
+          "category": "lineage_multi_hop",
+          "question": "信息检索从经典词法 BM25 到 HNSW 向量索引和 Meta Andromeda 个性化检索引擎是如何发展的？",
+          "expected": [
+            "algo_bm25_1994",
+            "algo_hnsw_2018",
+            "sys_recsys_andromeda_2024"
+          ],
+          "retrieved": [
+            "sys_recsys_andromeda_2024",
+            "algo_hnsw_2018",
+            "algo_bm25_1994",
+            "sys_recsys_andromeda_2026",
+            "model_rag_2020"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.75,
+          "diag": {
+            "max_bm25": 139.6348
+          }
+        },
+        {
+          "id": "Q48",
+          "category": "lineage_multi_hop",
+          "question": "早期符号 AI 从逻辑理论机、归结原理到 MYCIN 和 R1/XCON 生产级专家系统的发展过程是什么？",
+          "expected": [
+            "sys_logic_theorist_1956",
+            "algo_resolution_1965",
+            "sys_mycin_1976",
+            "sys_r1_xcon_1982"
+          ],
+          "retrieved": [
+            "sys_r1_xcon_1982",
+            "sys_logic_theorist_1956",
+            "algo_resolution_1965",
+            "event_ai_winters_1973_1988",
+            "theory_info_shannon_1948"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 0.75,
+          "mrr5": 1.0,
+          "ndcg5": 0.8319,
+          "latency_ms": 2.05,
+          "diag": {
+            "max_bm25": 109.8984
+          }
+        },
+        {
+          "id": "Q49",
+          "category": "lineage_multi_hop",
+          "question": "Agent Harness 脚手架里，上下文工程、沙盒权限门控与错误重试护栏分别管什么？",
+          "expected": [
+            "arch_agent_harness_2024",
+            "arch_context_engineering_2025",
+            "sys_agent_sandbox_permissions",
+            "sys_agent_recovery_guardrails"
+          ],
+          "retrieved": [
+            "arch_agent_harness_2024",
+            "sys_agent_recovery_guardrails",
+            "sys_agent_sandbox_permissions",
+            "arch_context_engineering_2025",
+            "sys_codex_app_server_2026"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.83,
+          "diag": {
+            "max_bm25": 141.0505
+          }
+        },
+        {
+          "id": "Q50",
+          "category": "lineage_multi_hop",
+          "question": "大规模分布式训练从 DistBelief、Megatron-LM 到 DeepSeek-V3 全栈训练主线是如何演进的？",
+          "expected": [
+            "sys_distbelief_2012",
+            "sys_megatron_lm_2019",
+            "sys_deepseek_v3_pipeline_2024"
+          ],
+          "retrieved": [
+            "sys_distbelief_2012",
+            "sys_deepseek_v3_pipeline_2024",
+            "sys_megatron_lm_2019",
+            "algo_word2vec_2013",
+            "algo_svm_1995"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.6,
+          "diag": {
+            "max_bm25": 84.7175
+          }
+        },
+        {
+          "id": "Q51",
+          "category": "out_of_kb_negative",
+          "question": "如何配置 Kubernetes Ingress Nginx 的 HTTPS 证书自动续期与限流策略？",
+          "expected": [],
+          "retrieved": [
+            "sys_agent_recovery_guardrails",
+            "algo_ppo_2017",
+            "algo_dreamer_v1_2019",
+            "algo_strips_1971",
+            "algo_imitation_dagger_2011"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.19,
+          "diag": {
+            "max_bm25": 18.5169
+          }
+        },
+        {
+          "id": "Q52",
+          "category": "out_of_kb_negative",
+          "question": "Redis Cluster 集群在做主从切换和哈希槽迁移时如何避免脑裂？",
+          "expected": [],
+          "retrieved": [
+            "sys_deepseek_v3_pipeline_2024",
+            "theory_scm_2000",
+            "algo_svm_1995",
+            "algo_dreamerv3_2023",
+            "algo_random_forest_2001"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.23,
+          "diag": {
+            "max_bm25": 19.4868
+          }
+        },
+        {
+          "id": "Q53",
+          "category": "out_of_kb_negative",
+          "question": "MySQL InnoDB 的 MVCC ReadView 与间隙锁如何防止幻读？",
+          "expected": [],
+          "retrieved": [
+            "sec_robustness_hallucination_defense",
+            "sys_agent_sandbox_permissions",
+            "sys_dreaming_preview_2026_05",
+            "theory_vc_1971",
+            "sys_cross_session_memory_arch"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 0.67,
+          "diag": {
+            "max_bm25": 11.6579
+          }
+        },
+        {
+          "id": "Q54",
+          "category": "out_of_kb_negative",
+          "question": "Kafka ISR 副本同步机制和消费者组 Rebalance 协议的具体步骤是什么？",
+          "expected": [],
+          "retrieved": [
+            "sys_codex_app_server_2026",
+            "proto_mcp_2024",
+            "theory_three_schools_history",
+            "model_3dgs_2023",
+            "hci_human_ai_collaboration"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.33,
+          "diag": {
+            "max_bm25": 38.0452
+          }
+        },
+        {
+          "id": "Q55",
+          "category": "out_of_kb_negative",
+          "question": "2026 年沪深 300 指数成分股半年定期调整的具体市值门槛是什么？",
+          "expected": [],
+          "retrieved": [
+            "sys_recsys_andromeda_2026",
+            "sys_dreaming_memory_2026",
+            "eval_ai_trends_2025_2026",
+            "sys_dreaming_preview_2026_05",
+            "arch_agent_skills_2025"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.5,
+          "diag": {
+            "max_bm25": 25.6573
+          }
+        },
+        {
+          "id": "Q56",
+          "category": "out_of_kb_negative",
+          "question": "React 19 Server Actions 与 Next.js App Router 缓存失效怎么配合使用？",
+          "expected": [],
+          "retrieved": [
+            "sys_codex_app_server_2026",
+            "paradigm_react_2022",
+            "sys_agent_sandbox_permissions",
+            "sys_recsys_andromeda_2024",
+            "arch_mla_nsa_2024"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 0.92,
+          "diag": {
+            "max_bm25": 30.8599
+          }
+        },
+        {
+          "id": "Q57",
+          "category": "out_of_kb_negative",
+          "question": "中国民法典中关于房屋租赁合同优先购买权的行使期限是多久？",
+          "expected": [],
+          "retrieved": [
+            "algo_uninformed_search_bfs_dfs",
+            "sys_shakey_1969",
+            "gov_nist_rmf_2023",
+            "algo_graphrag_2024",
+            "sys_megatron_lm_2019"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.58,
+          "diag": {
+            "max_bm25": 17.7873
+          }
+        },
+        {
+          "id": "Q58",
+          "category": "out_of_kb_negative",
+          "question": "Go 语言 GMP 调度器中 work stealing 和系统调用阻塞的切换细节是什么？",
+          "expected": [],
+          "retrieved": [
+            "model_blip2_2023",
+            "arch_multi_agent_2024",
+            "sys_deepseek_v3_pipeline_2024",
+            "model_native_omni_2024",
+            "model_clip_2021"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.21,
+          "diag": {
+            "max_bm25": 23.7408
+          }
+        },
+        {
+          "id": "Q59",
+          "category": "out_of_kb_negative",
+          "question": "Spring Boot 3 集成 Spring Security OAuth2 Resource Server 如何自定义 JWT 校验？",
+          "expected": [],
+          "retrieved": [
+            "sys_codex_app_server_2026",
+            "proto_mcp_2024",
+            "sys_realtime_voice_2024",
+            "eval_alce_citation_rag_2023",
+            "arch_agent_harness_2024"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 0.92,
+          "diag": {
+            "max_bm25": 20.941
+          }
+        },
+        {
+          "id": "Q60",
+          "category": "out_of_kb_negative",
+          "question": "手冲咖啡中浅烘耶加雪菲的理想水温、研磨度与三段式注水比例是多少？",
+          "expected": [],
+          "retrieved": [
+            "sys_megatron_lm_2019",
+            "proto_mcp_2024",
+            "sys_paged_attention_vllm_2023",
+            "sys_cross_session_memory_arch",
+            "sys_r1_xcon_1982"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.68,
+          "diag": {
+            "max_bm25": 22.8424
+          }
+        }
+      ]
+    },
+    "bm25_graph_1hop": {
+      "overall_positive": {
+        "hit1": 0.98,
+        "hit3": 1.0,
+        "hit5": 1.0,
+        "recall5": 0.99,
+        "mrr5": 0.99,
+        "ndcg5": 0.9779,
+        "false_abstention_rate": 0.0
+      },
+      "overall_negative": {
+        "abstention_accuracy": 0.0
+      },
+      "citation_grounding_rate": 1.0,
+      "latency_ms": {
+        "p50": 1.7,
+        "p95": 3.18
+      },
+      "by_category": {
+        "exact_technical": {
+          "count": 15,
+          "hit1": 0.9333,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 0.9667,
+          "ndcg5": 0.9754
+        },
+        "semantic_paraphrase": {
+          "count": 20,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 0.9953
+        },
+        "lineage_multi_hop": {
+          "count": 15,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 0.9667,
+          "mrr5": 1.0,
+          "ndcg5": 0.9573
+        },
+        "out_of_kb_negative": {
+          "count": 10,
+          "abstention_accuracy": 0.0
+        }
+      },
+      "per_query": [
+        {
+          "id": "Q01",
+          "category": "exact_technical",
+          "question": "FlashAttention 如何在不改变数学结果的前提下减少显存读写？",
+          "expected": [
+            "sys_flashattention_2022"
+          ],
+          "retrieved": [
+            "sys_flashattention_2022",
+            "sys_paged_attention_vllm_2023",
+            "model_deepseek_r1_2025",
+            "sys_recsys_andromeda_2026",
+            "algo_speculative_decoding_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.38,
+          "diag": {
+            "max_bm25_graph": 31.8165
+          }
+        },
+        {
+          "id": "Q02",
+          "category": "exact_technical",
+          "question": "MCP 模型上下文协议解决了什么集成痛点？",
+          "expected": [
+            "proto_mcp_2024"
+          ],
+          "retrieved": [
+            "proto_mcp_2024",
+            "sys_codex_app_server_2026",
+            "arch_agent_harness_2024",
+            "proto_function_calling_2023",
+            "arch_context_engineering_2025"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.22,
+          "diag": {
+            "max_bm25_graph": 85.3873
+          }
+        },
+        {
+          "id": "Q03",
+          "category": "exact_technical",
+          "question": "PagedAttention 和 vLLM 是如何优化大模型推理显存利用率的？",
+          "expected": [
+            "sys_paged_attention_vllm_2023"
+          ],
+          "retrieved": [
+            "sys_paged_attention_vllm_2023",
+            "algo_speculative_decoding_2023",
+            "paradigm_rlvr_reasoning_2024",
+            "paradigm_rlhf_dpo_2023",
+            "model_deepseek_r1_2025"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.22,
+          "diag": {
+            "max_bm25_graph": 58.4052
+          }
+        },
+        {
+          "id": "Q04",
+          "category": "exact_technical",
+          "question": "HNSW 分层可导航小世界图是如何实现高效向量近邻检索的？",
+          "expected": [
+            "algo_hnsw_2018"
+          ],
+          "retrieved": [
+            "algo_hnsw_2018",
+            "model_rag_2020",
+            "sys_recsys_andromeda_2024",
+            "algo_bm25_1994",
+            "algo_graphrag_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.61,
+          "diag": {
+            "max_bm25_graph": 168.6776
+          }
+        },
+        {
+          "id": "Q05",
+          "category": "exact_technical",
+          "question": "Agent Harness 智能体运行脚手架包含哪些核心工程机制？",
+          "expected": [
+            "arch_agent_harness_2024"
+          ],
+          "retrieved": [
+            "arch_agent_harness_2024",
+            "sys_codex_app_server_2026",
+            "arch_context_engineering_2025",
+            "paradigm_react_2022",
+            "proto_mcp_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.55,
+          "diag": {
+            "max_bm25_graph": 126.82
+          }
+        },
+        {
+          "id": "Q06",
+          "category": "exact_technical",
+          "question": "DeepSeek-V3 全栈工程主线在集群训练和部署上做了哪些优化？",
+          "expected": [
+            "sys_deepseek_v3_pipeline_2024"
+          ],
+          "retrieved": [
+            "sys_deepseek_v3_pipeline_2024",
+            "sys_michelangelo_eta_2017",
+            "sys_megatron_lm_2019",
+            "data_datacomp_2023",
+            "sys_flashattention_2022"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.51,
+          "diag": {
+            "max_bm25_graph": 137.2914
+          }
+        },
+        {
+          "id": "Q07",
+          "category": "exact_technical",
+          "question": "ALCE 基准如何评测检索增强生成中的幻觉抑制与带引文生成？",
+          "expected": [
+            "eval_alce_citation_rag_2023"
+          ],
+          "retrieved": [
+            "eval_alce_citation_rag_2023",
+            "model_rag_2020",
+            "sec_robustness_hallucination_defense",
+            "algo_graphrag_2024",
+            "gov_nist_rmf_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.53,
+          "diag": {
+            "max_bm25_graph": 158.7349
+          }
+        },
+        {
+          "id": "Q08",
+          "category": "exact_technical",
+          "question": "LoRA 低秩适配与权重量化如何降低大模型微调和部署成本？",
+          "expected": [
+            "algo_lora_quant_2021"
+          ],
+          "retrieved": [
+            "algo_lora_quant_2021",
+            "arch_transformer_2017",
+            "model_llama_2023",
+            "model_rt2_vla_2023",
+            "model_vla_generalist_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.7,
+          "diag": {
+            "max_bm25_graph": 136.7832
+          }
+        },
+        {
+          "id": "Q09",
+          "category": "exact_technical",
+          "question": "Mamba 选择性状态空间模型相比传统注意力机制有什么优势？",
+          "expected": [
+            "arch_mamba_ssm_2023"
+          ],
+          "retrieved": [
+            "arch_mamba_ssm_2023",
+            "arch_transformer_2017",
+            "arch_nsa_2025",
+            "arch_mla_nsa_2024",
+            "algo_world_model_control_2020"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.7,
+          "diag": {
+            "max_bm25_graph": 124.9909
+          }
+        },
+        {
+          "id": "Q10",
+          "category": "exact_technical",
+          "question": "Speculative Decoding 投机采样怎样在不损精度前提下加速解码？",
+          "expected": [
+            "algo_speculative_decoding_2023"
+          ],
+          "retrieved": [
+            "algo_speculative_decoding_2023",
+            "sys_paged_attention_vllm_2023",
+            "model_unet_2015",
+            "algo_vae_2013",
+            "model_ldm_sd_2022"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.43,
+          "diag": {
+            "max_bm25_graph": 90.0402
+          }
+        },
+        {
+          "id": "Q11",
+          "category": "exact_technical",
+          "question": "LongMemEval 基准从哪些维度评测智能体的跨会话长期记忆？",
+          "expected": [
+            "eval_longmemeval_2025"
+          ],
+          "retrieved": [
+            "sys_cross_session_memory_arch",
+            "eval_longmemeval_2025",
+            "arch_memgpt_2023",
+            "arch_short_term_working_memory",
+            "sys_dreaming_memory_2026"
+          ],
+          "abstained": false,
+          "hit1": 0.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 0.5,
+          "ndcg5": 0.6309,
+          "latency_ms": 1.56,
+          "diag": {
+            "max_bm25_graph": 100.2738
+          }
+        },
+        {
+          "id": "Q12",
+          "category": "exact_technical",
+          "question": "MemGPT 是如何借鉴操作系统虚拟内存来管理大模型上下文的？",
+          "expected": [
+            "arch_memgpt_2023"
+          ],
+          "retrieved": [
+            "arch_memgpt_2023",
+            "arch_agent_harness_2024",
+            "sys_paged_attention_vllm_2023",
+            "eval_longmemeval_2025",
+            "sys_cross_session_memory_arch"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.69,
+          "diag": {
+            "max_bm25_graph": 86.4153
+          }
+        },
+        {
+          "id": "Q13",
+          "category": "exact_technical",
+          "question": "MYCIN 专家系统如何用确定性因子处理医疗诊断中的不确定性？",
+          "expected": [
+            "sys_mycin_1976"
+          ],
+          "retrieved": [
+            "sys_mycin_1976",
+            "sys_r1_xcon_1982",
+            "event_ai_winters_1973_1988",
+            "algo_resolution_1965",
+            "theory_info_shannon_1948"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.53,
+          "diag": {
+            "max_bm25_graph": 130.7224
+          }
+        },
+        {
+          "id": "Q14",
+          "category": "exact_technical",
+          "question": "3D Gaussian Splatting 如何实现实时辐射场光栅化渲染？",
+          "expected": [
+            "model_3dgs_2023"
+          ],
+          "retrieved": [
+            "model_3dgs_2023",
+            "model_nerf_2020",
+            "algo_sift_2004",
+            "model_clip_2021",
+            "sys_realtime_voice_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.13,
+          "diag": {
+            "max_bm25_graph": 173.9573
+          }
+        },
+        {
+          "id": "Q15",
+          "category": "exact_technical",
+          "question": "Sparse Autoencoder 稀疏自编码器在机制可解释性中起什么作用？",
+          "expected": [
+            "interp_sae_2023"
+          ],
+          "retrieved": [
+            "interp_sae_2023",
+            "algo_vae_2013",
+            "model_moe_mixtral_2024",
+            "eval_osworld_2024",
+            "model_llama_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.27,
+          "diag": {
+            "max_bm25_graph": 131.4583
+          }
+        },
+        {
+          "id": "Q16",
+          "category": "semantic_paraphrase",
+          "question": "不用每次换任务都重新收集标注数据微调权重，只在提示词里给几个示例就能干活的是什么范式？",
+          "expected": [
+            "model_gpt3_2020"
+          ],
+          "retrieved": [
+            "model_gpt3_2020",
+            "paradigm_cot_prompt_2022",
+            "model_llama_2023",
+            "model_bert_2018",
+            "paradigm_scaling_pretrain_2020"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.48,
+          "diag": {
+            "max_bm25_graph": 132.3368
+          }
+        },
+        {
+          "id": "Q17",
+          "category": "semantic_paraphrase",
+          "question": "大模型只靠内部自言自语推理很容易把错误放大，怎么把思考步骤和调用外部环境观察交替起来？",
+          "expected": [
+            "paradigm_react_2022"
+          ],
+          "retrieved": [
+            "paradigm_react_2022",
+            "paradigm_cot_prompt_2022",
+            "model_rag_2020",
+            "arch_agent_harness_2024",
+            "paradigm_rlvr_reasoning_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.57,
+          "diag": {
+            "max_bm25_graph": 124.7687
+          }
+        },
+        {
+          "id": "Q18",
+          "category": "semantic_paraphrase",
+          "question": "把模型能力拆成外挂知识库与参数记忆两部分，先检索实时事实再生成回答以减少胡说八道的方法是什么？",
+          "expected": [
+            "model_rag_2020"
+          ],
+          "retrieved": [
+            "model_rag_2020",
+            "algo_graphrag_2024",
+            "eval_alce_citation_rag_2023",
+            "arch_memgpt_2023",
+            "paradigm_react_2022"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 4.38,
+          "diag": {
+            "max_bm25_graph": 127.0993
+          }
+        },
+        {
+          "id": "Q19",
+          "category": "semantic_paraphrase",
+          "question": "深层网络层数一多梯度传不下去甚至训练退化，靠恒等跳跃连接把输入直接加到输出上的是哪种网络？",
+          "expected": [
+            "arch_resnet_2015"
+          ],
+          "retrieved": [
+            "arch_resnet_2015",
+            "model_unet_2015",
+            "arch_cnn_lenet_1998",
+            "model_alexnet_2012",
+            "arch_rnn_bptt_1990"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.72,
+          "diag": {
+            "max_bm25_graph": 98.0775
+          }
+        },
+        {
+          "id": "Q20",
+          "category": "semantic_paraphrase",
+          "question": "不用写死每个客户端连接 GitHub 和数据库的胶水代码，号称 AI 领域 USB-C 的统一接口标准是什么？",
+          "expected": [
+            "proto_mcp_2024"
+          ],
+          "retrieved": [
+            "proto_mcp_2024",
+            "sys_codex_app_server_2026",
+            "arch_agent_skills_2025",
+            "arch_agent_harness_2024",
+            "proto_function_calling_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.13,
+          "diag": {
+            "max_bm25_graph": 97.593
+          }
+        },
+        {
+          "id": "Q21",
+          "category": "semantic_paraphrase",
+          "question": "千万级高维向量做暴力余弦扫描太慢，借鉴跳表多层高速路思路加快近似近邻查找的是什么索引结构？",
+          "expected": [
+            "algo_hnsw_2018"
+          ],
+          "retrieved": [
+            "algo_hnsw_2018",
+            "sys_recsys_andromeda_2024",
+            "model_rag_2020",
+            "algo_bm25_1994",
+            "sys_xgboost_2016"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.6,
+          "diag": {
+            "max_bm25_graph": 146.9386
+          }
+        },
+        {
+          "id": "Q22",
+          "category": "semantic_paraphrase",
+          "question": "在真实电脑桌面环境中评测智能体操作软件、浏览器和文件系统的基准叫什么？",
+          "expected": [
+            "eval_osworld_2024"
+          ],
+          "retrieved": [
+            "eval_osworld_2024",
+            "eval_longmemeval_2025",
+            "eval_static_benchmarks_helm",
+            "eval_ai_trends_2025_2026",
+            "arch_memgpt_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.05,
+          "diag": {
+            "max_bm25_graph": 141.8631
+          }
+        },
+        {
+          "id": "Q23",
+          "category": "semantic_paraphrase",
+          "question": "通过让一个小模型快速起草多个 token、再由大模型一次并行校验接受来提速的技术是什么？",
+          "expected": [
+            "algo_speculative_decoding_2023"
+          ],
+          "retrieved": [
+            "algo_speculative_decoding_2023",
+            "paradigm_cot_prompt_2022",
+            "sys_paged_attention_vllm_2023",
+            "algo_world_model_control_2020",
+            "eval_metr_frontier_2026"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.58,
+          "diag": {
+            "max_bm25_graph": 85.1925
+          }
+        },
+        {
+          "id": "Q24",
+          "category": "semantic_paraphrase",
+          "question": "不断拿模型自己生成的数据去训练下一代模型，导致分布尾部长尾信息丢失、输出越来越退化是什么现象？",
+          "expected": [
+            "paradigm_synthetic_collapse_2024"
+          ],
+          "retrieved": [
+            "paradigm_synthetic_collapse_2024",
+            "paradigm_scaling_pretrain_2020",
+            "arch_agent_harness_2024",
+            "algo_svm_1995",
+            "arch_memgpt_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.89,
+          "diag": {
+            "max_bm25_graph": 106.2112
+          }
+        },
+        {
+          "id": "Q25",
+          "category": "semantic_paraphrase",
+          "question": "在聊天间隙趁用户不在线时，后台偷偷整理历史记忆、核对原文并纠正错误记忆的机制有哪些？",
+          "expected": [
+            "sys_dreaming_memory_2026",
+            "sys_dreaming_preview_2026_05",
+            "algo_sleeptime_compute_2025"
+          ],
+          "retrieved": [
+            "sys_dreaming_memory_2026",
+            "sys_cross_session_memory_arch",
+            "sys_dreaming_preview_2026_05",
+            "algo_sleeptime_compute_2025",
+            "eval_longmemeval_2025"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 0.906,
+          "latency_ms": 2.18,
+          "diag": {
+            "max_bm25_graph": 126.062
+          }
+        },
+        {
+          "id": "Q26",
+          "category": "semantic_paraphrase",
+          "question": "把工具说明书和工作流封装成模块化技能包，按需渐进加载避免一次性塞爆上下文的是什么设计？",
+          "expected": [
+            "arch_agent_skills_2025"
+          ],
+          "retrieved": [
+            "arch_agent_skills_2025",
+            "proto_mcp_2024",
+            "arch_agent_harness_2024",
+            "arch_context_engineering_2025",
+            "proto_function_calling_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.55,
+          "diag": {
+            "max_bm25_graph": 160.5716
+          }
+        },
+        {
+          "id": "Q27",
+          "category": "semantic_paraphrase",
+          "question": "限制智能体在隔离环境里执行命令，并在删文件、外部写入前强制人类审批确认的工程护栏是什么？",
+          "expected": [
+            "sys_agent_sandbox_permissions"
+          ],
+          "retrieved": [
+            "sys_agent_sandbox_permissions",
+            "arch_agent_harness_2024",
+            "arch_context_engineering_2025",
+            "sys_codex_app_server_2026",
+            "sys_agent_recovery_guardrails"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.44,
+          "diag": {
+            "max_bm25_graph": 136.3902
+          }
+        },
+        {
+          "id": "Q28",
+          "category": "semantic_paraphrase",
+          "question": "用客观可自动判对错的数学和代码测试结果当奖励信号做强化学习，让模型涌现长推理链的范式是什么？",
+          "expected": [
+            "paradigm_rlvr_reasoning_2024",
+            "model_deepseek_r1_2025"
+          ],
+          "retrieved": [
+            "paradigm_rlvr_reasoning_2024",
+            "model_deepseek_r1_2025",
+            "paradigm_rlhf_dpo_2023",
+            "paradigm_test_time_compute_2024",
+            "model_gpt3_2020"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.67,
+          "diag": {
+            "max_bm25_graph": 136.4068
+          }
+        },
+        {
+          "id": "Q29",
+          "category": "semantic_paraphrase",
+          "question": "随机对照现场实验实测开源开发者使用 AI 编程工具到底有没有变快、反而耗时增加的研究是哪个？",
+          "expected": [
+            "eval_metr_field_2025"
+          ],
+          "retrieved": [
+            "eval_metr_field_2025",
+            "eval_metr_frontier_2026",
+            "eval_ai_trends_2025_2026",
+            "gov_ethics_socioeconomic_impact",
+            "sys_dreaming_preview_2026_05"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.44,
+          "diag": {
+            "max_bm25_graph": 156.1292
+          }
+        },
+        {
+          "id": "Q30",
+          "category": "semantic_paraphrase",
+          "question": "把图像切成小块当成词元序列，直接用标准注意力机制统一处理视觉任务而不依赖卷积的是哪个模型？",
+          "expected": [
+            "model_vit_2020"
+          ],
+          "retrieved": [
+            "model_vit_2020",
+            "model_dit_2022",
+            "model_alexnet_2012",
+            "sys_flashattention_2022",
+            "arch_transformer_2017"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.18,
+          "diag": {
+            "max_bm25_graph": 103.531
+          }
+        },
+        {
+          "id": "Q31",
+          "category": "semantic_paraphrase",
+          "question": "把文本描述和图片映射到同一个向量空间，通过对比学习实现零样本图文匹配的代表模型是什么？",
+          "expected": [
+            "model_clip_2021"
+          ],
+          "retrieved": [
+            "model_clip_2021",
+            "model_llava_2023",
+            "model_blip2_2023",
+            "model_dit_2022",
+            "algo_tsne_2008"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.75,
+          "diag": {
+            "max_bm25_graph": 85.5459
+          }
+        },
+        {
+          "id": "Q32",
+          "category": "semantic_paraphrase",
+          "question": "每轮训练一棵新浅树去拟合当前损失函数的负梯度残差，逐步累加提升预测精度的树集成方法是什么？",
+          "expected": [
+            "algo_gbdt_2001"
+          ],
+          "retrieved": [
+            "algo_gbdt_2001",
+            "algo_random_forest_2001",
+            "algo_cart_1984",
+            "sys_michelangelo_eta_2017",
+            "sys_xgboost_2016"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.77,
+          "diag": {
+            "max_bm25_graph": 200.4383
+          }
+        },
+        {
+          "id": "Q33",
+          "category": "semantic_paraphrase",
+          "question": "用已走真实代价加上到终点的乐观启发式估计来引导最短路径搜索、避免盲目扩散的经典算法是什么？",
+          "expected": [
+            "algo_astar_1968"
+          ],
+          "retrieved": [
+            "algo_astar_1968",
+            "algo_uninformed_search_bfs_dfs",
+            "algo_nsga2_evolutionary_2002",
+            "algo_strips_1971",
+            "algo_minimax_alphabeta_1958"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.54,
+          "diag": {
+            "max_bm25_graph": 209.1733
+          }
+        },
+        {
+          "id": "Q34",
+          "category": "semantic_paraphrase",
+          "question": "把生成器和判别器放到零和博弈里互相较量，逼着模型学会合成逼真样本的生成模型叫什么？",
+          "expected": [
+            "algo_gan_2014"
+          ],
+          "retrieved": [
+            "algo_gan_2014",
+            "algo_vae_2013",
+            "model_tacotron2_2018",
+            "paradigm_synthetic_collapse_2024",
+            "algo_ddpm_2020"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.56,
+          "diag": {
+            "max_bm25_graph": 98.0605
+          }
+        },
+        {
+          "id": "Q35",
+          "category": "semantic_paraphrase",
+          "question": "在工厂流水线上做表面瑕疵异常检测，只用正常样本特征库做近邻比对的工业视觉基准与方法是什么？",
+          "expected": [
+            "app_industrial_vision_mvtec_2021"
+          ],
+          "retrieved": [
+            "app_industrial_vision_mvtec_2021",
+            "model_alexnet_2012",
+            "algo_hog_2005",
+            "algo_sift_2004",
+            "app_bmw_figure_humanoid_pilot_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.41,
+          "diag": {
+            "max_bm25_graph": 123.4413
+          }
+        },
+        {
+          "id": "Q36",
+          "category": "lineage_multi_hop",
+          "question": "从 RNN、LSTM 到 Seq2Seq 注意力再到 Transformer，序列建模演进的关键节点有哪些？",
+          "expected": [
+            "arch_rnn_bptt_1990",
+            "arch_lstm_1997",
+            "arch_seq2seq_bahdanau_2014",
+            "arch_transformer_2017"
+          ],
+          "retrieved": [
+            "arch_transformer_2017",
+            "paradigm_shifts_history",
+            "arch_mamba_ssm_2023",
+            "model_vit_2020",
+            "arch_seq2seq_bahdanau_2014"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr5": 1.0,
+          "ndcg5": 0.5414,
+          "latency_ms": 1.62,
+          "diag": {
+            "max_bm25_graph": 71.1759
+          }
+        },
+        {
+          "id": "Q37",
+          "category": "lineage_multi_hop",
+          "question": "RAG 体系中，基础 RAG、语义分块与元数据过滤、GraphRAG 和引文幻觉抑制分别解决什么问题？",
+          "expected": [
+            "model_rag_2020",
+            "sys_rag_chunking_filtering",
+            "algo_graphrag_2024",
+            "eval_alce_citation_rag_2023"
+          ],
+          "retrieved": [
+            "sys_rag_chunking_filtering",
+            "model_rag_2020",
+            "eval_alce_citation_rag_2023",
+            "sec_robustness_hallucination_defense",
+            "algo_graphrag_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 0.9829,
+          "latency_ms": 1.97,
+          "diag": {
+            "max_bm25_graph": 117.0669
+          }
+        },
+        {
+          "id": "Q38",
+          "category": "lineage_multi_hop",
+          "question": "大模型后训练从指令微调 SFT、偏好对齐 RLHF/DPO 到推理时计算扩展是如何演进的？",
+          "expected": [
+            "paradigm_sft_instruct_2022",
+            "paradigm_rlhf_dpo_2023",
+            "paradigm_test_time_compute_2024"
+          ],
+          "retrieved": [
+            "paradigm_rlhf_dpo_2023",
+            "paradigm_sft_instruct_2022",
+            "paradigm_test_time_compute_2024",
+            "paradigm_rlvr_reasoning_2024",
+            "model_llava_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.11,
+          "diag": {
+            "max_bm25_graph": 108.7941
+          }
+        },
+        {
+          "id": "Q39",
+          "category": "lineage_multi_hop",
+          "question": "目标检测从两阶段 Faster R-CNN 到单阶段实时检测 YOLO 的核心思路差异是什么？",
+          "expected": [
+            "model_faster_rcnn_2015",
+            "model_yolo_2016"
+          ],
+          "retrieved": [
+            "model_yolo_2016",
+            "model_faster_rcnn_2015",
+            "model_alexnet_2012",
+            "app_industrial_vision_mvtec_2021",
+            "sys_deepseek_v3_pipeline_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.71,
+          "diag": {
+            "max_bm25_graph": 162.2906
+          }
+        },
+        {
+          "id": "Q40",
+          "category": "lineage_multi_hop",
+          "question": "梯度提升树从 GBDT 演进到 XGBoost 和 LightGBM 做了哪些工程与算法加速？",
+          "expected": [
+            "algo_gbdt_2001",
+            "sys_xgboost_2016",
+            "sys_lightgbm_2017"
+          ],
+          "retrieved": [
+            "algo_gbdt_2001",
+            "sys_xgboost_2016",
+            "sys_lightgbm_2017",
+            "sys_michelangelo_eta_2017",
+            "algo_cart_1984"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.48,
+          "diag": {
+            "max_bm25_graph": 78.4539
+          }
+        },
+        {
+          "id": "Q41",
+          "category": "lineage_multi_hop",
+          "question": "智能体工具调用生态中，Function Calling、MCP 协议与 Agent Skills 各自承担什么层次的职责？",
+          "expected": [
+            "proto_function_calling_2023",
+            "proto_mcp_2024",
+            "arch_agent_skills_2025"
+          ],
+          "retrieved": [
+            "proto_mcp_2024",
+            "sys_codex_app_server_2026",
+            "proto_function_calling_2023",
+            "arch_agent_harness_2024",
+            "arch_agent_skills_2025"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 0.8855,
+          "latency_ms": 1.53,
+          "diag": {
+            "max_bm25_graph": 112.584
+          }
+        },
+        {
+          "id": "Q42",
+          "category": "lineage_multi_hop",
+          "question": "智能体记忆架构如何划分短期工作记忆、跨会话长期记忆和后台记忆整理？",
+          "expected": [
+            "arch_short_term_working_memory",
+            "sys_cross_session_memory_arch",
+            "sys_dreaming_memory_2026"
+          ],
+          "retrieved": [
+            "sys_cross_session_memory_arch",
+            "arch_short_term_working_memory",
+            "sys_dreaming_memory_2026",
+            "arch_memgpt_2023",
+            "sys_dreaming_preview_2026_05"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.98,
+          "diag": {
+            "max_bm25_graph": 200.4504
+          }
+        },
+        {
+          "id": "Q43",
+          "category": "lineage_multi_hop",
+          "question": "视觉语言模型从 CLIP 图文对齐到 BLIP-2 和 LLaVA 视觉指令微调是怎么衔接的？",
+          "expected": [
+            "model_clip_2021",
+            "model_blip2_2023",
+            "model_llava_2023"
+          ],
+          "retrieved": [
+            "model_llava_2023",
+            "model_blip2_2023",
+            "model_clip_2021",
+            "model_rt2_vla_2023",
+            "model_vla_generalist_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.72,
+          "diag": {
+            "max_bm25_graph": 143.0418
+          }
+        },
+        {
+          "id": "Q44",
+          "category": "lineage_multi_hop",
+          "question": "扩散生成模型从 DDPM、潜空间 Stable Diffusion 到 DiT 和 Flow Matching 的演进脉络是什么？",
+          "expected": [
+            "algo_ddpm_2020",
+            "model_ldm_sd_2022",
+            "model_dit_2022",
+            "algo_flow_matching_2023"
+          ],
+          "retrieved": [
+            "model_ldm_sd_2022",
+            "algo_ddpm_2020",
+            "algo_flow_matching_2023",
+            "model_dit_2022",
+            "model_video_world_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.52,
+          "diag": {
+            "max_bm25_graph": 95.3429
+          }
+        },
+        {
+          "id": "Q45",
+          "category": "lineage_multi_hop",
+          "question": "具身智能 VLA 模型从 RT-2 到 OpenVLA 和 pi0.5 经历了哪些升级？",
+          "expected": [
+            "model_rt2_vla_2023",
+            "model_vla_generalist_2024",
+            "model_pi05_vla_2025"
+          ],
+          "retrieved": [
+            "model_vla_generalist_2024",
+            "model_rt2_vla_2023",
+            "app_bmw_figure_humanoid_pilot_2024",
+            "model_pi05_vla_2025",
+            "algo_world_model_control_2020"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 0.9675,
+          "latency_ms": 1.24,
+          "diag": {
+            "max_bm25_graph": 68.3347
+          }
+        },
+        {
+          "id": "Q46",
+          "category": "lineage_multi_hop",
+          "question": "神经辐射场 NeRF 和 3D Gaussian Splatting 在三维重建与渲染速度上有什么区别？",
+          "expected": [
+            "model_nerf_2020",
+            "model_3dgs_2023"
+          ],
+          "retrieved": [
+            "model_nerf_2020",
+            "model_3dgs_2023",
+            "algo_sift_2004",
+            "app_alphafold2_2021",
+            "algo_flow_matching_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.4,
+          "diag": {
+            "max_bm25_graph": 147.04
+          }
+        },
+        {
+          "id": "Q47",
+          "category": "lineage_multi_hop",
+          "question": "信息检索从经典词法 BM25 到 HNSW 向量索引和 Meta Andromeda 个性化检索引擎是如何发展的？",
+          "expected": [
+            "algo_bm25_1994",
+            "algo_hnsw_2018",
+            "sys_recsys_andromeda_2024"
+          ],
+          "retrieved": [
+            "sys_recsys_andromeda_2024",
+            "algo_hnsw_2018",
+            "algo_bm25_1994",
+            "sys_recsys_andromeda_2026",
+            "model_rag_2020"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.8,
+          "diag": {
+            "max_bm25_graph": 168.9835
+          }
+        },
+        {
+          "id": "Q48",
+          "category": "lineage_multi_hop",
+          "question": "早期符号 AI 从逻辑理论机、归结原理到 MYCIN 和 R1/XCON 生产级专家系统的发展过程是什么？",
+          "expected": [
+            "sys_logic_theorist_1956",
+            "algo_resolution_1965",
+            "sys_mycin_1976",
+            "sys_r1_xcon_1982"
+          ],
+          "retrieved": [
+            "sys_r1_xcon_1982",
+            "sys_logic_theorist_1956",
+            "algo_resolution_1965",
+            "event_ai_winters_1973_1988",
+            "sys_mycin_1976"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 0.9829,
+          "latency_ms": 2.07,
+          "diag": {
+            "max_bm25_graph": 122.6593
+          }
+        },
+        {
+          "id": "Q49",
+          "category": "lineage_multi_hop",
+          "question": "Agent Harness 脚手架里，上下文工程、沙盒权限门控与错误重试护栏分别管什么？",
+          "expected": [
+            "arch_agent_harness_2024",
+            "arch_context_engineering_2025",
+            "sys_agent_sandbox_permissions",
+            "sys_agent_recovery_guardrails"
+          ],
+          "retrieved": [
+            "arch_agent_harness_2024",
+            "sys_agent_recovery_guardrails",
+            "arch_context_engineering_2025",
+            "sys_agent_sandbox_permissions",
+            "sys_codex_app_server_2026"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.9,
+          "diag": {
+            "max_bm25_graph": 159.9576
+          }
+        },
+        {
+          "id": "Q50",
+          "category": "lineage_multi_hop",
+          "question": "大规模分布式训练从 DistBelief、Megatron-LM 到 DeepSeek-V3 全栈训练主线是如何演进的？",
+          "expected": [
+            "sys_distbelief_2012",
+            "sys_megatron_lm_2019",
+            "sys_deepseek_v3_pipeline_2024"
+          ],
+          "retrieved": [
+            "sys_distbelief_2012",
+            "sys_deepseek_v3_pipeline_2024",
+            "sys_megatron_lm_2019",
+            "sys_flashattention_2022",
+            "algo_word2vec_2013"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.67,
+          "diag": {
+            "max_bm25_graph": 94.1791
+          }
+        },
+        {
+          "id": "Q51",
+          "category": "out_of_kb_negative",
+          "question": "如何配置 Kubernetes Ingress Nginx 的 HTTPS 证书自动续期与限流策略？",
+          "expected": [],
+          "retrieved": [
+            "sys_agent_recovery_guardrails",
+            "algo_ppo_2017",
+            "algo_dreamer_v1_2019",
+            "model_world_models_2018",
+            "algo_strips_1971"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.19,
+          "diag": {
+            "max_bm25_graph": 18.5169
+          }
+        },
+        {
+          "id": "Q52",
+          "category": "out_of_kb_negative",
+          "question": "Redis Cluster 集群在做主从切换和哈希槽迁移时如何避免脑裂？",
+          "expected": [],
+          "retrieved": [
+            "sys_deepseek_v3_pipeline_2024",
+            "theory_scm_2000",
+            "algo_svm_1995",
+            "algo_dreamerv3_2023",
+            "algo_random_forest_2001"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.27,
+          "diag": {
+            "max_bm25_graph": 19.4868
+          }
+        },
+        {
+          "id": "Q53",
+          "category": "out_of_kb_negative",
+          "question": "MySQL InnoDB 的 MVCC ReadView 与间隙锁如何防止幻读？",
+          "expected": [],
+          "retrieved": [
+            "sec_robustness_hallucination_defense",
+            "sys_agent_sandbox_permissions",
+            "sys_dreaming_preview_2026_05",
+            "theory_vc_1971",
+            "sys_cross_session_memory_arch"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 0.67,
+          "diag": {
+            "max_bm25_graph": 11.6579
+          }
+        },
+        {
+          "id": "Q54",
+          "category": "out_of_kb_negative",
+          "question": "Kafka ISR 副本同步机制和消费者组 Rebalance 协议的具体步骤是什么？",
+          "expected": [],
+          "retrieved": [
+            "sys_codex_app_server_2026",
+            "proto_mcp_2024",
+            "theory_three_schools_history",
+            "arch_agent_harness_2024",
+            "model_3dgs_2023"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.32,
+          "diag": {
+            "max_bm25_graph": 43.9933
+          }
+        },
+        {
+          "id": "Q55",
+          "category": "out_of_kb_negative",
+          "question": "2026 年沪深 300 指数成分股半年定期调整的具体市值门槛是什么？",
+          "expected": [],
+          "retrieved": [
+            "sys_dreaming_memory_2026",
+            "sys_dreaming_preview_2026_05",
+            "sys_recsys_andromeda_2026",
+            "eval_ai_trends_2025_2026",
+            "arch_agent_skills_2025"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.57,
+          "diag": {
+            "max_bm25_graph": 28.011
+          }
+        },
+        {
+          "id": "Q56",
+          "category": "out_of_kb_negative",
+          "question": "React 19 Server Actions 与 Next.js App Router 缓存失效怎么配合使用？",
+          "expected": [],
+          "retrieved": [
+            "sys_codex_app_server_2026",
+            "arch_agent_harness_2024",
+            "paradigm_react_2022",
+            "sys_agent_sandbox_permissions",
+            "proto_mcp_2024"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 0.98,
+          "diag": {
+            "max_bm25_graph": 30.8599
+          }
+        },
+        {
+          "id": "Q57",
+          "category": "out_of_kb_negative",
+          "question": "中国民法典中关于房屋租赁合同优先购买权的行使期限是多久？",
+          "expected": [],
+          "retrieved": [
+            "algo_uninformed_search_bfs_dfs",
+            "sys_shakey_1969",
+            "gov_nist_rmf_2023",
+            "algo_graphrag_2024",
+            "algo_slam_2006"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.62,
+          "diag": {
+            "max_bm25_graph": 17.7873
+          }
+        },
+        {
+          "id": "Q58",
+          "category": "out_of_kb_negative",
+          "question": "Go 语言 GMP 调度器中 work stealing 和系统调用阻塞的切换细节是什么？",
+          "expected": [],
+          "retrieved": [
+            "model_llava_2023",
+            "model_blip2_2023",
+            "model_clip_2021",
+            "arch_multi_agent_2024",
+            "sys_deepseek_v3_pipeline_2024"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.26,
+          "diag": {
+            "max_bm25_graph": 30.6461
+          }
+        },
+        {
+          "id": "Q59",
+          "category": "out_of_kb_negative",
+          "question": "Spring Boot 3 集成 Spring Security OAuth2 Resource Server 如何自定义 JWT 校验？",
+          "expected": [],
+          "retrieved": [
+            "sys_codex_app_server_2026",
+            "proto_mcp_2024",
+            "arch_agent_harness_2024",
+            "sys_realtime_voice_2024",
+            "eval_alce_citation_rag_2023"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 0.95,
+          "diag": {
+            "max_bm25_graph": 25.4772
+          }
+        },
+        {
+          "id": "Q60",
+          "category": "out_of_kb_negative",
+          "question": "手冲咖啡中浅烘耶加雪菲的理想水温、研磨度与三段式注水比例是多少？",
+          "expected": [],
+          "retrieved": [
+            "sys_megatron_lm_2019",
+            "proto_mcp_2024",
+            "sys_deepseek_v3_pipeline_2024",
+            "sys_paged_attention_vllm_2023",
+            "sys_cross_session_memory_arch"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.75,
+          "diag": {
+            "max_bm25_graph": 22.8424
+          }
+        }
+      ]
+    },
+    "dense_svd_semantic": {
+      "overall_positive": {
+        "hit1": 0.98,
+        "hit3": 1.0,
+        "hit5": 1.0,
+        "recall5": 0.9783,
+        "mrr5": 0.99,
+        "ndcg5": 0.9721,
+        "false_abstention_rate": 0.0
+      },
+      "overall_negative": {
+        "abstention_accuracy": 0.0
+      },
+      "citation_grounding_rate": 1.0,
+      "latency_ms": {
+        "p50": 2.26,
+        "p95": 3.53
+      },
+      "by_category": {
+        "exact_technical": {
+          "count": 15,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0
+        },
+        "semantic_paraphrase": {
+          "count": 20,
+          "hit1": 0.95,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 0.975,
+          "ndcg5": 0.9866
+        },
+        "lineage_multi_hop": {
+          "count": 15,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 0.9278,
+          "mrr5": 1.0,
+          "ndcg5": 0.9247
+        },
+        "out_of_kb_negative": {
+          "count": 10,
+          "abstention_accuracy": 0.0
+        }
+      },
+      "per_query": [
+        {
+          "id": "Q01",
+          "category": "exact_technical",
+          "question": "FlashAttention 如何在不改变数学结果的前提下减少显存读写？",
+          "expected": [
+            "sys_flashattention_2022"
+          ],
+          "retrieved": [
+            "sys_flashattention_2022",
+            "theory_scm_2000",
+            "sys_paged_attention_vllm_2023",
+            "algo_speculative_decoding_2023",
+            "fo_logic_formal"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.28,
+          "diag": {
+            "max_dense": 0.485
+          }
+        },
+        {
+          "id": "Q02",
+          "category": "exact_technical",
+          "question": "MCP 模型上下文协议解决了什么集成痛点？",
+          "expected": [
+            "proto_mcp_2024"
+          ],
+          "retrieved": [
+            "proto_mcp_2024",
+            "arch_context_engineering_2025",
+            "sys_codex_app_server_2026",
+            "model_gpt3_2020",
+            "algo_crf_2001"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.02,
+          "diag": {
+            "max_dense": 0.6635
+          }
+        },
+        {
+          "id": "Q03",
+          "category": "exact_technical",
+          "question": "PagedAttention 和 vLLM 是如何优化大模型推理显存利用率的？",
+          "expected": [
+            "sys_paged_attention_vllm_2023"
+          ],
+          "retrieved": [
+            "sys_paged_attention_vllm_2023",
+            "sys_flashattention_2022",
+            "algo_speculative_decoding_2023",
+            "algo_lora_quant_2021",
+            "arch_memgpt_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.78,
+          "diag": {
+            "max_dense": 0.5916
+          }
+        },
+        {
+          "id": "Q04",
+          "category": "exact_technical",
+          "question": "HNSW 分层可导航小世界图是如何实现高效向量近邻检索的？",
+          "expected": [
+            "algo_hnsw_2018"
+          ],
+          "retrieved": [
+            "algo_hnsw_2018",
+            "algo_sift_2004",
+            "sys_shakey_1969",
+            "sys_recsys_andromeda_2024",
+            "algo_word2vec_2013"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.23,
+          "diag": {
+            "max_dense": 0.7449
+          }
+        },
+        {
+          "id": "Q05",
+          "category": "exact_technical",
+          "question": "Agent Harness 智能体运行脚手架包含哪些核心工程机制？",
+          "expected": [
+            "arch_agent_harness_2024"
+          ],
+          "retrieved": [
+            "arch_agent_harness_2024",
+            "sys_agent_recovery_guardrails",
+            "sys_codex_app_server_2026",
+            "eval_osworld_2024",
+            "sys_agent_sandbox_permissions"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.11,
+          "diag": {
+            "max_dense": 0.736
+          }
+        },
+        {
+          "id": "Q06",
+          "category": "exact_technical",
+          "question": "DeepSeek-V3 全栈工程主线在集群训练和部署上做了哪些优化？",
+          "expected": [
+            "sys_deepseek_v3_pipeline_2024"
+          ],
+          "retrieved": [
+            "sys_deepseek_v3_pipeline_2024",
+            "model_deepseek_r1_2025",
+            "paradigm_rlvr_reasoning_2024",
+            "sys_michelangelo_eta_2017",
+            "sys_distbelief_2012"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.04,
+          "diag": {
+            "max_dense": 0.6963
+          }
+        },
+        {
+          "id": "Q07",
+          "category": "exact_technical",
+          "question": "ALCE 基准如何评测检索增强生成中的幻觉抑制与带引文生成？",
+          "expected": [
+            "eval_alce_citation_rag_2023"
+          ],
+          "retrieved": [
+            "eval_alce_citation_rag_2023",
+            "sec_robustness_hallucination_defense",
+            "model_rag_2020",
+            "gov_nist_rmf_2023",
+            "app_industrial_vision_mvtec_2021"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.1,
+          "diag": {
+            "max_dense": 0.783
+          }
+        },
+        {
+          "id": "Q08",
+          "category": "exact_technical",
+          "question": "LoRA 低秩适配与权重量化如何降低大模型微调和部署成本？",
+          "expected": [
+            "algo_lora_quant_2021"
+          ],
+          "retrieved": [
+            "algo_lora_quant_2021",
+            "model_llama_2023",
+            "algo_speculative_decoding_2023",
+            "model_vla_generalist_2024",
+            "model_rt2_vla_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.26,
+          "diag": {
+            "max_dense": 0.7549
+          }
+        },
+        {
+          "id": "Q09",
+          "category": "exact_technical",
+          "question": "Mamba 选择性状态空间模型相比传统注意力机制有什么优势？",
+          "expected": [
+            "arch_mamba_ssm_2023"
+          ],
+          "retrieved": [
+            "arch_mamba_ssm_2023",
+            "arch_mla_nsa_2024",
+            "algo_dreamer_v1_2019",
+            "arch_nsa_2025",
+            "model_world_models_2018"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.34,
+          "diag": {
+            "max_dense": 0.725
+          }
+        },
+        {
+          "id": "Q10",
+          "category": "exact_technical",
+          "question": "Speculative Decoding 投机采样怎样在不损精度前提下加速解码？",
+          "expected": [
+            "algo_speculative_decoding_2023"
+          ],
+          "retrieved": [
+            "algo_speculative_decoding_2023",
+            "algo_vae_2013",
+            "proto_function_calling_2023",
+            "model_whisper_2022",
+            "model_encodec_2022"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.02,
+          "diag": {
+            "max_dense": 0.7388
+          }
+        },
+        {
+          "id": "Q11",
+          "category": "exact_technical",
+          "question": "LongMemEval 基准从哪些维度评测智能体的跨会话长期记忆？",
+          "expected": [
+            "eval_longmemeval_2025"
+          ],
+          "retrieved": [
+            "eval_longmemeval_2025",
+            "sys_cross_session_memory_arch",
+            "arch_short_term_working_memory",
+            "arch_memgpt_2023",
+            "sys_dreaming_memory_2026"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.21,
+          "diag": {
+            "max_dense": 0.6782
+          }
+        },
+        {
+          "id": "Q12",
+          "category": "exact_technical",
+          "question": "MemGPT 是如何借鉴操作系统虚拟内存来管理大模型上下文的？",
+          "expected": [
+            "arch_memgpt_2023"
+          ],
+          "retrieved": [
+            "arch_memgpt_2023",
+            "sys_paged_attention_vllm_2023",
+            "arch_context_engineering_2025",
+            "sys_cross_session_memory_arch",
+            "sys_agent_sandbox_permissions"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.24,
+          "diag": {
+            "max_dense": 0.7215
+          }
+        },
+        {
+          "id": "Q13",
+          "category": "exact_technical",
+          "question": "MYCIN 专家系统如何用确定性因子处理医疗诊断中的不确定性？",
+          "expected": [
+            "sys_mycin_1976"
+          ],
+          "retrieved": [
+            "sys_mycin_1976",
+            "sys_r1_xcon_1982",
+            "theory_info_shannon_1948",
+            "event_ai_winters_1973_1988",
+            "sys_agent_recovery_guardrails"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.04,
+          "diag": {
+            "max_dense": 0.6381
+          }
+        },
+        {
+          "id": "Q14",
+          "category": "exact_technical",
+          "question": "3D Gaussian Splatting 如何实现实时辐射场光栅化渲染？",
+          "expected": [
+            "model_3dgs_2023"
+          ],
+          "retrieved": [
+            "model_3dgs_2023",
+            "model_nerf_2020",
+            "app_alphafold2_2021",
+            "model_clip_2021",
+            "eval_metr_field_2025"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.7,
+          "diag": {
+            "max_dense": 0.7873
+          }
+        },
+        {
+          "id": "Q15",
+          "category": "exact_technical",
+          "question": "Sparse Autoencoder 稀疏自编码器在机制可解释性中起什么作用？",
+          "expected": [
+            "interp_sae_2023"
+          ],
+          "retrieved": [
+            "interp_sae_2023",
+            "algo_vae_2013",
+            "model_moe_mixtral_2024",
+            "model_encodec_2022",
+            "arch_nsa_2025"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.87,
+          "diag": {
+            "max_dense": 0.7113
+          }
+        },
+        {
+          "id": "Q16",
+          "category": "semantic_paraphrase",
+          "question": "不用每次换任务都重新收集标注数据微调权重，只在提示词里给几个示例就能干活的是什么范式？",
+          "expected": [
+            "model_gpt3_2020"
+          ],
+          "retrieved": [
+            "model_gpt3_2020",
+            "paradigm_scaling_pretrain_2020",
+            "paradigm_sft_instruct_2022",
+            "model_whisper_2022",
+            "model_bert_2018"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.15,
+          "diag": {
+            "max_dense": 0.6748
+          }
+        },
+        {
+          "id": "Q17",
+          "category": "semantic_paraphrase",
+          "question": "大模型只靠内部自言自语推理很容易把错误放大，怎么把思考步骤和调用外部环境观察交替起来？",
+          "expected": [
+            "paradigm_react_2022"
+          ],
+          "retrieved": [
+            "paradigm_react_2022",
+            "paradigm_cot_prompt_2022",
+            "sys_agent_recovery_guardrails",
+            "paradigm_test_time_compute_2024",
+            "concept_turing_test_1950"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.18,
+          "diag": {
+            "max_dense": 0.6335
+          }
+        },
+        {
+          "id": "Q18",
+          "category": "semantic_paraphrase",
+          "question": "把模型能力拆成外挂知识库与参数记忆两部分，先检索实时事实再生成回答以减少胡说八道的方法是什么？",
+          "expected": [
+            "model_rag_2020"
+          ],
+          "retrieved": [
+            "model_rag_2020",
+            "algo_graphrag_2024",
+            "sys_cross_session_memory_arch",
+            "eval_alce_citation_rag_2023",
+            "eval_longmemeval_2025"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.44,
+          "diag": {
+            "max_dense": 0.6468
+          }
+        },
+        {
+          "id": "Q19",
+          "category": "semantic_paraphrase",
+          "question": "深层网络层数一多梯度传不下去甚至训练退化，靠恒等跳跃连接把输入直接加到输出上的是哪种网络？",
+          "expected": [
+            "arch_resnet_2015"
+          ],
+          "retrieved": [
+            "arch_resnet_2015",
+            "model_unet_2015",
+            "arch_cnn_lenet_1998",
+            "algo_batchnorm_2015",
+            "model_alexnet_2012"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.46,
+          "diag": {
+            "max_dense": 0.6253
+          }
+        },
+        {
+          "id": "Q20",
+          "category": "semantic_paraphrase",
+          "question": "不用写死每个客户端连接 GitHub 和数据库的胶水代码，号称 AI 领域 USB-C 的统一接口标准是什么？",
+          "expected": [
+            "proto_mcp_2024"
+          ],
+          "retrieved": [
+            "proto_mcp_2024",
+            "sys_codex_app_server_2026",
+            "model_codex_2021",
+            "arch_agent_skills_2025",
+            "paradigm_synthetic_collapse_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.61,
+          "diag": {
+            "max_dense": 0.5575
+          }
+        },
+        {
+          "id": "Q21",
+          "category": "semantic_paraphrase",
+          "question": "千万级高维向量做暴力余弦扫描太慢，借鉴跳表多层高速路思路加快近似近邻查找的是什么索引结构？",
+          "expected": [
+            "algo_hnsw_2018"
+          ],
+          "retrieved": [
+            "algo_hnsw_2018",
+            "sys_xgboost_2016",
+            "sys_lightgbm_2017",
+            "algo_word2vec_2013",
+            "algo_tsne_2008"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 4.18,
+          "diag": {
+            "max_dense": 0.6821
+          }
+        },
+        {
+          "id": "Q22",
+          "category": "semantic_paraphrase",
+          "question": "在真实电脑桌面环境中评测智能体操作软件、浏览器和文件系统的基准叫什么？",
+          "expected": [
+            "eval_osworld_2024"
+          ],
+          "retrieved": [
+            "eval_osworld_2024",
+            "eval_longmemeval_2025",
+            "agent_computer_use_2024",
+            "agent_uitars_2025",
+            "sys_codex_app_server_2026"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.49,
+          "diag": {
+            "max_dense": 0.7272
+          }
+        },
+        {
+          "id": "Q23",
+          "category": "semantic_paraphrase",
+          "question": "通过让一个小模型快速起草多个 token、再由大模型一次并行校验接受来提速的技术是什么？",
+          "expected": [
+            "algo_speculative_decoding_2023"
+          ],
+          "retrieved": [
+            "algo_speculative_decoding_2023",
+            "paradigm_cot_prompt_2022",
+            "model_llama_2023",
+            "model_rt2_vla_2023",
+            "sys_paged_attention_vllm_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.08,
+          "diag": {
+            "max_dense": 0.5536
+          }
+        },
+        {
+          "id": "Q24",
+          "category": "semantic_paraphrase",
+          "question": "不断拿模型自己生成的数据去训练下一代模型，导致分布尾部长尾信息丢失、输出越来越退化是什么现象？",
+          "expected": [
+            "paradigm_synthetic_collapse_2024"
+          ],
+          "retrieved": [
+            "paradigm_synthetic_collapse_2024",
+            "paradigm_test_time_compute_2024",
+            "algo_vae_2013",
+            "data_datacomp_2023",
+            "theory_info_shannon_1948"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.53,
+          "diag": {
+            "max_dense": 0.6065
+          }
+        },
+        {
+          "id": "Q25",
+          "category": "semantic_paraphrase",
+          "question": "在聊天间隙趁用户不在线时，后台偷偷整理历史记忆、核对原文并纠正错误记忆的机制有哪些？",
+          "expected": [
+            "sys_dreaming_memory_2026",
+            "sys_dreaming_preview_2026_05",
+            "algo_sleeptime_compute_2025"
+          ],
+          "retrieved": [
+            "sys_cross_session_memory_arch",
+            "sys_dreaming_memory_2026",
+            "sys_dreaming_preview_2026_05",
+            "algo_sleeptime_compute_2025",
+            "arch_memgpt_2023"
+          ],
+          "abstained": false,
+          "hit1": 0.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 0.5,
+          "ndcg5": 0.7328,
+          "latency_ms": 2.77,
+          "diag": {
+            "max_dense": 0.5934
+          }
+        },
+        {
+          "id": "Q26",
+          "category": "semantic_paraphrase",
+          "question": "把工具说明书和工作流封装成模块化技能包，按需渐进加载避免一次性塞爆上下文的是什么设计？",
+          "expected": [
+            "arch_agent_skills_2025"
+          ],
+          "retrieved": [
+            "arch_agent_skills_2025",
+            "arch_context_engineering_2025",
+            "arch_agent_harness_2024",
+            "arch_multi_agent_2024",
+            "app_bmw_figure_humanoid_pilot_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.09,
+          "diag": {
+            "max_dense": 0.711
+          }
+        },
+        {
+          "id": "Q27",
+          "category": "semantic_paraphrase",
+          "question": "限制智能体在隔离环境里执行命令，并在删文件、外部写入前强制人类审批确认的工程护栏是什么？",
+          "expected": [
+            "sys_agent_sandbox_permissions"
+          ],
+          "retrieved": [
+            "sys_agent_sandbox_permissions",
+            "arch_agent_harness_2024",
+            "sys_codex_app_server_2026",
+            "sys_agent_recovery_guardrails",
+            "arch_context_engineering_2025"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.96,
+          "diag": {
+            "max_dense": 0.5815
+          }
+        },
+        {
+          "id": "Q28",
+          "category": "semantic_paraphrase",
+          "question": "用客观可自动判对错的数学和代码测试结果当奖励信号做强化学习，让模型涌现长推理链的范式是什么？",
+          "expected": [
+            "paradigm_rlvr_reasoning_2024",
+            "model_deepseek_r1_2025"
+          ],
+          "retrieved": [
+            "paradigm_rlvr_reasoning_2024",
+            "model_deepseek_r1_2025",
+            "paradigm_rlhf_dpo_2023",
+            "paradigm_test_time_compute_2024",
+            "algo_world_model_control_2020"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.16,
+          "diag": {
+            "max_dense": 0.6427
+          }
+        },
+        {
+          "id": "Q29",
+          "category": "semantic_paraphrase",
+          "question": "随机对照现场实验实测开源开发者使用 AI 编程工具到底有没有变快、反而耗时增加的研究是哪个？",
+          "expected": [
+            "eval_metr_field_2025"
+          ],
+          "retrieved": [
+            "eval_metr_field_2025",
+            "eval_ai_trends_2025_2026",
+            "eval_metr_frontier_2026",
+            "gov_ethics_socioeconomic_impact",
+            "proto_function_calling_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.92,
+          "diag": {
+            "max_dense": 0.7456
+          }
+        },
+        {
+          "id": "Q30",
+          "category": "semantic_paraphrase",
+          "question": "把图像切成小块当成词元序列，直接用标准注意力机制统一处理视觉任务而不依赖卷积的是哪个模型？",
+          "expected": [
+            "model_vit_2020"
+          ],
+          "retrieved": [
+            "model_vit_2020",
+            "arch_transformer_2017",
+            "model_dit_2022",
+            "arch_mla_nsa_2024",
+            "arch_nsa_2025"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.66,
+          "diag": {
+            "max_dense": 0.5559
+          }
+        },
+        {
+          "id": "Q31",
+          "category": "semantic_paraphrase",
+          "question": "把文本描述和图片映射到同一个向量空间，通过对比学习实现零样本图文匹配的代表模型是什么？",
+          "expected": [
+            "model_clip_2021"
+          ],
+          "retrieved": [
+            "model_clip_2021",
+            "algo_tsne_2008",
+            "model_blip2_2023",
+            "model_whisper_2022",
+            "model_rt2_vla_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.16,
+          "diag": {
+            "max_dense": 0.5168
+          }
+        },
+        {
+          "id": "Q32",
+          "category": "semantic_paraphrase",
+          "question": "每轮训练一棵新浅树去拟合当前损失函数的负梯度残差，逐步累加提升预测精度的树集成方法是什么？",
+          "expected": [
+            "algo_gbdt_2001"
+          ],
+          "retrieved": [
+            "algo_gbdt_2001",
+            "algo_random_forest_2001",
+            "arch_resnet_2015",
+            "sys_lightgbm_2017",
+            "algo_cart_1984"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.08,
+          "diag": {
+            "max_dense": 0.7379
+          }
+        },
+        {
+          "id": "Q33",
+          "category": "semantic_paraphrase",
+          "question": "用已走真实代价加上到终点的乐观启发式估计来引导最短路径搜索、避免盲目扩散的经典算法是什么？",
+          "expected": [
+            "algo_astar_1968"
+          ],
+          "retrieved": [
+            "algo_astar_1968",
+            "algo_uninformed_search_bfs_dfs",
+            "sys_logic_theorist_1956",
+            "algo_nsga2_evolutionary_2002",
+            "algo_mcts_uct_2006"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.92,
+          "diag": {
+            "max_dense": 0.7913
+          }
+        },
+        {
+          "id": "Q34",
+          "category": "semantic_paraphrase",
+          "question": "把生成器和判别器放到零和博弈里互相较量，逼着模型学会合成逼真样本的生成模型叫什么？",
+          "expected": [
+            "algo_gan_2014"
+          ],
+          "retrieved": [
+            "algo_gan_2014",
+            "model_encodec_2022",
+            "algo_vae_2013",
+            "algo_ddpm_2020",
+            "paradigm_synthetic_collapse_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.91,
+          "diag": {
+            "max_dense": 0.7361
+          }
+        },
+        {
+          "id": "Q35",
+          "category": "semantic_paraphrase",
+          "question": "在工厂流水线上做表面瑕疵异常检测，只用正常样本特征库做近邻比对的工业视觉基准与方法是什么？",
+          "expected": [
+            "app_industrial_vision_mvtec_2021"
+          ],
+          "retrieved": [
+            "app_industrial_vision_mvtec_2021",
+            "app_bmw_figure_humanoid_pilot_2024",
+            "algo_sift_2004",
+            "model_yolo_2016",
+            "data_imagenet_2009"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.86,
+          "diag": {
+            "max_dense": 0.6462
+          }
+        },
+        {
+          "id": "Q36",
+          "category": "lineage_multi_hop",
+          "question": "从 RNN、LSTM 到 Seq2Seq 注意力再到 Transformer，序列建模演进的关键节点有哪些？",
+          "expected": [
+            "arch_rnn_bptt_1990",
+            "arch_lstm_1997",
+            "arch_seq2seq_bahdanau_2014",
+            "arch_transformer_2017"
+          ],
+          "retrieved": [
+            "arch_transformer_2017",
+            "arch_seq2seq_bahdanau_2014",
+            "model_vit_2020",
+            "model_tacotron2_2018",
+            "sys_flashattention_2022"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr5": 1.0,
+          "ndcg5": 0.6367,
+          "latency_ms": 2.07,
+          "diag": {
+            "max_dense": 0.5546
+          }
+        },
+        {
+          "id": "Q37",
+          "category": "lineage_multi_hop",
+          "question": "RAG 体系中，基础 RAG、语义分块与元数据过滤、GraphRAG 和引文幻觉抑制分别解决什么问题？",
+          "expected": [
+            "model_rag_2020",
+            "sys_rag_chunking_filtering",
+            "algo_graphrag_2024",
+            "eval_alce_citation_rag_2023"
+          ],
+          "retrieved": [
+            "sys_rag_chunking_filtering",
+            "algo_graphrag_2024",
+            "sec_robustness_hallucination_defense",
+            "eval_alce_citation_rag_2023",
+            "model_rag_2020"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 0.9558,
+          "latency_ms": 2.47,
+          "diag": {
+            "max_dense": 0.5279
+          }
+        },
+        {
+          "id": "Q38",
+          "category": "lineage_multi_hop",
+          "question": "大模型后训练从指令微调 SFT、偏好对齐 RLHF/DPO 到推理时计算扩展是如何演进的？",
+          "expected": [
+            "paradigm_sft_instruct_2022",
+            "paradigm_rlhf_dpo_2023",
+            "paradigm_test_time_compute_2024"
+          ],
+          "retrieved": [
+            "paradigm_sft_instruct_2022",
+            "model_llava_2023",
+            "paradigm_rlhf_dpo_2023",
+            "paradigm_scaling_pretrain_2020",
+            "model_gpt3_2020"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 0.6667,
+          "mrr5": 1.0,
+          "ndcg5": 0.7039,
+          "latency_ms": 2.52,
+          "diag": {
+            "max_dense": 0.5985
+          }
+        },
+        {
+          "id": "Q39",
+          "category": "lineage_multi_hop",
+          "question": "目标检测从两阶段 Faster R-CNN 到单阶段实时检测 YOLO 的核心思路差异是什么？",
+          "expected": [
+            "model_faster_rcnn_2015",
+            "model_yolo_2016"
+          ],
+          "retrieved": [
+            "model_yolo_2016",
+            "model_faster_rcnn_2015",
+            "app_industrial_vision_mvtec_2021",
+            "sys_deepseek_v3_pipeline_2024",
+            "algo_nsga2_evolutionary_2002"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.19,
+          "diag": {
+            "max_dense": 0.7918
+          }
+        },
+        {
+          "id": "Q40",
+          "category": "lineage_multi_hop",
+          "question": "梯度提升树从 GBDT 演进到 XGBoost 和 LightGBM 做了哪些工程与算法加速？",
+          "expected": [
+            "algo_gbdt_2001",
+            "sys_xgboost_2016",
+            "sys_lightgbm_2017"
+          ],
+          "retrieved": [
+            "algo_gbdt_2001",
+            "sys_xgboost_2016",
+            "sys_lightgbm_2017",
+            "algo_random_forest_2001",
+            "sys_michelangelo_eta_2017"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.98,
+          "diag": {
+            "max_dense": 0.6298
+          }
+        },
+        {
+          "id": "Q41",
+          "category": "lineage_multi_hop",
+          "question": "智能体工具调用生态中，Function Calling、MCP 协议与 Agent Skills 各自承担什么层次的职责？",
+          "expected": [
+            "proto_function_calling_2023",
+            "proto_mcp_2024",
+            "arch_agent_skills_2025"
+          ],
+          "retrieved": [
+            "proto_mcp_2024",
+            "proto_function_calling_2023",
+            "sys_codex_app_server_2026",
+            "arch_context_engineering_2025",
+            "arch_agent_skills_2025"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 0.9469,
+          "latency_ms": 2.02,
+          "diag": {
+            "max_dense": 0.4705
+          }
+        },
+        {
+          "id": "Q42",
+          "category": "lineage_multi_hop",
+          "question": "智能体记忆架构如何划分短期工作记忆、跨会话长期记忆和后台记忆整理？",
+          "expected": [
+            "arch_short_term_working_memory",
+            "sys_cross_session_memory_arch",
+            "sys_dreaming_memory_2026"
+          ],
+          "retrieved": [
+            "sys_cross_session_memory_arch",
+            "arch_short_term_working_memory",
+            "sys_dreaming_memory_2026",
+            "sys_dreaming_preview_2026_05",
+            "eval_longmemeval_2025"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.46,
+          "diag": {
+            "max_dense": 0.6887
+          }
+        },
+        {
+          "id": "Q43",
+          "category": "lineage_multi_hop",
+          "question": "视觉语言模型从 CLIP 图文对齐到 BLIP-2 和 LLaVA 视觉指令微调是怎么衔接的？",
+          "expected": [
+            "model_clip_2021",
+            "model_blip2_2023",
+            "model_llava_2023"
+          ],
+          "retrieved": [
+            "model_llava_2023",
+            "model_blip2_2023",
+            "paradigm_sft_instruct_2022",
+            "model_clip_2021",
+            "model_rt2_vla_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 0.9675,
+          "latency_ms": 2.06,
+          "diag": {
+            "max_dense": 0.7113
+          }
+        },
+        {
+          "id": "Q44",
+          "category": "lineage_multi_hop",
+          "question": "扩散生成模型从 DDPM、潜空间 Stable Diffusion 到 DiT 和 Flow Matching 的演进脉络是什么？",
+          "expected": [
+            "algo_ddpm_2020",
+            "model_ldm_sd_2022",
+            "model_dit_2022",
+            "algo_flow_matching_2023"
+          ],
+          "retrieved": [
+            "model_ldm_sd_2022",
+            "algo_ddpm_2020",
+            "model_dit_2022",
+            "algo_flow_matching_2023",
+            "model_video_world_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.96,
+          "diag": {
+            "max_dense": 0.643
+          }
+        },
+        {
+          "id": "Q45",
+          "category": "lineage_multi_hop",
+          "question": "具身智能 VLA 模型从 RT-2 到 OpenVLA 和 pi0.5 经历了哪些升级？",
+          "expected": [
+            "model_rt2_vla_2023",
+            "model_vla_generalist_2024",
+            "model_pi05_vla_2025"
+          ],
+          "retrieved": [
+            "model_vla_generalist_2024",
+            "model_pi05_vla_2025",
+            "model_rt2_vla_2023",
+            "app_bmw_figure_humanoid_pilot_2024",
+            "theory_three_schools_history"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.73,
+          "diag": {
+            "max_dense": 0.6625
+          }
+        },
+        {
+          "id": "Q46",
+          "category": "lineage_multi_hop",
+          "question": "神经辐射场 NeRF 和 3D Gaussian Splatting 在三维重建与渲染速度上有什么区别？",
+          "expected": [
+            "model_nerf_2020",
+            "model_3dgs_2023"
+          ],
+          "retrieved": [
+            "model_3dgs_2023",
+            "model_nerf_2020",
+            "app_alphafold2_2021",
+            "algo_flow_matching_2023",
+            "sys_shakey_1969"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 1.89,
+          "diag": {
+            "max_dense": 0.782
+          }
+        },
+        {
+          "id": "Q47",
+          "category": "lineage_multi_hop",
+          "question": "信息检索从经典词法 BM25 到 HNSW 向量索引和 Meta Andromeda 个性化检索引擎是如何发展的？",
+          "expected": [
+            "algo_bm25_1994",
+            "algo_hnsw_2018",
+            "sys_recsys_andromeda_2024"
+          ],
+          "retrieved": [
+            "sys_recsys_andromeda_2024",
+            "sys_recsys_andromeda_2026",
+            "algo_hnsw_2018",
+            "algo_bm25_1994",
+            "model_rag_2020"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 0.906,
+          "latency_ms": 2.3,
+          "diag": {
+            "max_dense": 0.7737
+          }
+        },
+        {
+          "id": "Q48",
+          "category": "lineage_multi_hop",
+          "question": "早期符号 AI 从逻辑理论机、归结原理到 MYCIN 和 R1/XCON 生产级专家系统的发展过程是什么？",
+          "expected": [
+            "sys_logic_theorist_1956",
+            "algo_resolution_1965",
+            "sys_mycin_1976",
+            "sys_r1_xcon_1982"
+          ],
+          "retrieved": [
+            "sys_r1_xcon_1982",
+            "event_ai_winters_1973_1988",
+            "algo_resolution_1965",
+            "sys_logic_theorist_1956",
+            "proto_rdf_kg_2012"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 0.75,
+          "mrr5": 1.0,
+          "ndcg5": 0.7537,
+          "latency_ms": 2.58,
+          "diag": {
+            "max_dense": 0.6459
+          }
+        },
+        {
+          "id": "Q49",
+          "category": "lineage_multi_hop",
+          "question": "Agent Harness 脚手架里，上下文工程、沙盒权限门控与错误重试护栏分别管什么？",
+          "expected": [
+            "arch_agent_harness_2024",
+            "arch_context_engineering_2025",
+            "sys_agent_sandbox_permissions",
+            "sys_agent_recovery_guardrails"
+          ],
+          "retrieved": [
+            "arch_agent_harness_2024",
+            "sys_agent_recovery_guardrails",
+            "arch_context_engineering_2025",
+            "sys_agent_sandbox_permissions",
+            "sys_codex_app_server_2026"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.41,
+          "diag": {
+            "max_dense": 0.7778
+          }
+        },
+        {
+          "id": "Q50",
+          "category": "lineage_multi_hop",
+          "question": "大规模分布式训练从 DistBelief、Megatron-LM 到 DeepSeek-V3 全栈训练主线是如何演进的？",
+          "expected": [
+            "sys_distbelief_2012",
+            "sys_megatron_lm_2019",
+            "sys_deepseek_v3_pipeline_2024"
+          ],
+          "retrieved": [
+            "sys_distbelief_2012",
+            "sys_deepseek_v3_pipeline_2024",
+            "sys_megatron_lm_2019",
+            "model_deepseek_r1_2025",
+            "paradigm_rlvr_reasoning_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.2,
+          "diag": {
+            "max_dense": 0.6261
+          }
+        },
+        {
+          "id": "Q51",
+          "category": "out_of_kb_negative",
+          "question": "如何配置 Kubernetes Ingress Nginx 的 HTTPS 证书自动续期与限流策略？",
+          "expected": [],
+          "retrieved": [
+            "sys_agent_recovery_guardrails",
+            "arch_agent_harness_2024",
+            "algo_ppo_2017",
+            "algo_dreamer_v1_2019",
+            "sys_logic_theorist_1956"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.72,
+          "diag": {
+            "max_dense": 0.3614
+          }
+        },
+        {
+          "id": "Q52",
+          "category": "out_of_kb_negative",
+          "question": "Redis Cluster 集群在做主从切换和哈希槽迁移时如何避免脑裂？",
+          "expected": [],
+          "retrieved": [
+            "sys_distbelief_2012",
+            "sys_deepseek_v3_pipeline_2024",
+            "algo_svm_1995",
+            "theory_scm_2000",
+            "arch_memgpt_2023"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.82,
+          "diag": {
+            "max_dense": 0.3377
+          }
+        },
+        {
+          "id": "Q53",
+          "category": "out_of_kb_negative",
+          "question": "MySQL InnoDB 的 MVCC ReadView 与间隙锁如何防止幻读？",
+          "expected": [],
+          "retrieved": [
+            "sec_robustness_hallucination_defense",
+            "sys_dreaming_preview_2026_05",
+            "sys_dreaming_memory_2026",
+            "sys_cross_session_memory_arch",
+            "arch_short_term_working_memory"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.15,
+          "diag": {
+            "max_dense": 0.3625
+          }
+        },
+        {
+          "id": "Q54",
+          "category": "out_of_kb_negative",
+          "question": "Kafka ISR 副本同步机制和消费者组 Rebalance 协议的具体步骤是什么？",
+          "expected": [],
+          "retrieved": [
+            "sys_codex_app_server_2026",
+            "proto_mcp_2024",
+            "theory_three_schools_history",
+            "arch_subsumption_1986",
+            "arch_short_term_working_memory"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.87,
+          "diag": {
+            "max_dense": 0.4413
+          }
+        },
+        {
+          "id": "Q55",
+          "category": "out_of_kb_negative",
+          "question": "2026 年沪深 300 指数成分股半年定期调整的具体市值门槛是什么？",
+          "expected": [],
+          "retrieved": [
+            "sys_dreaming_preview_2026_05",
+            "sys_dreaming_memory_2026",
+            "eval_ai_trends_2025_2026",
+            "sys_recsys_andromeda_2026",
+            "arch_agent_skills_2025"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 2.12,
+          "diag": {
+            "max_dense": 0.3449
+          }
+        },
+        {
+          "id": "Q56",
+          "category": "out_of_kb_negative",
+          "question": "React 19 Server Actions 与 Next.js App Router 缓存失效怎么配合使用？",
+          "expected": [],
+          "retrieved": [
+            "sys_codex_app_server_2026",
+            "paradigm_react_2022",
+            "proto_mcp_2024",
+            "proto_function_calling_2023",
+            "sys_agent_sandbox_permissions"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.46,
+          "diag": {
+            "max_dense": 0.4302
+          }
+        },
+        {
+          "id": "Q57",
+          "category": "out_of_kb_negative",
+          "question": "中国民法典中关于房屋租赁合同优先购买权的行使期限是多久？",
+          "expected": [],
+          "retrieved": [
+            "gov_nist_rmf_2023",
+            "algo_uninformed_search_bfs_dfs",
+            "sys_shakey_1969",
+            "arch_memgpt_2023",
+            "model_pi05_vla_2025"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 2.23,
+          "diag": {
+            "max_dense": 0.3541
+          }
+        },
+        {
+          "id": "Q58",
+          "category": "out_of_kb_negative",
+          "question": "Go 语言 GMP 调度器中 work stealing 和系统调用阻塞的切换细节是什么？",
+          "expected": [],
+          "retrieved": [
+            "model_blip2_2023",
+            "model_native_omni_2024",
+            "arch_multi_agent_2024",
+            "model_bert_2018",
+            "model_llava_2023"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.8,
+          "diag": {
+            "max_dense": 0.3311
+          }
+        },
+        {
+          "id": "Q59",
+          "category": "out_of_kb_negative",
+          "question": "Spring Boot 3 集成 Spring Security OAuth2 Resource Server 如何自定义 JWT 校验？",
+          "expected": [],
+          "retrieved": [
+            "proto_mcp_2024",
+            "sys_codex_app_server_2026",
+            "sys_distbelief_2012",
+            "interp_sae_2023",
+            "hci_human_ai_collaboration"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.51,
+          "diag": {
+            "max_dense": 0.5465
+          }
+        },
+        {
+          "id": "Q60",
+          "category": "out_of_kb_negative",
+          "question": "手冲咖啡中浅烘耶加雪菲的理想水温、研磨度与三段式注水比例是多少？",
+          "expected": [],
+          "retrieved": [
+            "sys_megatron_lm_2019",
+            "theory_pac_1984",
+            "model_gpt3_2020",
+            "sys_r1_xcon_1982",
+            "model_yolo_2016"
+          ],
+          "abstained": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 2.36,
+          "diag": {
+            "max_dense": 0.3804
+          }
+        }
+      ]
+    },
+    "hybrid_rrf_rerank": {
+      "overall_positive": {
+        "hit1": 0.98,
+        "hit3": 1.0,
+        "hit5": 1.0,
+        "recall5": 0.985,
+        "mrr5": 0.99,
+        "ndcg5": 0.9741,
+        "false_abstention_rate": 0.0
+      },
+      "overall_negative": {
+        "abstention_accuracy": 1.0
+      },
+      "citation_grounding_rate": 1.0,
+      "latency_ms": {
+        "p50": 2.91,
+        "p95": 3.85
+      },
+      "by_category": {
+        "exact_technical": {
+          "count": 15,
+          "hit1": 0.9333,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 0.9667,
+          "ndcg5": 0.9754
+        },
+        "semantic_paraphrase": {
+          "count": 20,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 0.9953
+        },
+        "lineage_multi_hop": {
+          "count": 15,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 0.95,
+          "mrr5": 1.0,
+          "ndcg5": 0.9447
+        },
+        "out_of_kb_negative": {
+          "count": 10,
+          "abstention_accuracy": 1.0
+        }
+      },
+      "per_query": [
+        {
+          "id": "Q01",
+          "category": "exact_technical",
+          "question": "FlashAttention 如何在不改变数学结果的前提下减少显存读写？",
+          "expected": [
+            "sys_flashattention_2022"
+          ],
+          "retrieved": [
+            "sys_flashattention_2022",
+            "algo_speculative_decoding_2023",
+            "sys_paged_attention_vllm_2023",
+            "theory_scm_2000",
+            "model_deepseek_r1_2025"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.68,
+          "diag": {
+            "top1_sparse": 0.1992,
+            "top1_dense": 0.6389,
+            "top1_bm25": 31.8165,
+            "max_bm25": 31.8165,
+            "max_sparse": 0.1992,
+            "max_dense": 0.6389
+          }
+        },
+        {
+          "id": "Q02",
+          "category": "exact_technical",
+          "question": "MCP 模型上下文协议解决了什么集成痛点？",
+          "expected": [
+            "proto_mcp_2024"
+          ],
+          "retrieved": [
+            "proto_mcp_2024",
+            "arch_context_engineering_2025",
+            "sys_codex_app_server_2026",
+            "model_gpt3_2020",
+            "algo_sleeptime_compute_2025"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.34,
+          "diag": {
+            "top1_sparse": 0.3328,
+            "top1_dense": 0.8416,
+            "top1_bm25": 80.4622,
+            "max_bm25": 80.4622,
+            "max_sparse": 0.3328,
+            "max_dense": 0.8416
+          }
+        },
+        {
+          "id": "Q03",
+          "category": "exact_technical",
+          "question": "PagedAttention 和 vLLM 是如何优化大模型推理显存利用率的？",
+          "expected": [
+            "sys_paged_attention_vllm_2023"
+          ],
+          "retrieved": [
+            "sys_paged_attention_vllm_2023",
+            "algo_speculative_decoding_2023",
+            "model_deepseek_r1_2025",
+            "algo_lora_quant_2021",
+            "paradigm_rlvr_reasoning_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.4,
+          "diag": {
+            "top1_sparse": 0.2909,
+            "top1_dense": 0.7534,
+            "top1_bm25": 53.908,
+            "max_bm25": 53.908,
+            "max_sparse": 0.2909,
+            "max_dense": 0.7534
+          }
+        },
+        {
+          "id": "Q04",
+          "category": "exact_technical",
+          "question": "HNSW 分层可导航小世界图是如何实现高效向量近邻检索的？",
+          "expected": [
+            "algo_hnsw_2018"
+          ],
+          "retrieved": [
+            "algo_hnsw_2018",
+            "sys_recsys_andromeda_2024",
+            "algo_bm25_1994",
+            "algo_graphrag_2024",
+            "model_rag_2020"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.1,
+          "diag": {
+            "top1_sparse": 0.4228,
+            "top1_dense": 0.9183,
+            "top1_bm25": 157.9675,
+            "max_bm25": 157.9675,
+            "max_sparse": 0.4228,
+            "max_dense": 0.9183
+          }
+        },
+        {
+          "id": "Q05",
+          "category": "exact_technical",
+          "question": "Agent Harness 智能体运行脚手架包含哪些核心工程机制？",
+          "expected": [
+            "arch_agent_harness_2024"
+          ],
+          "retrieved": [
+            "arch_agent_harness_2024",
+            "sys_codex_app_server_2026",
+            "sys_agent_recovery_guardrails",
+            "eval_osworld_2024",
+            "paradigm_react_2022"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.89,
+          "diag": {
+            "top1_sparse": 0.4681,
+            "top1_dense": 0.8803,
+            "top1_bm25": 114.5528,
+            "max_bm25": 114.5528,
+            "max_sparse": 0.4681,
+            "max_dense": 0.8803
+          }
+        },
+        {
+          "id": "Q06",
+          "category": "exact_technical",
+          "question": "DeepSeek-V3 全栈工程主线在集群训练和部署上做了哪些优化？",
+          "expected": [
+            "sys_deepseek_v3_pipeline_2024"
+          ],
+          "retrieved": [
+            "sys_deepseek_v3_pipeline_2024",
+            "sys_michelangelo_eta_2017",
+            "paradigm_rlvr_reasoning_2024",
+            "paradigm_rlhf_dpo_2023",
+            "sys_distbelief_2012"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.67,
+          "diag": {
+            "top1_sparse": 0.4252,
+            "top1_dense": 0.8423,
+            "top1_bm25": 132.0475,
+            "max_bm25": 132.0475,
+            "max_sparse": 0.4252,
+            "max_dense": 0.8423
+          }
+        },
+        {
+          "id": "Q07",
+          "category": "exact_technical",
+          "question": "ALCE 基准如何评测检索增强生成中的幻觉抑制与带引文生成？",
+          "expected": [
+            "eval_alce_citation_rag_2023"
+          ],
+          "retrieved": [
+            "eval_alce_citation_rag_2023",
+            "sec_robustness_hallucination_defense",
+            "model_rag_2020",
+            "algo_graphrag_2024",
+            "gov_nist_rmf_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.71,
+          "diag": {
+            "top1_sparse": 0.5074,
+            "top1_dense": 0.9314,
+            "top1_bm25": 141.0196,
+            "max_bm25": 141.0196,
+            "max_sparse": 0.5074,
+            "max_dense": 0.9314
+          }
+        },
+        {
+          "id": "Q08",
+          "category": "exact_technical",
+          "question": "LoRA 低秩适配与权重量化如何降低大模型微调和部署成本？",
+          "expected": [
+            "algo_lora_quant_2021"
+          ],
+          "retrieved": [
+            "algo_lora_quant_2021",
+            "model_vla_generalist_2024",
+            "model_rt2_vla_2023",
+            "model_llama_2023",
+            "model_gpt3_2020"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.91,
+          "diag": {
+            "top1_sparse": 0.4573,
+            "top1_dense": 0.9151,
+            "top1_bm25": 136.7832,
+            "max_bm25": 136.7832,
+            "max_sparse": 0.4573,
+            "max_dense": 0.9151
+          }
+        },
+        {
+          "id": "Q09",
+          "category": "exact_technical",
+          "question": "Mamba 选择性状态空间模型相比传统注意力机制有什么优势？",
+          "expected": [
+            "arch_mamba_ssm_2023"
+          ],
+          "retrieved": [
+            "arch_mamba_ssm_2023",
+            "arch_nsa_2025",
+            "arch_mla_nsa_2024",
+            "arch_transformer_2017",
+            "algo_dreamer_v1_2019"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.94,
+          "diag": {
+            "top1_sparse": 0.4324,
+            "top1_dense": 0.8825,
+            "top1_bm25": 117.4783,
+            "max_bm25": 117.4783,
+            "max_sparse": 0.4324,
+            "max_dense": 0.8825
+          }
+        },
+        {
+          "id": "Q10",
+          "category": "exact_technical",
+          "question": "Speculative Decoding 投机采样怎样在不损精度前提下加速解码？",
+          "expected": [
+            "algo_speculative_decoding_2023"
+          ],
+          "retrieved": [
+            "algo_speculative_decoding_2023",
+            "algo_vae_2013",
+            "proto_function_calling_2023",
+            "model_unet_2015",
+            "sys_paged_attention_vllm_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.58,
+          "diag": {
+            "top1_sparse": 0.424,
+            "top1_dense": 0.9083,
+            "top1_bm25": 90.0402,
+            "max_bm25": 90.0402,
+            "max_sparse": 0.424,
+            "max_dense": 0.9083
+          }
+        },
+        {
+          "id": "Q11",
+          "category": "exact_technical",
+          "question": "LongMemEval 基准从哪些维度评测智能体的跨会话长期记忆？",
+          "expected": [
+            "eval_longmemeval_2025"
+          ],
+          "retrieved": [
+            "sys_cross_session_memory_arch",
+            "eval_longmemeval_2025",
+            "arch_short_term_working_memory",
+            "arch_memgpt_2023",
+            "eval_osworld_2024"
+          ],
+          "abstained": false,
+          "hit1": 0.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 0.5,
+          "ndcg5": 0.6309,
+          "latency_ms": 2.77,
+          "diag": {
+            "top1_sparse": 0.4301,
+            "top1_dense": 0.8112,
+            "top1_bm25": 86.6332,
+            "max_bm25": 97.999,
+            "max_sparse": 0.4301,
+            "max_dense": 0.8356
+          }
+        },
+        {
+          "id": "Q12",
+          "category": "exact_technical",
+          "question": "MemGPT 是如何借鉴操作系统虚拟内存来管理大模型上下文的？",
+          "expected": [
+            "arch_memgpt_2023"
+          ],
+          "retrieved": [
+            "arch_memgpt_2023",
+            "sys_cross_session_memory_arch",
+            "sys_paged_attention_vllm_2023",
+            "arch_context_engineering_2025",
+            "proto_mcp_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.89,
+          "diag": {
+            "top1_sparse": 0.3941,
+            "top1_dense": 0.8978,
+            "top1_bm25": 86.4153,
+            "max_bm25": 86.4153,
+            "max_sparse": 0.3941,
+            "max_dense": 0.8978
+          }
+        },
+        {
+          "id": "Q13",
+          "category": "exact_technical",
+          "question": "MYCIN 专家系统如何用确定性因子处理医疗诊断中的不确定性？",
+          "expected": [
+            "sys_mycin_1976"
+          ],
+          "retrieved": [
+            "sys_mycin_1976",
+            "sys_r1_xcon_1982",
+            "event_ai_winters_1973_1988",
+            "theory_info_shannon_1948",
+            "sys_agent_recovery_guardrails"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.63,
+          "diag": {
+            "top1_sparse": 0.3803,
+            "top1_dense": 0.7769,
+            "top1_bm25": 122.0665,
+            "max_bm25": 122.0665,
+            "max_sparse": 0.3803,
+            "max_dense": 0.7769
+          }
+        },
+        {
+          "id": "Q14",
+          "category": "exact_technical",
+          "question": "3D Gaussian Splatting 如何实现实时辐射场光栅化渲染？",
+          "expected": [
+            "model_3dgs_2023"
+          ],
+          "retrieved": [
+            "model_3dgs_2023",
+            "model_nerf_2020",
+            "app_alphafold2_2021",
+            "eval_metr_field_2025",
+            "model_clip_2021"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.16,
+          "diag": {
+            "top1_sparse": 0.4854,
+            "top1_dense": 0.9499,
+            "top1_bm25": 158.5211,
+            "max_bm25": 158.5211,
+            "max_sparse": 0.4854,
+            "max_dense": 0.9499
+          }
+        },
+        {
+          "id": "Q15",
+          "category": "exact_technical",
+          "question": "Sparse Autoencoder 稀疏自编码器在机制可解释性中起什么作用？",
+          "expected": [
+            "interp_sae_2023"
+          ],
+          "retrieved": [
+            "interp_sae_2023",
+            "model_moe_mixtral_2024",
+            "algo_vae_2013",
+            "arch_nsa_2025",
+            "model_llama_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.38,
+          "diag": {
+            "top1_sparse": 0.432,
+            "top1_dense": 0.8617,
+            "top1_bm25": 131.4583,
+            "max_bm25": 131.4583,
+            "max_sparse": 0.432,
+            "max_dense": 0.8617
+          }
+        },
+        {
+          "id": "Q16",
+          "category": "semantic_paraphrase",
+          "question": "不用每次换任务都重新收集标注数据微调权重，只在提示词里给几个示例就能干活的是什么范式？",
+          "expected": [
+            "model_gpt3_2020"
+          ],
+          "retrieved": [
+            "model_gpt3_2020",
+            "paradigm_scaling_pretrain_2020",
+            "paradigm_sft_instruct_2022",
+            "paradigm_cot_prompt_2022",
+            "model_whisper_2022"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.42,
+          "diag": {
+            "top1_sparse": 0.3613,
+            "top1_dense": 0.8437,
+            "top1_bm25": 124.2597,
+            "max_bm25": 124.2597,
+            "max_sparse": 0.3613,
+            "max_dense": 0.8437
+          }
+        },
+        {
+          "id": "Q17",
+          "category": "semantic_paraphrase",
+          "question": "大模型只靠内部自言自语推理很容易把错误放大，怎么把思考步骤和调用外部环境观察交替起来？",
+          "expected": [
+            "paradigm_react_2022"
+          ],
+          "retrieved": [
+            "paradigm_react_2022",
+            "paradigm_cot_prompt_2022",
+            "sys_agent_recovery_guardrails",
+            "paradigm_test_time_compute_2024",
+            "paradigm_synthetic_collapse_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.53,
+          "diag": {
+            "top1_sparse": 0.3223,
+            "top1_dense": 0.8011,
+            "top1_bm25": 124.7687,
+            "max_bm25": 124.7687,
+            "max_sparse": 0.3223,
+            "max_dense": 0.8011
+          }
+        },
+        {
+          "id": "Q18",
+          "category": "semantic_paraphrase",
+          "question": "把模型能力拆成外挂知识库与参数记忆两部分，先检索实时事实再生成回答以减少胡说八道的方法是什么？",
+          "expected": [
+            "model_rag_2020"
+          ],
+          "retrieved": [
+            "model_rag_2020",
+            "algo_graphrag_2024",
+            "eval_alce_citation_rag_2023",
+            "arch_memgpt_2023",
+            "sys_cross_session_memory_arch"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.78,
+          "diag": {
+            "top1_sparse": 0.3238,
+            "top1_dense": 0.8208,
+            "top1_bm25": 106.1241,
+            "max_bm25": 106.1241,
+            "max_sparse": 0.3238,
+            "max_dense": 0.8208
+          }
+        },
+        {
+          "id": "Q19",
+          "category": "semantic_paraphrase",
+          "question": "深层网络层数一多梯度传不下去甚至训练退化，靠恒等跳跃连接把输入直接加到输出上的是哪种网络？",
+          "expected": [
+            "arch_resnet_2015"
+          ],
+          "retrieved": [
+            "arch_resnet_2015",
+            "model_unet_2015",
+            "model_alexnet_2012",
+            "arch_cnn_lenet_1998",
+            "algo_backprop_1986"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.78,
+          "diag": {
+            "top1_sparse": 0.3262,
+            "top1_dense": 0.7863,
+            "top1_bm25": 98.0775,
+            "max_bm25": 98.0775,
+            "max_sparse": 0.3262,
+            "max_dense": 0.7863
+          }
+        },
+        {
+          "id": "Q20",
+          "category": "semantic_paraphrase",
+          "question": "不用写死每个客户端连接 GitHub 和数据库的胶水代码，号称 AI 领域 USB-C 的统一接口标准是什么？",
+          "expected": [
+            "proto_mcp_2024"
+          ],
+          "retrieved": [
+            "proto_mcp_2024",
+            "sys_codex_app_server_2026",
+            "model_codex_2021",
+            "arch_agent_skills_2025",
+            "theory_three_schools_history"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.21,
+          "diag": {
+            "top1_sparse": 0.2413,
+            "top1_dense": 0.7278,
+            "top1_bm25": 81.4304,
+            "max_bm25": 81.4304,
+            "max_sparse": 0.2413,
+            "max_dense": 0.7278
+          }
+        },
+        {
+          "id": "Q21",
+          "category": "semantic_paraphrase",
+          "question": "千万级高维向量做暴力余弦扫描太慢，借鉴跳表多层高速路思路加快近似近邻查找的是什么索引结构？",
+          "expected": [
+            "algo_hnsw_2018"
+          ],
+          "retrieved": [
+            "algo_hnsw_2018",
+            "sys_xgboost_2016",
+            "sys_lightgbm_2017",
+            "sys_recsys_andromeda_2024",
+            "algo_graphrag_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.4,
+          "diag": {
+            "top1_sparse": 0.3419,
+            "top1_dense": 0.8653,
+            "top1_bm25": 146.9386,
+            "max_bm25": 146.9386,
+            "max_sparse": 0.3419,
+            "max_dense": 0.8653
+          }
+        },
+        {
+          "id": "Q22",
+          "category": "semantic_paraphrase",
+          "question": "在真实电脑桌面环境中评测智能体操作软件、浏览器和文件系统的基准叫什么？",
+          "expected": [
+            "eval_osworld_2024"
+          ],
+          "retrieved": [
+            "eval_osworld_2024",
+            "eval_longmemeval_2025",
+            "agent_uitars_2025",
+            "agent_computer_use_2024",
+            "arch_memgpt_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.18,
+          "diag": {
+            "top1_sparse": 0.4088,
+            "top1_dense": 0.8986,
+            "top1_bm25": 141.8631,
+            "max_bm25": 141.8631,
+            "max_sparse": 0.4088,
+            "max_dense": 0.8986
+          }
+        },
+        {
+          "id": "Q23",
+          "category": "semantic_paraphrase",
+          "question": "通过让一个小模型快速起草多个 token、再由大模型一次并行校验接受来提速的技术是什么？",
+          "expected": [
+            "algo_speculative_decoding_2023"
+          ],
+          "retrieved": [
+            "algo_speculative_decoding_2023",
+            "paradigm_cot_prompt_2022",
+            "model_deepseek_r1_2025",
+            "model_rt2_vla_2023",
+            "model_vla_generalist_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 5.27,
+          "diag": {
+            "top1_sparse": 0.2565,
+            "top1_dense": 0.7136,
+            "top1_bm25": 85.1925,
+            "max_bm25": 85.1925,
+            "max_sparse": 0.2565,
+            "max_dense": 0.7136
+          }
+        },
+        {
+          "id": "Q24",
+          "category": "semantic_paraphrase",
+          "question": "不断拿模型自己生成的数据去训练下一代模型，导致分布尾部长尾信息丢失、输出越来越退化是什么现象？",
+          "expected": [
+            "paradigm_synthetic_collapse_2024"
+          ],
+          "retrieved": [
+            "paradigm_synthetic_collapse_2024",
+            "paradigm_test_time_compute_2024",
+            "algo_ddpm_2020",
+            "data_datacomp_2023",
+            "theory_vc_1971"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.85,
+          "diag": {
+            "top1_sparse": 0.2671,
+            "top1_dense": 0.7892,
+            "top1_bm25": 106.2112,
+            "max_bm25": 106.2112,
+            "max_sparse": 0.2671,
+            "max_dense": 0.7892
+          }
+        },
+        {
+          "id": "Q25",
+          "category": "semantic_paraphrase",
+          "question": "在聊天间隙趁用户不在线时，后台偷偷整理历史记忆、核对原文并纠正错误记忆的机制有哪些？",
+          "expected": [
+            "sys_dreaming_memory_2026",
+            "sys_dreaming_preview_2026_05",
+            "algo_sleeptime_compute_2025"
+          ],
+          "retrieved": [
+            "sys_dreaming_memory_2026",
+            "sys_cross_session_memory_arch",
+            "sys_dreaming_preview_2026_05",
+            "algo_sleeptime_compute_2025",
+            "arch_memgpt_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 0.906,
+          "latency_ms": 2.98,
+          "diag": {
+            "top1_sparse": 0.2625,
+            "top1_dense": 0.7475,
+            "top1_bm25": 93.1102,
+            "max_bm25": 96.0955,
+            "max_sparse": 0.2625,
+            "max_dense": 0.7736
+          }
+        },
+        {
+          "id": "Q26",
+          "category": "semantic_paraphrase",
+          "question": "把工具说明书和工作流封装成模块化技能包，按需渐进加载避免一次性塞爆上下文的是什么设计？",
+          "expected": [
+            "arch_agent_skills_2025"
+          ],
+          "retrieved": [
+            "arch_agent_skills_2025",
+            "arch_context_engineering_2025",
+            "arch_agent_harness_2024",
+            "proto_mcp_2024",
+            "arch_multi_agent_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.35,
+          "diag": {
+            "top1_sparse": 0.37,
+            "top1_dense": 0.8946,
+            "top1_bm25": 152.7242,
+            "max_bm25": 152.7242,
+            "max_sparse": 0.37,
+            "max_dense": 0.8946
+          }
+        },
+        {
+          "id": "Q27",
+          "category": "semantic_paraphrase",
+          "question": "限制智能体在隔离环境里执行命令，并在删文件、外部写入前强制人类审批确认的工程护栏是什么？",
+          "expected": [
+            "sys_agent_sandbox_permissions"
+          ],
+          "retrieved": [
+            "sys_agent_sandbox_permissions",
+            "arch_agent_harness_2024",
+            "sys_codex_app_server_2026",
+            "arch_context_engineering_2025",
+            "sys_agent_recovery_guardrails"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.21,
+          "diag": {
+            "top1_sparse": 0.2858,
+            "top1_dense": 0.7407,
+            "top1_bm25": 105.3739,
+            "max_bm25": 105.3739,
+            "max_sparse": 0.2858,
+            "max_dense": 0.7407
+          }
+        },
+        {
+          "id": "Q28",
+          "category": "semantic_paraphrase",
+          "question": "用客观可自动判对错的数学和代码测试结果当奖励信号做强化学习，让模型涌现长推理链的范式是什么？",
+          "expected": [
+            "paradigm_rlvr_reasoning_2024",
+            "model_deepseek_r1_2025"
+          ],
+          "retrieved": [
+            "paradigm_rlvr_reasoning_2024",
+            "model_deepseek_r1_2025",
+            "paradigm_test_time_compute_2024",
+            "paradigm_rlhf_dpo_2023",
+            "algo_world_model_control_2020"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.42,
+          "diag": {
+            "top1_sparse": 0.3111,
+            "top1_dense": 0.8213,
+            "top1_bm25": 106.713,
+            "max_bm25": 106.713,
+            "max_sparse": 0.3111,
+            "max_dense": 0.8213
+          }
+        },
+        {
+          "id": "Q29",
+          "category": "semantic_paraphrase",
+          "question": "随机对照现场实验实测开源开发者使用 AI 编程工具到底有没有变快、反而耗时增加的研究是哪个？",
+          "expected": [
+            "eval_metr_field_2025"
+          ],
+          "retrieved": [
+            "eval_metr_field_2025",
+            "eval_ai_trends_2025_2026",
+            "gov_ethics_socioeconomic_impact",
+            "theory_three_schools_history",
+            "event_ai_winters_1973_1988"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.49,
+          "diag": {
+            "top1_sparse": 0.4516,
+            "top1_dense": 0.9039,
+            "top1_bm25": 143.343,
+            "max_bm25": 143.343,
+            "max_sparse": 0.4516,
+            "max_dense": 0.9039
+          }
+        },
+        {
+          "id": "Q30",
+          "category": "semantic_paraphrase",
+          "question": "把图像切成小块当成词元序列，直接用标准注意力机制统一处理视觉任务而不依赖卷积的是哪个模型？",
+          "expected": [
+            "model_vit_2020"
+          ],
+          "retrieved": [
+            "model_vit_2020",
+            "arch_transformer_2017",
+            "model_dit_2022",
+            "model_alexnet_2012",
+            "arch_mla_nsa_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.95,
+          "diag": {
+            "top1_sparse": 0.2179,
+            "top1_dense": 0.738,
+            "top1_bm25": 103.531,
+            "max_bm25": 103.531,
+            "max_sparse": 0.2179,
+            "max_dense": 0.738
+          }
+        },
+        {
+          "id": "Q31",
+          "category": "semantic_paraphrase",
+          "question": "把文本描述和图片映射到同一个向量空间，通过对比学习实现零样本图文匹配的代表模型是什么？",
+          "expected": [
+            "model_clip_2021"
+          ],
+          "retrieved": [
+            "model_clip_2021",
+            "model_blip2_2023",
+            "algo_tsne_2008",
+            "model_whisper_2022",
+            "model_llava_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.49,
+          "diag": {
+            "top1_sparse": 0.2325,
+            "top1_dense": 0.6698,
+            "top1_bm25": 76.1541,
+            "max_bm25": 76.1541,
+            "max_sparse": 0.2325,
+            "max_dense": 0.6698
+          }
+        },
+        {
+          "id": "Q32",
+          "category": "semantic_paraphrase",
+          "question": "每轮训练一棵新浅树去拟合当前损失函数的负梯度残差，逐步累加提升预测精度的树集成方法是什么？",
+          "expected": [
+            "algo_gbdt_2001"
+          ],
+          "retrieved": [
+            "algo_gbdt_2001",
+            "algo_random_forest_2001",
+            "arch_resnet_2015",
+            "sys_lightgbm_2017",
+            "algo_cart_1984"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.6,
+          "diag": {
+            "top1_sparse": 0.4649,
+            "top1_dense": 0.8849,
+            "top1_bm25": 189.5818,
+            "max_bm25": 189.5818,
+            "max_sparse": 0.4649,
+            "max_dense": 0.8849
+          }
+        },
+        {
+          "id": "Q33",
+          "category": "semantic_paraphrase",
+          "question": "用已走真实代价加上到终点的乐观启发式估计来引导最短路径搜索、避免盲目扩散的经典算法是什么？",
+          "expected": [
+            "algo_astar_1968"
+          ],
+          "retrieved": [
+            "algo_astar_1968",
+            "algo_uninformed_search_bfs_dfs",
+            "algo_nsga2_evolutionary_2002",
+            "sys_logic_theorist_1956",
+            "algo_mcts_uct_2006"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.38,
+          "diag": {
+            "top1_sparse": 0.5068,
+            "top1_dense": 0.9444,
+            "top1_bm25": 179.3372,
+            "max_bm25": 179.3372,
+            "max_sparse": 0.5068,
+            "max_dense": 0.9444
+          }
+        },
+        {
+          "id": "Q34",
+          "category": "semantic_paraphrase",
+          "question": "把生成器和判别器放到零和博弈里互相较量，逼着模型学会合成逼真样本的生成模型叫什么？",
+          "expected": [
+            "algo_gan_2014"
+          ],
+          "retrieved": [
+            "algo_gan_2014",
+            "algo_ddpm_2020",
+            "paradigm_synthetic_collapse_2024",
+            "model_encodec_2022",
+            "algo_vae_2013"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.23,
+          "diag": {
+            "top1_sparse": 0.4208,
+            "top1_dense": 0.9059,
+            "top1_bm25": 98.0605,
+            "max_bm25": 98.0605,
+            "max_sparse": 0.4208,
+            "max_dense": 0.9059
+          }
+        },
+        {
+          "id": "Q35",
+          "category": "semantic_paraphrase",
+          "question": "在工厂流水线上做表面瑕疵异常检测，只用正常样本特征库做近邻比对的工业视觉基准与方法是什么？",
+          "expected": [
+            "app_industrial_vision_mvtec_2021"
+          ],
+          "retrieved": [
+            "app_industrial_vision_mvtec_2021",
+            "algo_sift_2004",
+            "algo_hog_2005",
+            "app_bmw_figure_humanoid_pilot_2024",
+            "data_imagenet_2009"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.2,
+          "diag": {
+            "top1_sparse": 0.346,
+            "top1_dense": 0.8078,
+            "top1_bm25": 123.4413,
+            "max_bm25": 123.4413,
+            "max_sparse": 0.346,
+            "max_dense": 0.8078
+          }
+        },
+        {
+          "id": "Q36",
+          "category": "lineage_multi_hop",
+          "question": "从 RNN、LSTM 到 Seq2Seq 注意力再到 Transformer，序列建模演进的关键节点有哪些？",
+          "expected": [
+            "arch_rnn_bptt_1990",
+            "arch_lstm_1997",
+            "arch_seq2seq_bahdanau_2014",
+            "arch_transformer_2017"
+          ],
+          "retrieved": [
+            "arch_transformer_2017",
+            "arch_seq2seq_bahdanau_2014",
+            "arch_mamba_ssm_2023",
+            "model_vit_2020",
+            "paradigm_shifts_history"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr5": 1.0,
+          "ndcg5": 0.6367,
+          "latency_ms": 2.66,
+          "diag": {
+            "top1_sparse": 0.2416,
+            "top1_dense": 0.7232,
+            "top1_bm25": 54.1112,
+            "max_bm25": 54.1112,
+            "max_sparse": 0.2419,
+            "max_dense": 0.7232
+          }
+        },
+        {
+          "id": "Q37",
+          "category": "lineage_multi_hop",
+          "question": "RAG 体系中，基础 RAG、语义分块与元数据过滤、GraphRAG 和引文幻觉抑制分别解决什么问题？",
+          "expected": [
+            "model_rag_2020",
+            "sys_rag_chunking_filtering",
+            "algo_graphrag_2024",
+            "eval_alce_citation_rag_2023"
+          ],
+          "retrieved": [
+            "sys_rag_chunking_filtering",
+            "algo_graphrag_2024",
+            "model_rag_2020",
+            "eval_alce_citation_rag_2023",
+            "sec_robustness_hallucination_defense"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.14,
+          "diag": {
+            "top1_sparse": 0.288,
+            "top1_dense": 0.657,
+            "top1_bm25": 107.4855,
+            "max_bm25": 107.4855,
+            "max_sparse": 0.288,
+            "max_dense": 0.657
+          }
+        },
+        {
+          "id": "Q38",
+          "category": "lineage_multi_hop",
+          "question": "大模型后训练从指令微调 SFT、偏好对齐 RLHF/DPO 到推理时计算扩展是如何演进的？",
+          "expected": [
+            "paradigm_sft_instruct_2022",
+            "paradigm_rlhf_dpo_2023",
+            "paradigm_test_time_compute_2024"
+          ],
+          "retrieved": [
+            "paradigm_rlhf_dpo_2023",
+            "paradigm_sft_instruct_2022",
+            "paradigm_test_time_compute_2024",
+            "model_llava_2023",
+            "paradigm_rlvr_reasoning_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 3.26,
+          "diag": {
+            "top1_sparse": 0.2664,
+            "top1_dense": 0.5701,
+            "top1_bm25": 78.6553,
+            "max_bm25": 78.6553,
+            "max_sparse": 0.3142,
+            "max_dense": 0.7516
+          }
+        },
+        {
+          "id": "Q39",
+          "category": "lineage_multi_hop",
+          "question": "目标检测从两阶段 Faster R-CNN 到单阶段实时检测 YOLO 的核心思路差异是什么？",
+          "expected": [
+            "model_faster_rcnn_2015",
+            "model_yolo_2016"
+          ],
+          "retrieved": [
+            "model_yolo_2016",
+            "model_faster_rcnn_2015",
+            "app_industrial_vision_mvtec_2021",
+            "sys_deepseek_v3_pipeline_2024",
+            "arch_transformer_2017"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.8,
+          "diag": {
+            "top1_sparse": 0.5115,
+            "top1_dense": 0.9426,
+            "top1_bm25": 134.8282,
+            "max_bm25": 134.8282,
+            "max_sparse": 0.5115,
+            "max_dense": 0.9426
+          }
+        },
+        {
+          "id": "Q40",
+          "category": "lineage_multi_hop",
+          "question": "梯度提升树从 GBDT 演进到 XGBoost 和 LightGBM 做了哪些工程与算法加速？",
+          "expected": [
+            "algo_gbdt_2001",
+            "sys_xgboost_2016",
+            "sys_lightgbm_2017"
+          ],
+          "retrieved": [
+            "algo_gbdt_2001",
+            "sys_lightgbm_2017",
+            "sys_xgboost_2016",
+            "sys_michelangelo_eta_2017",
+            "algo_nsga2_evolutionary_2002"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.5,
+          "diag": {
+            "top1_sparse": 0.3728,
+            "top1_dense": 0.7683,
+            "top1_bm25": 67.8237,
+            "max_bm25": 67.8237,
+            "max_sparse": 0.3728,
+            "max_dense": 0.8011
+          }
+        },
+        {
+          "id": "Q41",
+          "category": "lineage_multi_hop",
+          "question": "智能体工具调用生态中，Function Calling、MCP 协议与 Agent Skills 各自承担什么层次的职责？",
+          "expected": [
+            "proto_function_calling_2023",
+            "proto_mcp_2024",
+            "arch_agent_skills_2025"
+          ],
+          "retrieved": [
+            "proto_mcp_2024",
+            "proto_function_calling_2023",
+            "sys_codex_app_server_2026",
+            "arch_agent_skills_2025",
+            "arch_agent_harness_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 0.9675,
+          "latency_ms": 3.66,
+          "diag": {
+            "top1_sparse": 0.2166,
+            "top1_dense": 0.6072,
+            "top1_bm25": 66.2442,
+            "max_bm25": 66.2442,
+            "max_sparse": 0.2209,
+            "max_dense": 0.6072
+          }
+        },
+        {
+          "id": "Q42",
+          "category": "lineage_multi_hop",
+          "question": "智能体记忆架构如何划分短期工作记忆、跨会话长期记忆和后台记忆整理？",
+          "expected": [
+            "arch_short_term_working_memory",
+            "sys_cross_session_memory_arch",
+            "sys_dreaming_memory_2026"
+          ],
+          "retrieved": [
+            "sys_cross_session_memory_arch",
+            "arch_short_term_working_memory",
+            "sys_dreaming_preview_2026_05",
+            "sys_dreaming_memory_2026",
+            "eval_longmemeval_2025"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 0.9675,
+          "latency_ms": 3.82,
+          "diag": {
+            "top1_sparse": 0.4136,
+            "top1_dense": 0.8367,
+            "top1_bm25": 166.7378,
+            "max_bm25": 166.7378,
+            "max_sparse": 0.4136,
+            "max_dense": 0.8367
+          }
+        },
+        {
+          "id": "Q43",
+          "category": "lineage_multi_hop",
+          "question": "视觉语言模型从 CLIP 图文对齐到 BLIP-2 和 LLaVA 视觉指令微调是怎么衔接的？",
+          "expected": [
+            "model_clip_2021",
+            "model_blip2_2023",
+            "model_llava_2023"
+          ],
+          "retrieved": [
+            "model_llava_2023",
+            "model_blip2_2023",
+            "model_clip_2021",
+            "paradigm_sft_instruct_2022",
+            "model_rt2_vla_2023"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.76,
+          "diag": {
+            "top1_sparse": 0.4297,
+            "top1_dense": 0.8628,
+            "top1_bm25": 115.345,
+            "max_bm25": 115.345,
+            "max_sparse": 0.4297,
+            "max_dense": 0.8628
+          }
+        },
+        {
+          "id": "Q44",
+          "category": "lineage_multi_hop",
+          "question": "扩散生成模型从 DDPM、潜空间 Stable Diffusion 到 DiT 和 Flow Matching 的演进脉络是什么？",
+          "expected": [
+            "algo_ddpm_2020",
+            "model_ldm_sd_2022",
+            "model_dit_2022",
+            "algo_flow_matching_2023"
+          ],
+          "retrieved": [
+            "model_ldm_sd_2022",
+            "algo_ddpm_2020",
+            "algo_flow_matching_2023",
+            "model_dit_2022",
+            "model_video_world_2024"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.59,
+          "diag": {
+            "top1_sparse": 0.3674,
+            "top1_dense": 0.7914,
+            "top1_bm25": 95.3429,
+            "max_bm25": 95.3429,
+            "max_sparse": 0.3674,
+            "max_dense": 0.7914
+          }
+        },
+        {
+          "id": "Q45",
+          "category": "lineage_multi_hop",
+          "question": "具身智能 VLA 模型从 RT-2 到 OpenVLA 和 pi0.5 经历了哪些升级？",
+          "expected": [
+            "model_rt2_vla_2023",
+            "model_vla_generalist_2024",
+            "model_pi05_vla_2025"
+          ],
+          "retrieved": [
+            "model_vla_generalist_2024",
+            "model_pi05_vla_2025",
+            "model_rt2_vla_2023",
+            "app_bmw_figure_humanoid_pilot_2024",
+            "algo_world_model_control_2020"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.37,
+          "diag": {
+            "top1_sparse": 0.2678,
+            "top1_dense": 0.875,
+            "top1_bm25": 43.5174,
+            "max_bm25": 43.5174,
+            "max_sparse": 0.2678,
+            "max_dense": 0.875
+          }
+        },
+        {
+          "id": "Q46",
+          "category": "lineage_multi_hop",
+          "question": "神经辐射场 NeRF 和 3D Gaussian Splatting 在三维重建与渲染速度上有什么区别？",
+          "expected": [
+            "model_nerf_2020",
+            "model_3dgs_2023"
+          ],
+          "retrieved": [
+            "model_3dgs_2023",
+            "model_nerf_2020",
+            "app_alphafold2_2021",
+            "algo_flow_matching_2023",
+            "algo_tsne_2008"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.6,
+          "diag": {
+            "top1_sparse": 0.4701,
+            "top1_dense": 0.9499,
+            "top1_bm25": 117.8055,
+            "max_bm25": 121.1228,
+            "max_sparse": 0.4701,
+            "max_dense": 0.9499
+          }
+        },
+        {
+          "id": "Q47",
+          "category": "lineage_multi_hop",
+          "question": "信息检索从经典词法 BM25 到 HNSW 向量索引和 Meta Andromeda 个性化检索引擎是如何发展的？",
+          "expected": [
+            "algo_bm25_1994",
+            "algo_hnsw_2018",
+            "sys_recsys_andromeda_2024"
+          ],
+          "retrieved": [
+            "sys_recsys_andromeda_2024",
+            "sys_recsys_andromeda_2026",
+            "algo_hnsw_2018",
+            "algo_bm25_1994",
+            "model_rag_2020"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 0.906,
+          "latency_ms": 2.96,
+          "diag": {
+            "top1_sparse": 0.5018,
+            "top1_dense": 0.9201,
+            "top1_bm25": 139.6348,
+            "max_bm25": 139.6348,
+            "max_sparse": 0.5018,
+            "max_dense": 0.9201
+          }
+        },
+        {
+          "id": "Q48",
+          "category": "lineage_multi_hop",
+          "question": "早期符号 AI 从逻辑理论机、归结原理到 MYCIN 和 R1/XCON 生产级专家系统的发展过程是什么？",
+          "expected": [
+            "sys_logic_theorist_1956",
+            "algo_resolution_1965",
+            "sys_mycin_1976",
+            "sys_r1_xcon_1982"
+          ],
+          "retrieved": [
+            "sys_r1_xcon_1982",
+            "event_ai_winters_1973_1988",
+            "algo_resolution_1965",
+            "sys_logic_theorist_1956",
+            "sys_mycin_1976"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 0.9047,
+          "latency_ms": 3.25,
+          "diag": {
+            "top1_sparse": 0.4007,
+            "top1_dense": 0.7779,
+            "top1_bm25": 109.8984,
+            "max_bm25": 109.8984,
+            "max_sparse": 0.4007,
+            "max_dense": 0.7779
+          }
+        },
+        {
+          "id": "Q49",
+          "category": "lineage_multi_hop",
+          "question": "Agent Harness 脚手架里，上下文工程、沙盒权限门控与错误重试护栏分别管什么？",
+          "expected": [
+            "arch_agent_harness_2024",
+            "arch_context_engineering_2025",
+            "sys_agent_sandbox_permissions",
+            "sys_agent_recovery_guardrails"
+          ],
+          "retrieved": [
+            "arch_agent_harness_2024",
+            "sys_agent_recovery_guardrails",
+            "sys_codex_app_server_2026",
+            "paradigm_react_2022",
+            "arch_context_engineering_2025"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 0.75,
+          "mrr5": 1.0,
+          "ndcg5": 0.7877,
+          "latency_ms": 3.04,
+          "diag": {
+            "top1_sparse": 0.4777,
+            "top1_dense": 0.9394,
+            "top1_bm25": 141.0505,
+            "max_bm25": 141.0505,
+            "max_sparse": 0.4777,
+            "max_dense": 0.9394
+          }
+        },
+        {
+          "id": "Q50",
+          "category": "lineage_multi_hop",
+          "question": "大规模分布式训练从 DistBelief、Megatron-LM 到 DeepSeek-V3 全栈训练主线是如何演进的？",
+          "expected": [
+            "sys_distbelief_2012",
+            "sys_megatron_lm_2019",
+            "sys_deepseek_v3_pipeline_2024"
+          ],
+          "retrieved": [
+            "sys_distbelief_2012",
+            "sys_deepseek_v3_pipeline_2024",
+            "sys_megatron_lm_2019",
+            "algo_word2vec_2013",
+            "sys_flashattention_2022"
+          ],
+          "abstained": false,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr5": 1.0,
+          "ndcg5": 1.0,
+          "latency_ms": 2.73,
+          "diag": {
+            "top1_sparse": 0.3481,
+            "top1_dense": 0.7759,
+            "top1_bm25": 84.7175,
+            "max_bm25": 84.7175,
+            "max_sparse": 0.3481,
+            "max_dense": 0.7759
+          }
+        },
+        {
+          "id": "Q51",
+          "category": "out_of_kb_negative",
+          "question": "如何配置 Kubernetes Ingress Nginx 的 HTTPS 证书自动续期与限流策略？",
+          "expected": [],
+          "retrieved": [],
+          "abstained": true,
+          "abstention_correct": 1.0,
+          "latency_ms": 2.27,
+          "diag": {
+            "top1_sparse": 0.1198,
+            "top1_dense": 0.4915,
+            "top1_bm25": 18.5169,
+            "max_bm25": 18.5169,
+            "max_sparse": 0.1198,
+            "max_dense": 0.4915
+          }
+        },
+        {
+          "id": "Q52",
+          "category": "out_of_kb_negative",
+          "question": "Redis Cluster 集群在做主从切换和哈希槽迁移时如何避免脑裂？",
+          "expected": [],
+          "retrieved": [],
+          "abstained": true,
+          "abstention_correct": 1.0,
+          "latency_ms": 2.34,
+          "diag": {
+            "top1_sparse": 0.0771,
+            "top1_dense": 0.3697,
+            "top1_bm25": 19.4868,
+            "max_bm25": 19.4868,
+            "max_sparse": 0.0944,
+            "max_dense": 0.4688
+          }
+        },
+        {
+          "id": "Q53",
+          "category": "out_of_kb_negative",
+          "question": "MySQL InnoDB 的 MVCC ReadView 与间隙锁如何防止幻读？",
+          "expected": [],
+          "retrieved": [],
+          "abstained": true,
+          "abstention_correct": 1.0,
+          "latency_ms": 1.65,
+          "diag": {
+            "top1_sparse": 0.0768,
+            "top1_dense": 0.5053,
+            "top1_bm25": 9.8344,
+            "max_bm25": 11.6579,
+            "max_sparse": 0.0768,
+            "max_dense": 0.518
+          }
+        },
+        {
+          "id": "Q54",
+          "category": "out_of_kb_negative",
+          "question": "Kafka ISR 副本同步机制和消费者组 Rebalance 协议的具体步骤是什么？",
+          "expected": [],
+          "retrieved": [],
+          "abstained": true,
+          "abstention_correct": 1.0,
+          "latency_ms": 2.45,
+          "diag": {
+            "top1_sparse": 0.1411,
+            "top1_dense": 0.603,
+            "top1_bm25": 38.0452,
+            "max_bm25": 38.0452,
+            "max_sparse": 0.1411,
+            "max_dense": 0.603
+          }
+        },
+        {
+          "id": "Q55",
+          "category": "out_of_kb_negative",
+          "question": "2026 年沪深 300 指数成分股半年定期调整的具体市值门槛是什么？",
+          "expected": [],
+          "retrieved": [],
+          "abstained": true,
+          "abstention_correct": 1.0,
+          "latency_ms": 2.65,
+          "diag": {
+            "top1_sparse": 0.0921,
+            "top1_dense": 0.4604,
+            "top1_bm25": 23.3488,
+            "max_bm25": 25.6573,
+            "max_sparse": 0.1222,
+            "max_dense": 0.4844
+          }
+        },
+        {
+          "id": "Q56",
+          "category": "out_of_kb_negative",
+          "question": "React 19 Server Actions 与 Next.js App Router 缓存失效怎么配合使用？",
+          "expected": [],
+          "retrieved": [],
+          "abstained": true,
+          "abstention_correct": 1.0,
+          "latency_ms": 1.98,
+          "diag": {
+            "top1_sparse": 0.1328,
+            "top1_dense": 0.5904,
+            "top1_bm25": 30.8599,
+            "max_bm25": 30.8599,
+            "max_sparse": 0.143,
+            "max_dense": 0.5904
+          }
+        },
+        {
+          "id": "Q57",
+          "category": "out_of_kb_negative",
+          "question": "中国民法典中关于房屋租赁合同优先购买权的行使期限是多久？",
+          "expected": [],
+          "retrieved": [],
+          "abstained": true,
+          "abstention_correct": 1.0,
+          "latency_ms": 2.5,
+          "diag": {
+            "top1_sparse": 0.099,
+            "top1_dense": 0.4915,
+            "top1_bm25": 17.4128,
+            "max_bm25": 17.7873,
+            "max_sparse": 0.1184,
+            "max_dense": 0.4915
+          }
+        },
+        {
+          "id": "Q58",
+          "category": "out_of_kb_negative",
+          "question": "Go 语言 GMP 调度器中 work stealing 和系统调用阻塞的切换细节是什么？",
+          "expected": [],
+          "retrieved": [],
+          "abstained": true,
+          "abstention_correct": 1.0,
+          "latency_ms": 2.32,
+          "diag": {
+            "top1_sparse": 0.1044,
+            "top1_dense": 0.4533,
+            "top1_bm25": 23.7408,
+            "max_bm25": 23.7408,
+            "max_sparse": 0.1103,
+            "max_dense": 0.4629
+          }
+        },
+        {
+          "id": "Q59",
+          "category": "out_of_kb_negative",
+          "question": "Spring Boot 3 集成 Spring Security OAuth2 Resource Server 如何自定义 JWT 校验？",
+          "expected": [],
+          "retrieved": [],
+          "abstained": true,
+          "abstention_correct": 1.0,
+          "latency_ms": 1.98,
+          "diag": {
+            "top1_sparse": 0.1578,
+            "top1_dense": 0.7558,
+            "top1_bm25": 12.1447,
+            "max_bm25": 20.941,
+            "max_sparse": 0.1578,
+            "max_dense": 0.7558
+          }
+        },
+        {
+          "id": "Q60",
+          "category": "out_of_kb_negative",
+          "question": "手冲咖啡中浅烘耶加雪菲的理想水温、研磨度与三段式注水比例是多少？",
+          "expected": [],
+          "retrieved": [],
+          "abstained": true,
+          "abstention_correct": 1.0,
+          "latency_ms": 2.65,
+          "diag": {
+            "top1_sparse": 0.1123,
+            "top1_dense": 0.5248,
+            "top1_bm25": 22.8424,
+            "max_bm25": 22.8424,
+            "max_sparse": 0.1123,
+            "max_dense": 0.5248
+          }
+        }
+      ]
+    }
+  }
+}
