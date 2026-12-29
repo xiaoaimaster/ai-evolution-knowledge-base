@@ -6,3 +6,11 @@ __pycache__
 reports
 frontier-radar/runs
 *.zip
+eval
+tests
+scripts
+demo_app.py
+requirements-demo.txt
+pytest.ini
+SERVICE_UPGRADE_README.md
+docker-compose.yml

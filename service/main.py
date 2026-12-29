@@ -156,7 +156,19 @@ def get_entity_detail(entity_id: str) -> EntityDetailResponse:
     rag = get_rag()
     lineage = rag.trace_lineage(entity_id)
     benchmarks = rag.get_benchmarks(entity_id)
-    return EntityDetailResponse(**dict(row), lineage=lineage, benchmarks=benchmarks)
+    related_literature = rag.get_related_literature(entity_id)
+    detail = dict(row)
+    if not (detail.get("source_url") or "").strip():
+        detail["source_url"] = next(
+            (lit["source_url"] for lit in related_literature if lit.get("source_url")),
+            None,
+        )
+    return EntityDetailResponse(
+        **detail,
+        lineage=lineage,
+        benchmarks=benchmarks,
+        related_literature=related_literature,
+    )
 
 
 @app.post("/api/v1/rag/query", response_model=RAGQueryResponse, tags=["rag-agent"])
@@ -167,5 +179,7 @@ def rag_query(req: RAGQueryRequest) -> RAGQueryResponse:
         top_k=req.top_k,
         include_lineage=req.include_lineage,
         use_llm=req.use_llm,
+        strategy=req.strategy,
+        gate_threshold=req.gate_threshold,
     )
     return RAGQueryResponse(**result)

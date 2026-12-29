@@ -34,6 +34,12 @@ jobs:
             --self-contained-html \
             --junitxml=reports/junit.xml
 
+      - name: Live HTTP smoke test (independent uvicorn process)
+        run: bash scripts/run_ci_smoke.sh
+
+      - name: Docker image build & container smoke test
+        run: bash scripts/docker_verify.sh
+
       - name: Upload Pytest HTML & JUnit artifacts
         if: always()
         uses: actions/upload-artifact@v4

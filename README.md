@@ -96,4 +96,37 @@ python knowledge-base/rebuild_knowledge_base.py --output-dir knowledge-base/rebu
 
 ## 使用 AI 查找与核验
 
-探查器支持通过手动配置的 AI API 补充发现，并打开一手网页核验待审候选。地址、模型和密钥在出厂配置中留空，由使用者在 `frontier-radar/data/ai_api.json` 中填写。设置方式和完整命令见 [探查器的 AI 查找与核验说明](frontier-radar/README.md#用-ai-查找和核验)。 Interactive Starry Tech Tree + Evidence-Verified Explorer)
+探查器支持通过手动配置的 AI API 补充发现，并打开一手网页核验待审候选。地址、模型和密钥在出厂配置中留空，由使用者在 `frontier-radar/data/ai_api.json` 中填写。设置方式和完整命令见 [探查器的 AI 查找与核验说明](frontier-radar/README.md#用-ai-查找和核验)。
+
+## RAG API、交互演示与容器化验证
+
+FastAPI 服务（`service/main.py`）、离线评测（`eval/run_rag_eval.py`）与 Gradio 演示（`demo_app.py`）共用同一检索与拒答内核 `service/retriever.py`（默认 `hybrid_rrf_rerank`，稀疏余弦门控阈值 `0.175`），并通过 `entity_relations` 复用库内 163 篇文献实体链接（优先 `proposed_in`，其次 `depends_on`）。
+
+### 本地启动 Gradio 演示（离线可用）
+
+```bash
+pip install -r requirements-service.txt -r requirements-demo.txt
+python knowledge-base/rebuild_knowledge_base.py --db knowledge-base/ai_knowledge.db
+python demo_app.py
+```
+
+演示界面默认监听 `http://127.0.0.1:7860`，支持切换检索策略、调节拒答门控阈值、查看关联文献链接与 1-Hop 演化关系：
+
+| 正常召回与文献溯源 | 越界问题触发拒答 |
+| :---: | :---: |
+| ![正常召回演示](docs/screenshots/gradio_grounded.png) | ![拒答保护演示](docs/screenshots/gradio_abstained.png) |
+
+### 回归测试与 Docker / Shell 冒烟脚本
+
+```bash
+# 全量 API 契约与 60 题评测回归（共 41 条用例）
+pytest tests/ -v --html=reports/pytest_api_report.html --self-contained-html --junitxml=reports/junit.xml
+
+# 独立 uvicorn 进程真实 HTTP 冒烟（Linux / Git Bash）
+bash scripts/run_ci_smoke.sh
+
+# Docker 镜像构建与容器级探活冒烟（需已安装 Docker，CI ubuntu-latest 自动执行）
+bash scripts/docker_verify.sh
+```
+
+> 详细评测指标、失败样例与口径说明见 [eval/EVAL_REPORT.md](eval/EVAL_REPORT.md)。注意“实体可回查率”与“关联文献链接覆盖率”仅表示数据库记录/文献链接可解析，不代表对生成回答逐句语义蕴含的自动验证。

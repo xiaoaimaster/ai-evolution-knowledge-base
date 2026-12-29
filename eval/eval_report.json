@@ -1,6 +1,15 @@
 {
   "dataset": "ai-evolution-knowledge-base-rag-eval-60",
   "version": "1.0.0",
+  "db_stats": {
+    "technical_entities": 151,
+    "total_entities": 315,
+    "relations": 328
+  },
+  "gate_thresholds": {
+    "dense_svd_semantic": 0.24,
+    "hybrid_rrf_rerank": 0.175
+  },
   "total_queries": 60,
   "positive_queries": 50,
   "negative_queries": 10,
@@ -18,10 +27,14 @@
       "overall_negative": {
         "abstention_accuracy": 0.0
       },
+      "entity_record_lookup_rate": 1.0,
+      "direct_source_url_rate": 0.0,
+      "linked_literature_url_rate": 1.0,
+      "source_url_present_rate": 1.0,
       "citation_grounding_rate": 1.0,
       "latency_ms": {
-        "p50": 1.83,
-        "p95": 3.7
+        "p50": 1.74,
+        "p95": 3.67
       },
       "by_category": {
         "exact_technical": {
@@ -78,7 +91,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.97,
+          "latency_ms": 216.3,
           "diag": {
             "max_bm25": 31.8165
           }
@@ -104,7 +117,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.86,
+          "latency_ms": 1.49,
           "diag": {
             "max_bm25": 80.4622
           }
@@ -130,7 +143,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.51,
+          "latency_ms": 1.32,
           "diag": {
             "max_bm25": 53.908
           }
@@ -156,7 +169,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.02,
+          "latency_ms": 1.69,
           "diag": {
             "max_bm25": 157.9675
           }
@@ -182,7 +195,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.88,
+          "latency_ms": 1.53,
           "diag": {
             "max_bm25": 114.5528
           }
@@ -208,7 +221,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.65,
+          "latency_ms": 1.42,
           "diag": {
             "max_bm25": 132.0475
           }
@@ -234,7 +247,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.72,
+          "latency_ms": 1.45,
           "diag": {
             "max_bm25": 141.0196
           }
@@ -260,7 +273,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.82,
+          "latency_ms": 1.62,
           "diag": {
             "max_bm25": 136.7832
           }
@@ -286,7 +299,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.85,
+          "latency_ms": 1.84,
           "diag": {
             "max_bm25": 117.4783
           }
@@ -312,7 +325,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.53,
+          "latency_ms": 1.8,
           "diag": {
             "max_bm25": 90.0402
           }
@@ -338,7 +351,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.8,
+          "latency_ms": 1.63,
           "diag": {
             "max_bm25": 97.999
           }
@@ -364,7 +377,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.75,
+          "latency_ms": 1.58,
           "diag": {
             "max_bm25": 86.4153
           }
@@ -390,7 +403,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.49,
+          "latency_ms": 1.45,
           "diag": {
             "max_bm25": 122.0665
           }
@@ -416,7 +429,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.12,
+          "latency_ms": 1.19,
           "diag": {
             "max_bm25": 158.5211
           }
@@ -442,7 +455,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.31,
+          "latency_ms": 1.26,
           "diag": {
             "max_bm25": 131.4583
           }
@@ -468,7 +481,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.52,
+          "latency_ms": 2.22,
           "diag": {
             "max_bm25": 124.2597
           }
@@ -494,7 +507,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.7,
+          "latency_ms": 2.69,
           "diag": {
             "max_bm25": 124.7687
           }
@@ -520,7 +533,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.86,
+          "latency_ms": 3.7,
           "diag": {
             "max_bm25": 106.1241
           }
@@ -546,7 +559,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.06,
+          "latency_ms": 3.04,
           "diag": {
             "max_bm25": 98.0775
           }
@@ -572,7 +585,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.11,
+          "latency_ms": 2.45,
           "diag": {
             "max_bm25": 81.4304
           }
@@ -598,7 +611,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.58,
+          "latency_ms": 2.72,
           "diag": {
             "max_bm25": 146.9386
           }
@@ -624,7 +637,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.01,
+          "latency_ms": 2.05,
           "diag": {
             "max_bm25": 141.8631
           }
@@ -650,7 +663,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.54,
+          "latency_ms": 2.66,
           "diag": {
             "max_bm25": 85.1925
           }
@@ -676,7 +689,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.92,
+          "latency_ms": 3.58,
           "diag": {
             "max_bm25": 106.2112
           }
@@ -704,7 +717,7 @@
           "recall5": 1.0,
           "mrr5": 0.5,
           "ndcg5": 0.7328,
-          "latency_ms": 2.21,
+          "latency_ms": 2.38,
           "diag": {
             "max_bm25": 96.0955
           }
@@ -730,7 +743,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.47,
+          "latency_ms": 2.58,
           "diag": {
             "max_bm25": 152.7242
           }
@@ -756,7 +769,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.24,
+          "latency_ms": 2.54,
           "diag": {
             "max_bm25": 105.3739
           }
@@ -783,7 +796,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.43,
+          "latency_ms": 2.68,
           "diag": {
             "max_bm25": 106.713
           }
@@ -809,7 +822,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.24,
+          "latency_ms": 3.0,
           "diag": {
             "max_bm25": 143.343
           }
@@ -835,7 +848,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.97,
+          "latency_ms": 3.67,
           "diag": {
             "max_bm25": 103.531
           }
@@ -861,7 +874,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.51,
+          "latency_ms": 2.69,
           "diag": {
             "max_bm25": 76.1541
           }
@@ -887,7 +900,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.6,
+          "latency_ms": 3.09,
           "diag": {
             "max_bm25": 189.5818
           }
@@ -913,7 +926,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.44,
+          "latency_ms": 2.6,
           "diag": {
             "max_bm25": 179.3372
           }
@@ -939,7 +952,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.44,
+          "latency_ms": 2.46,
           "diag": {
             "max_bm25": 98.0605
           }
@@ -965,7 +978,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.31,
+          "latency_ms": 2.21,
           "diag": {
             "max_bm25": 123.4413
           }
@@ -994,7 +1007,7 @@
           "recall5": 0.25,
           "mrr5": 1.0,
           "ndcg5": 0.3904,
-          "latency_ms": 1.54,
+          "latency_ms": 1.5,
           "diag": {
             "max_bm25": 54.1112
           }
@@ -1023,7 +1036,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.9558,
-          "latency_ms": 1.91,
+          "latency_ms": 1.92,
           "diag": {
             "max_bm25": 107.4855
           }
@@ -1051,7 +1064,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.06,
+          "latency_ms": 1.92,
           "diag": {
             "max_bm25": 78.6553
           }
@@ -1078,7 +1091,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.67,
+          "latency_ms": 1.55,
           "diag": {
             "max_bm25": 134.8282
           }
@@ -1106,7 +1119,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.46,
+          "latency_ms": 1.4,
           "diag": {
             "max_bm25": 67.8237
           }
@@ -1134,7 +1147,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.9675,
-          "latency_ms": 1.56,
+          "latency_ms": 1.51,
           "diag": {
             "max_bm25": 66.2442
           }
@@ -1162,7 +1175,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.95,
+          "latency_ms": 1.87,
           "diag": {
             "max_bm25": 166.7378
           }
@@ -1190,7 +1203,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.62,
+          "latency_ms": 1.65,
           "diag": {
             "max_bm25": 115.345
           }
@@ -1219,7 +1232,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.44,
+          "latency_ms": 1.58,
           "diag": {
             "max_bm25": 95.3429
           }
@@ -1247,7 +1260,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.9675,
-          "latency_ms": 1.22,
+          "latency_ms": 1.46,
           "diag": {
             "max_bm25": 43.5174
           }
@@ -1274,7 +1287,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.35,
+          "latency_ms": 1.74,
           "diag": {
             "max_bm25": 121.1228
           }
@@ -1302,7 +1315,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.75,
+          "latency_ms": 2.47,
           "diag": {
             "max_bm25": 139.6348
           }
@@ -1331,7 +1344,7 @@
           "recall5": 0.75,
           "mrr5": 1.0,
           "ndcg5": 0.8319,
-          "latency_ms": 2.05,
+          "latency_ms": 2.23,
           "diag": {
             "max_bm25": 109.8984
           }
@@ -1360,7 +1373,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.83,
+          "latency_ms": 1.93,
           "diag": {
             "max_bm25": 141.0505
           }
@@ -1388,7 +1401,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.6,
+          "latency_ms": 1.58,
           "diag": {
             "max_bm25": 84.7175
           }
@@ -1407,7 +1420,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.19,
+          "latency_ms": 1.43,
           "diag": {
             "max_bm25": 18.5169
           }
@@ -1426,7 +1439,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.23,
+          "latency_ms": 1.32,
           "diag": {
             "max_bm25": 19.4868
           }
@@ -1445,7 +1458,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 0.67,
+          "latency_ms": 0.65,
           "diag": {
             "max_bm25": 11.6579
           }
@@ -1464,7 +1477,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.33,
+          "latency_ms": 1.19,
           "diag": {
             "max_bm25": 38.0452
           }
@@ -1483,7 +1496,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.5,
+          "latency_ms": 1.64,
           "diag": {
             "max_bm25": 25.6573
           }
@@ -1502,7 +1515,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 0.92,
+          "latency_ms": 0.93,
           "diag": {
             "max_bm25": 30.8599
           }
@@ -1521,7 +1534,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.58,
+          "latency_ms": 1.68,
           "diag": {
             "max_bm25": 17.7873
           }
@@ -1540,7 +1553,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.21,
+          "latency_ms": 1.23,
           "diag": {
             "max_bm25": 23.7408
           }
@@ -1578,7 +1591,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.68,
+          "latency_ms": 1.69,
           "diag": {
             "max_bm25": 22.8424
           }
@@ -1598,10 +1611,14 @@
       "overall_negative": {
         "abstention_accuracy": 0.0
       },
+      "entity_record_lookup_rate": 1.0,
+      "direct_source_url_rate": 0.0,
+      "linked_literature_url_rate": 1.0,
+      "source_url_present_rate": 1.0,
       "citation_grounding_rate": 1.0,
       "latency_ms": {
-        "p50": 1.7,
-        "p95": 3.18
+        "p50": 1.9,
+        "p95": 3.31
       },
       "by_category": {
         "exact_technical": {
@@ -1658,7 +1675,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.38,
+          "latency_ms": 1.74,
           "diag": {
             "max_bm25_graph": 31.8165
           }
@@ -1684,7 +1701,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.22,
+          "latency_ms": 1.43,
           "diag": {
             "max_bm25_graph": 85.3873
           }
@@ -1710,7 +1727,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.22,
+          "latency_ms": 1.63,
           "diag": {
             "max_bm25_graph": 58.4052
           }
@@ -1736,7 +1753,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.61,
+          "latency_ms": 1.68,
           "diag": {
             "max_bm25_graph": 168.6776
           }
@@ -1762,7 +1779,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.55,
+          "latency_ms": 1.51,
           "diag": {
             "max_bm25_graph": 126.82
           }
@@ -1788,7 +1805,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.51,
+          "latency_ms": 1.48,
           "diag": {
             "max_bm25_graph": 137.2914
           }
@@ -1814,7 +1831,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.53,
+          "latency_ms": 1.6,
           "diag": {
             "max_bm25_graph": 158.7349
           }
@@ -1840,7 +1857,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.7,
+          "latency_ms": 1.68,
           "diag": {
             "max_bm25_graph": 136.7832
           }
@@ -1866,7 +1883,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.7,
+          "latency_ms": 1.68,
           "diag": {
             "max_bm25_graph": 124.9909
           }
@@ -1892,7 +1909,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.43,
+          "latency_ms": 1.27,
           "diag": {
             "max_bm25_graph": 90.0402
           }
@@ -1918,7 +1935,7 @@
           "recall5": 1.0,
           "mrr5": 0.5,
           "ndcg5": 0.6309,
-          "latency_ms": 1.56,
+          "latency_ms": 1.41,
           "diag": {
             "max_bm25_graph": 100.2738
           }
@@ -1944,7 +1961,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.69,
+          "latency_ms": 1.9,
           "diag": {
             "max_bm25_graph": 86.4153
           }
@@ -1970,7 +1987,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.53,
+          "latency_ms": 2.18,
           "diag": {
             "max_bm25_graph": 130.7224
           }
@@ -1996,7 +2013,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.13,
+          "latency_ms": 1.46,
           "diag": {
             "max_bm25_graph": 173.9573
           }
@@ -2022,7 +2039,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.27,
+          "latency_ms": 1.38,
           "diag": {
             "max_bm25_graph": 131.4583
           }
@@ -2048,7 +2065,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.48,
+          "latency_ms": 2.38,
           "diag": {
             "max_bm25_graph": 132.3368
           }
@@ -2074,7 +2091,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.57,
+          "latency_ms": 2.19,
           "diag": {
             "max_bm25_graph": 124.7687
           }
@@ -2100,7 +2117,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 4.38,
+          "latency_ms": 3.01,
           "diag": {
             "max_bm25_graph": 127.0993
           }
@@ -2126,7 +2143,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.72,
+          "latency_ms": 3.55,
           "diag": {
             "max_bm25_graph": 98.0775
           }
@@ -2152,7 +2169,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.13,
+          "latency_ms": 2.97,
           "diag": {
             "max_bm25_graph": 97.593
           }
@@ -2178,7 +2195,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.6,
+          "latency_ms": 2.55,
           "diag": {
             "max_bm25_graph": 146.9386
           }
@@ -2204,7 +2221,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.05,
+          "latency_ms": 2.04,
           "diag": {
             "max_bm25_graph": 141.8631
           }
@@ -2230,7 +2247,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.58,
+          "latency_ms": 2.53,
           "diag": {
             "max_bm25_graph": 85.1925
           }
@@ -2284,7 +2301,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.906,
-          "latency_ms": 2.18,
+          "latency_ms": 2.27,
           "diag": {
             "max_bm25_graph": 126.062
           }
@@ -2310,7 +2327,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.55,
+          "latency_ms": 2.79,
           "diag": {
             "max_bm25_graph": 160.5716
           }
@@ -2336,7 +2353,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.44,
+          "latency_ms": 2.5,
           "diag": {
             "max_bm25_graph": 136.3902
           }
@@ -2363,7 +2380,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.67,
+          "latency_ms": 2.63,
           "diag": {
             "max_bm25_graph": 136.4068
           }
@@ -2389,7 +2406,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.44,
+          "latency_ms": 2.86,
           "diag": {
             "max_bm25_graph": 156.1292
           }
@@ -2415,7 +2432,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.18,
+          "latency_ms": 3.31,
           "diag": {
             "max_bm25_graph": 103.531
           }
@@ -2441,7 +2458,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.75,
+          "latency_ms": 3.4,
           "diag": {
             "max_bm25_graph": 85.5459
           }
@@ -2467,7 +2484,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.77,
+          "latency_ms": 2.9,
           "diag": {
             "max_bm25_graph": 200.4383
           }
@@ -2493,7 +2510,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.54,
+          "latency_ms": 2.58,
           "diag": {
             "max_bm25_graph": 209.1733
           }
@@ -2519,7 +2536,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.56,
+          "latency_ms": 2.49,
           "diag": {
             "max_bm25_graph": 98.0605
           }
@@ -2545,7 +2562,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.41,
+          "latency_ms": 2.4,
           "diag": {
             "max_bm25_graph": 123.4413
           }
@@ -2574,7 +2591,7 @@
           "recall5": 0.5,
           "mrr5": 1.0,
           "ndcg5": 0.5414,
-          "latency_ms": 1.62,
+          "latency_ms": 1.64,
           "diag": {
             "max_bm25_graph": 71.1759
           }
@@ -2603,7 +2620,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.9829,
-          "latency_ms": 1.97,
+          "latency_ms": 2.08,
           "diag": {
             "max_bm25_graph": 117.0669
           }
@@ -2631,7 +2648,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.11,
+          "latency_ms": 2.4,
           "diag": {
             "max_bm25_graph": 108.7941
           }
@@ -2658,7 +2675,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.71,
+          "latency_ms": 2.02,
           "diag": {
             "max_bm25_graph": 162.2906
           }
@@ -2686,7 +2703,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.48,
+          "latency_ms": 1.59,
           "diag": {
             "max_bm25_graph": 78.4539
           }
@@ -2714,7 +2731,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.8855,
-          "latency_ms": 1.53,
+          "latency_ms": 1.5,
           "diag": {
             "max_bm25_graph": 112.584
           }
@@ -2742,7 +2759,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.98,
+          "latency_ms": 1.92,
           "diag": {
             "max_bm25_graph": 200.4504
           }
@@ -2770,7 +2787,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.72,
+          "latency_ms": 1.73,
           "diag": {
             "max_bm25_graph": 143.0418
           }
@@ -2799,7 +2816,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.52,
+          "latency_ms": 1.5,
           "diag": {
             "max_bm25_graph": 95.3429
           }
@@ -2827,7 +2844,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.9675,
-          "latency_ms": 1.24,
+          "latency_ms": 1.47,
           "diag": {
             "max_bm25_graph": 68.3347
           }
@@ -2854,7 +2871,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.4,
+          "latency_ms": 1.89,
           "diag": {
             "max_bm25_graph": 147.04
           }
@@ -2882,7 +2899,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.8,
+          "latency_ms": 2.02,
           "diag": {
             "max_bm25_graph": 168.9835
           }
@@ -2911,7 +2928,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.9829,
-          "latency_ms": 2.07,
+          "latency_ms": 2.16,
           "diag": {
             "max_bm25_graph": 122.6593
           }
@@ -2940,7 +2957,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.9,
+          "latency_ms": 1.84,
           "diag": {
             "max_bm25_graph": 159.9576
           }
@@ -2968,7 +2985,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.67,
+          "latency_ms": 1.48,
           "diag": {
             "max_bm25_graph": 94.1791
           }
@@ -2987,7 +3004,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.19,
+          "latency_ms": 1.11,
           "diag": {
             "max_bm25_graph": 18.5169
           }
@@ -3006,7 +3023,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.27,
+          "latency_ms": 1.07,
           "diag": {
             "max_bm25_graph": 19.4868
           }
@@ -3025,7 +3042,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 0.67,
+          "latency_ms": 0.81,
           "diag": {
             "max_bm25_graph": 11.6579
           }
@@ -3044,7 +3061,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.32,
+          "latency_ms": 1.3,
           "diag": {
             "max_bm25_graph": 43.9933
           }
@@ -3063,7 +3080,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.57,
+          "latency_ms": 2.03,
           "diag": {
             "max_bm25_graph": 28.011
           }
@@ -3082,7 +3099,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 0.98,
+          "latency_ms": 1.04,
           "diag": {
             "max_bm25_graph": 30.8599
           }
@@ -3101,7 +3118,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.62,
+          "latency_ms": 1.65,
           "diag": {
             "max_bm25_graph": 17.7873
           }
@@ -3120,7 +3137,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.26,
+          "latency_ms": 1.19,
           "diag": {
             "max_bm25_graph": 30.6461
           }
@@ -3139,7 +3156,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 0.95,
+          "latency_ms": 1.33,
           "diag": {
             "max_bm25_graph": 25.4772
           }
@@ -3158,7 +3175,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.75,
+          "latency_ms": 2.19,
           "diag": {
             "max_bm25_graph": 22.8424
           }
@@ -3167,31 +3184,35 @@
     },
     "dense_svd_semantic": {
       "overall_positive": {
-        "hit1": 0.98,
+        "hit1": 0.96,
         "hit3": 1.0,
         "hit5": 1.0,
         "recall5": 0.9783,
-        "mrr5": 0.99,
-        "ndcg5": 0.9721,
+        "mrr5": 0.98,
+        "ndcg5": 0.9656,
         "false_abstention_rate": 0.0
       },
       "overall_negative": {
         "abstention_accuracy": 0.0
       },
+      "entity_record_lookup_rate": 1.0,
+      "direct_source_url_rate": 0.0,
+      "linked_literature_url_rate": 1.0,
+      "source_url_present_rate": 1.0,
       "citation_grounding_rate": 1.0,
       "latency_ms": {
-        "p50": 2.26,
-        "p95": 3.53
+        "p50": 2.57,
+        "p95": 3.8
       },
       "by_category": {
         "exact_technical": {
           "count": 15,
-          "hit1": 1.0,
+          "hit1": 0.9333,
           "hit3": 1.0,
           "hit5": 1.0,
           "recall5": 1.0,
-          "mrr5": 1.0,
-          "ndcg5": 1.0
+          "mrr5": 0.9667,
+          "ndcg5": 0.9754
         },
         "semantic_paraphrase": {
           "count": 20,
@@ -3209,7 +3230,7 @@
           "hit5": 1.0,
           "recall5": 0.9278,
           "mrr5": 1.0,
-          "ndcg5": 0.9247
+          "ndcg5": 0.9279
         },
         "out_of_kb_negative": {
           "count": 10,
@@ -3229,7 +3250,7 @@
             "theory_scm_2000",
             "sys_paged_attention_vllm_2023",
             "algo_speculative_decoding_2023",
-            "fo_logic_formal"
+            "arch_mamba_ssm_2023"
           ],
           "abstained": false,
           "hit1": 1.0,
@@ -3238,9 +3259,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.28,
+          "latency_ms": 2.63,
           "diag": {
-            "max_dense": 0.485
+            "max_dense": 0.5191
           }
         },
         {
@@ -3264,9 +3285,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.02,
+          "latency_ms": 1.76,
           "diag": {
-            "max_dense": 0.6635
+            "max_dense": 0.6592
           }
         },
         {
@@ -3280,8 +3301,8 @@
             "sys_paged_attention_vllm_2023",
             "sys_flashattention_2022",
             "algo_speculative_decoding_2023",
-            "algo_lora_quant_2021",
-            "arch_memgpt_2023"
+            "arch_memgpt_2023",
+            "algo_lora_quant_2021"
           ],
           "abstained": false,
           "hit1": 1.0,
@@ -3292,7 +3313,7 @@
           "ndcg5": 1.0,
           "latency_ms": 1.78,
           "diag": {
-            "max_dense": 0.5916
+            "max_dense": 0.6352
           }
         },
         {
@@ -3316,9 +3337,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.23,
+          "latency_ms": 2.69,
           "diag": {
-            "max_dense": 0.7449
+            "max_dense": 0.7563
           }
         },
         {
@@ -3342,9 +3363,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.11,
+          "latency_ms": 2.02,
           "diag": {
-            "max_dense": 0.736
+            "max_dense": 0.7358
           }
         },
         {
@@ -3358,8 +3379,8 @@
             "sys_deepseek_v3_pipeline_2024",
             "model_deepseek_r1_2025",
             "paradigm_rlvr_reasoning_2024",
-            "sys_michelangelo_eta_2017",
-            "sys_distbelief_2012"
+            "sys_distbelief_2012",
+            "sys_michelangelo_eta_2017"
           ],
           "abstained": false,
           "hit1": 1.0,
@@ -3368,9 +3389,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.04,
+          "latency_ms": 1.95,
           "diag": {
-            "max_dense": 0.6963
+            "max_dense": 0.7095
           }
         },
         {
@@ -3394,9 +3415,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.1,
+          "latency_ms": 2.27,
           "diag": {
-            "max_dense": 0.783
+            "max_dense": 0.782
           }
         },
         {
@@ -3420,9 +3441,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.26,
+          "latency_ms": 2.23,
           "diag": {
-            "max_dense": 0.7549
+            "max_dense": 0.7531
           }
         },
         {
@@ -3436,8 +3457,8 @@
             "arch_mamba_ssm_2023",
             "arch_mla_nsa_2024",
             "algo_dreamer_v1_2019",
-            "arch_nsa_2025",
-            "model_world_models_2018"
+            "model_world_models_2018",
+            "arch_nsa_2025"
           ],
           "abstained": false,
           "hit1": 1.0,
@@ -3446,9 +3467,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.34,
+          "latency_ms": 2.0,
           "diag": {
-            "max_dense": 0.725
+            "max_dense": 0.7402
           }
         },
         {
@@ -3462,8 +3483,8 @@
             "algo_speculative_decoding_2023",
             "algo_vae_2013",
             "proto_function_calling_2023",
-            "model_whisper_2022",
-            "model_encodec_2022"
+            "model_encodec_2022",
+            "model_whisper_2022"
           ],
           "abstained": false,
           "hit1": 1.0,
@@ -3472,9 +3493,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.02,
+          "latency_ms": 1.88,
           "diag": {
-            "max_dense": 0.7388
+            "max_dense": 0.7466
           }
         },
         {
@@ -3485,22 +3506,22 @@
             "eval_longmemeval_2025"
           ],
           "retrieved": [
-            "eval_longmemeval_2025",
             "sys_cross_session_memory_arch",
+            "eval_longmemeval_2025",
             "arch_short_term_working_memory",
             "arch_memgpt_2023",
             "sys_dreaming_memory_2026"
           ],
           "abstained": false,
-          "hit1": 1.0,
+          "hit1": 0.0,
           "hit3": 1.0,
           "hit5": 1.0,
           "recall5": 1.0,
-          "mrr5": 1.0,
-          "ndcg5": 1.0,
-          "latency_ms": 2.21,
+          "mrr5": 0.5,
+          "ndcg5": 0.6309,
+          "latency_ms": 3.01,
           "diag": {
-            "max_dense": 0.6782
+            "max_dense": 0.6789
           }
         },
         {
@@ -3524,9 +3545,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.24,
+          "latency_ms": 2.53,
           "diag": {
-            "max_dense": 0.7215
+            "max_dense": 0.72
           }
         },
         {
@@ -3550,9 +3571,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.04,
+          "latency_ms": 1.91,
           "diag": {
-            "max_dense": 0.6381
+            "max_dense": 0.6593
           }
         },
         {
@@ -3566,8 +3587,8 @@
             "model_3dgs_2023",
             "model_nerf_2020",
             "app_alphafold2_2021",
-            "model_clip_2021",
-            "eval_metr_field_2025"
+            "eval_metr_field_2025",
+            "model_clip_2021"
           ],
           "abstained": false,
           "hit1": 1.0,
@@ -3576,9 +3597,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.7,
+          "latency_ms": 1.93,
           "diag": {
-            "max_dense": 0.7873
+            "max_dense": 0.8014
           }
         },
         {
@@ -3602,9 +3623,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.87,
+          "latency_ms": 1.96,
           "diag": {
-            "max_dense": 0.7113
+            "max_dense": 0.7132
           }
         },
         {
@@ -3628,9 +3649,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.15,
+          "latency_ms": 2.96,
           "diag": {
-            "max_dense": 0.6748
+            "max_dense": 0.674
           }
         },
         {
@@ -3654,9 +3675,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.18,
+          "latency_ms": 3.46,
           "diag": {
-            "max_dense": 0.6335
+            "max_dense": 0.631
           }
         },
         {
@@ -3680,9 +3701,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.44,
+          "latency_ms": 3.47,
           "diag": {
-            "max_dense": 0.6468
+            "max_dense": 0.6434
           }
         },
         {
@@ -3696,8 +3717,8 @@
             "arch_resnet_2015",
             "model_unet_2015",
             "arch_cnn_lenet_1998",
-            "algo_batchnorm_2015",
-            "model_alexnet_2012"
+            "model_alexnet_2012",
+            "algo_batchnorm_2015"
           ],
           "abstained": false,
           "hit1": 1.0,
@@ -3706,9 +3727,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.46,
+          "latency_ms": 3.34,
           "diag": {
-            "max_dense": 0.6253
+            "max_dense": 0.627
           }
         },
         {
@@ -3732,9 +3753,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.61,
+          "latency_ms": 2.9,
           "diag": {
-            "max_dense": 0.5575
+            "max_dense": 0.5709
           }
         },
         {
@@ -3749,7 +3770,7 @@
             "sys_xgboost_2016",
             "sys_lightgbm_2017",
             "algo_word2vec_2013",
-            "algo_tsne_2008"
+            "sys_flashattention_2022"
           ],
           "abstained": false,
           "hit1": 1.0,
@@ -3758,9 +3779,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 4.18,
+          "latency_ms": 3.09,
           "diag": {
-            "max_dense": 0.6821
+            "max_dense": 0.6773
           }
         },
         {
@@ -3784,9 +3805,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.49,
+          "latency_ms": 3.06,
           "diag": {
-            "max_dense": 0.7272
+            "max_dense": 0.724
           }
         },
         {
@@ -3801,7 +3822,7 @@
             "paradigm_cot_prompt_2022",
             "model_llama_2023",
             "model_rt2_vla_2023",
-            "sys_paged_attention_vllm_2023"
+            "model_deepseek_r1_2025"
           ],
           "abstained": false,
           "hit1": 1.0,
@@ -3810,9 +3831,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.08,
+          "latency_ms": 3.78,
           "diag": {
-            "max_dense": 0.5536
+            "max_dense": 0.5496
           }
         },
         {
@@ -3836,9 +3857,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.53,
+          "latency_ms": 4.15,
           "diag": {
-            "max_dense": 0.6065
+            "max_dense": 0.6019
           }
         },
         {
@@ -3864,9 +3885,9 @@
           "recall5": 1.0,
           "mrr5": 0.5,
           "ndcg5": 0.7328,
-          "latency_ms": 2.77,
+          "latency_ms": 2.88,
           "diag": {
-            "max_dense": 0.5934
+            "max_dense": 0.5972
           }
         },
         {
@@ -3890,9 +3911,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.09,
+          "latency_ms": 3.29,
           "diag": {
-            "max_dense": 0.711
+            "max_dense": 0.7074
           }
         },
         {
@@ -3916,9 +3937,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.96,
+          "latency_ms": 3.24,
           "diag": {
-            "max_dense": 0.5815
+            "max_dense": 0.579
           }
         },
         {
@@ -3943,7 +3964,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.16,
+          "latency_ms": 3.23,
           "diag": {
             "max_dense": 0.6427
           }
@@ -3969,9 +3990,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.92,
+          "latency_ms": 2.77,
           "diag": {
-            "max_dense": 0.7456
+            "max_dense": 0.7463
           }
         },
         {
@@ -3995,9 +4016,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.66,
+          "latency_ms": 3.8,
           "diag": {
-            "max_dense": 0.5559
+            "max_dense": 0.5598
           }
         },
         {
@@ -4021,9 +4042,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.16,
+          "latency_ms": 3.46,
           "diag": {
-            "max_dense": 0.5168
+            "max_dense": 0.5132
           }
         },
         {
@@ -4047,9 +4068,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.08,
+          "latency_ms": 4.21,
           "diag": {
-            "max_dense": 0.7379
+            "max_dense": 0.7377
           }
         },
         {
@@ -4073,9 +4094,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.92,
+          "latency_ms": 3.41,
           "diag": {
-            "max_dense": 0.7913
+            "max_dense": 0.7911
           }
         },
         {
@@ -4099,9 +4120,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.91,
+          "latency_ms": 3.11,
           "diag": {
-            "max_dense": 0.7361
+            "max_dense": 0.7371
           }
         },
         {
@@ -4116,7 +4137,7 @@
             "app_bmw_figure_humanoid_pilot_2024",
             "algo_sift_2004",
             "model_yolo_2016",
-            "data_imagenet_2009"
+            "sys_lightgbm_2017"
           ],
           "abstained": false,
           "hit1": 1.0,
@@ -4125,9 +4146,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.86,
+          "latency_ms": 3.02,
           "diag": {
-            "max_dense": 0.6462
+            "max_dense": 0.6421
           }
         },
         {
@@ -4154,9 +4175,9 @@
           "recall5": 0.5,
           "mrr5": 1.0,
           "ndcg5": 0.6367,
-          "latency_ms": 2.07,
+          "latency_ms": 2.32,
           "diag": {
-            "max_dense": 0.5546
+            "max_dense": 0.5555
           }
         },
         {
@@ -4172,8 +4193,8 @@
           "retrieved": [
             "sys_rag_chunking_filtering",
             "algo_graphrag_2024",
-            "sec_robustness_hallucination_defense",
             "eval_alce_citation_rag_2023",
+            "sec_robustness_hallucination_defense",
             "model_rag_2020"
           ],
           "abstained": false,
@@ -4182,10 +4203,10 @@
           "hit5": 1.0,
           "recall5": 1.0,
           "mrr5": 1.0,
-          "ndcg5": 0.9558,
-          "latency_ms": 2.47,
+          "ndcg5": 0.9829,
+          "latency_ms": 2.45,
           "diag": {
-            "max_dense": 0.5279
+            "max_dense": 0.5163
           }
         },
         {
@@ -4211,9 +4232,9 @@
           "recall5": 0.6667,
           "mrr5": 1.0,
           "ndcg5": 0.7039,
-          "latency_ms": 2.52,
+          "latency_ms": 2.98,
           "diag": {
-            "max_dense": 0.5985
+            "max_dense": 0.5939
           }
         },
         {
@@ -4238,9 +4259,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.19,
+          "latency_ms": 2.46,
           "diag": {
-            "max_dense": 0.7918
+            "max_dense": 0.7979
           }
         },
         {
@@ -4253,8 +4274,8 @@
             "sys_lightgbm_2017"
           ],
           "retrieved": [
-            "algo_gbdt_2001",
             "sys_xgboost_2016",
+            "algo_gbdt_2001",
             "sys_lightgbm_2017",
             "algo_random_forest_2001",
             "sys_michelangelo_eta_2017"
@@ -4266,9 +4287,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.98,
+          "latency_ms": 1.87,
           "diag": {
-            "max_dense": 0.6298
+            "max_dense": 0.6276
           }
         },
         {
@@ -4281,11 +4302,11 @@
             "arch_agent_skills_2025"
           ],
           "retrieved": [
-            "proto_mcp_2024",
             "proto_function_calling_2023",
+            "proto_mcp_2024",
             "sys_codex_app_server_2026",
-            "arch_context_engineering_2025",
-            "arch_agent_skills_2025"
+            "arch_agent_skills_2025",
+            "arch_multi_agent_2024"
           ],
           "abstained": false,
           "hit1": 1.0,
@@ -4293,10 +4314,10 @@
           "hit5": 1.0,
           "recall5": 1.0,
           "mrr5": 1.0,
-          "ndcg5": 0.9469,
-          "latency_ms": 2.02,
+          "ndcg5": 0.9675,
+          "latency_ms": 2.0,
           "diag": {
-            "max_dense": 0.4705
+            "max_dense": 0.5247
           }
         },
         {
@@ -4322,9 +4343,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.46,
+          "latency_ms": 3.05,
           "diag": {
-            "max_dense": 0.6887
+            "max_dense": 0.6904
           }
         },
         {
@@ -4350,9 +4371,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.9675,
-          "latency_ms": 2.06,
+          "latency_ms": 2.67,
           "diag": {
-            "max_dense": 0.7113
+            "max_dense": 0.7082
           }
         },
         {
@@ -4379,9 +4400,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.96,
+          "latency_ms": 2.57,
           "diag": {
-            "max_dense": 0.643
+            "max_dense": 0.6585
           }
         },
         {
@@ -4407,9 +4428,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.73,
+          "latency_ms": 1.89,
           "diag": {
-            "max_dense": 0.6625
+            "max_dense": 0.6628
           }
         },
         {
@@ -4434,9 +4455,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.89,
+          "latency_ms": 1.95,
           "diag": {
-            "max_dense": 0.782
+            "max_dense": 0.7964
           }
         },
         {
@@ -4462,9 +4483,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.906,
-          "latency_ms": 2.3,
+          "latency_ms": 2.14,
           "diag": {
-            "max_dense": 0.7737
+            "max_dense": 0.7575
           }
         },
         {
@@ -4491,9 +4512,9 @@
           "recall5": 0.75,
           "mrr5": 1.0,
           "ndcg5": 0.7537,
-          "latency_ms": 2.58,
+          "latency_ms": 2.69,
           "diag": {
-            "max_dense": 0.6459
+            "max_dense": 0.646
           }
         },
         {
@@ -4520,9 +4541,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.41,
+          "latency_ms": 3.02,
           "diag": {
-            "max_dense": 0.7778
+            "max_dense": 0.7775
           }
         },
         {
@@ -4548,9 +4569,9 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.2,
+          "latency_ms": 2.21,
           "diag": {
-            "max_dense": 0.6261
+            "max_dense": 0.6285
           }
         },
         {
@@ -4567,9 +4588,9 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.72,
+          "latency_ms": 1.83,
           "diag": {
-            "max_dense": 0.3614
+            "max_dense": 0.3586
           }
         },
         {
@@ -4586,9 +4607,9 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.82,
+          "latency_ms": 1.93,
           "diag": {
-            "max_dense": 0.3377
+            "max_dense": 0.3369
           }
         },
         {
@@ -4605,9 +4626,9 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.15,
+          "latency_ms": 1.27,
           "diag": {
-            "max_dense": 0.3625
+            "max_dense": 0.362
           }
         },
         {
@@ -4624,9 +4645,9 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.87,
+          "latency_ms": 1.69,
           "diag": {
-            "max_dense": 0.4413
+            "max_dense": 0.4443
           }
         },
         {
@@ -4643,9 +4664,9 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 2.12,
+          "latency_ms": 1.85,
           "diag": {
-            "max_dense": 0.3449
+            "max_dense": 0.3457
           }
         },
         {
@@ -4662,9 +4683,9 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.46,
+          "latency_ms": 1.26,
           "diag": {
-            "max_dense": 0.4302
+            "max_dense": 0.428
           }
         },
         {
@@ -4681,9 +4702,9 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 2.23,
+          "latency_ms": 2.71,
           "diag": {
-            "max_dense": 0.3541
+            "max_dense": 0.3524
           }
         },
         {
@@ -4692,17 +4713,17 @@
           "question": "Go 语言 GMP 调度器中 work stealing 和系统调用阻塞的切换细节是什么？",
           "expected": [],
           "retrieved": [
+            "arch_multi_agent_2024",
             "model_blip2_2023",
             "model_native_omni_2024",
-            "arch_multi_agent_2024",
             "model_bert_2018",
-            "model_llava_2023"
+            "algo_bpe_tokenizer_2016"
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.8,
+          "latency_ms": 2.09,
           "diag": {
-            "max_dense": 0.3311
+            "max_dense": 0.3231
           }
         },
         {
@@ -4715,13 +4736,13 @@
             "sys_codex_app_server_2026",
             "sys_distbelief_2012",
             "interp_sae_2023",
-            "hci_human_ai_collaboration"
+            "algo_resolution_1965"
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.51,
+          "latency_ms": 1.56,
           "diag": {
-            "max_dense": 0.5465
+            "max_dense": 0.5467
           }
         },
         {
@@ -4738,9 +4759,9 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 2.36,
+          "latency_ms": 2.27,
           "diag": {
-            "max_dense": 0.3804
+            "max_dense": 0.3771
           }
         }
       ]
@@ -4758,10 +4779,14 @@
       "overall_negative": {
         "abstention_accuracy": 1.0
       },
+      "entity_record_lookup_rate": 1.0,
+      "direct_source_url_rate": 0.0,
+      "linked_literature_url_rate": 1.0,
+      "source_url_present_rate": 1.0,
       "citation_grounding_rate": 1.0,
       "latency_ms": {
-        "p50": 2.91,
-        "p95": 3.85
+        "p50": 2.73,
+        "p95": 4.2
       },
       "by_category": {
         "exact_technical": {
@@ -4818,14 +4843,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.68,
+          "latency_ms": 2.45,
           "diag": {
-            "top1_sparse": 0.1992,
-            "top1_dense": 0.6389,
+            "top1_sparse": 0.2178,
+            "top1_dense": 0.6813,
             "top1_bm25": 31.8165,
             "max_bm25": 31.8165,
-            "max_sparse": 0.1992,
-            "max_dense": 0.6389
+            "max_sparse": 0.2178,
+            "max_dense": 0.6813
           }
         },
         {
@@ -4849,14 +4874,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.34,
+          "latency_ms": 2.23,
           "diag": {
-            "top1_sparse": 0.3328,
-            "top1_dense": 0.8416,
+            "top1_sparse": 0.3246,
+            "top1_dense": 0.8394,
             "top1_bm25": 80.4622,
             "max_bm25": 80.4622,
-            "max_sparse": 0.3328,
-            "max_dense": 0.8416
+            "max_sparse": 0.3246,
+            "max_dense": 0.8394
           }
         },
         {
@@ -4880,14 +4905,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.4,
+          "latency_ms": 2.22,
           "diag": {
-            "top1_sparse": 0.2909,
-            "top1_dense": 0.7534,
+            "top1_sparse": 0.3182,
+            "top1_dense": 0.8059,
             "top1_bm25": 53.908,
             "max_bm25": 53.908,
-            "max_sparse": 0.2909,
-            "max_dense": 0.7534
+            "max_sparse": 0.3182,
+            "max_dense": 0.8059
           }
         },
         {
@@ -4911,14 +4936,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.1,
+          "latency_ms": 2.82,
           "diag": {
-            "top1_sparse": 0.4228,
-            "top1_dense": 0.9183,
+            "top1_sparse": 0.4322,
+            "top1_dense": 0.9309,
             "top1_bm25": 157.9675,
             "max_bm25": 157.9675,
-            "max_sparse": 0.4228,
-            "max_dense": 0.9183
+            "max_sparse": 0.4322,
+            "max_dense": 0.9309
           }
         },
         {
@@ -4942,14 +4967,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.89,
+          "latency_ms": 2.61,
           "diag": {
-            "top1_sparse": 0.4681,
-            "top1_dense": 0.8803,
+            "top1_sparse": 0.4653,
+            "top1_dense": 0.8815,
             "top1_bm25": 114.5528,
             "max_bm25": 114.5528,
-            "max_sparse": 0.4681,
-            "max_dense": 0.8803
+            "max_sparse": 0.4653,
+            "max_dense": 0.8815
           }
         },
         {
@@ -4973,14 +4998,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.67,
+          "latency_ms": 2.42,
           "diag": {
-            "top1_sparse": 0.4252,
-            "top1_dense": 0.8423,
+            "top1_sparse": 0.4326,
+            "top1_dense": 0.8586,
             "top1_bm25": 132.0475,
             "max_bm25": 132.0475,
-            "max_sparse": 0.4252,
-            "max_dense": 0.8423
+            "max_sparse": 0.4326,
+            "max_dense": 0.8586
           }
         },
         {
@@ -5004,14 +5029,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.71,
+          "latency_ms": 2.56,
           "diag": {
-            "top1_sparse": 0.5074,
-            "top1_dense": 0.9314,
+            "top1_sparse": 0.5024,
+            "top1_dense": 0.9325,
             "top1_bm25": 141.0196,
             "max_bm25": 141.0196,
-            "max_sparse": 0.5074,
-            "max_dense": 0.9314
+            "max_sparse": 0.5024,
+            "max_dense": 0.9325
           }
         },
         {
@@ -5035,14 +5060,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.91,
+          "latency_ms": 2.68,
           "diag": {
-            "top1_sparse": 0.4573,
-            "top1_dense": 0.9151,
+            "top1_sparse": 0.4509,
+            "top1_dense": 0.9158,
             "top1_bm25": 136.7832,
             "max_bm25": 136.7832,
-            "max_sparse": 0.4573,
-            "max_dense": 0.9151
+            "max_sparse": 0.4509,
+            "max_dense": 0.9158
           }
         },
         {
@@ -5066,14 +5091,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.94,
+          "latency_ms": 2.52,
           "diag": {
-            "top1_sparse": 0.4324,
-            "top1_dense": 0.8825,
+            "top1_sparse": 0.4474,
+            "top1_dense": 0.8978,
             "top1_bm25": 117.4783,
             "max_bm25": 117.4783,
-            "max_sparse": 0.4324,
-            "max_dense": 0.8825
+            "max_sparse": 0.4474,
+            "max_dense": 0.8978
           }
         },
         {
@@ -5097,14 +5122,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.58,
+          "latency_ms": 2.57,
           "diag": {
-            "top1_sparse": 0.424,
-            "top1_dense": 0.9083,
+            "top1_sparse": 0.4305,
+            "top1_dense": 0.9168,
             "top1_bm25": 90.0402,
             "max_bm25": 90.0402,
-            "max_sparse": 0.424,
-            "max_dense": 0.9083
+            "max_sparse": 0.4305,
+            "max_dense": 0.9168
           }
         },
         {
@@ -5128,14 +5153,14 @@
           "recall5": 1.0,
           "mrr5": 0.5,
           "ndcg5": 0.6309,
-          "latency_ms": 2.77,
+          "latency_ms": 2.42,
           "diag": {
-            "top1_sparse": 0.4301,
-            "top1_dense": 0.8112,
+            "top1_sparse": 0.4294,
+            "top1_dense": 0.8132,
             "top1_bm25": 86.6332,
             "max_bm25": 97.999,
-            "max_sparse": 0.4301,
-            "max_dense": 0.8356
+            "max_sparse": 0.4294,
+            "max_dense": 0.835
           }
         },
         {
@@ -5159,14 +5184,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.89,
+          "latency_ms": 2.3,
           "diag": {
-            "top1_sparse": 0.3941,
-            "top1_dense": 0.8978,
+            "top1_sparse": 0.3881,
+            "top1_dense": 0.8986,
             "top1_bm25": 86.4153,
             "max_bm25": 86.4153,
-            "max_sparse": 0.3941,
-            "max_dense": 0.8978
+            "max_sparse": 0.3881,
+            "max_dense": 0.8986
           }
         },
         {
@@ -5190,14 +5215,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.63,
+          "latency_ms": 1.97,
           "diag": {
-            "top1_sparse": 0.3803,
-            "top1_dense": 0.7769,
+            "top1_sparse": 0.3964,
+            "top1_dense": 0.8008,
             "top1_bm25": 122.0665,
             "max_bm25": 122.0665,
-            "max_sparse": 0.3803,
-            "max_dense": 0.7769
+            "max_sparse": 0.3964,
+            "max_dense": 0.8008
           }
         },
         {
@@ -5221,14 +5246,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.16,
+          "latency_ms": 2.36,
           "diag": {
-            "top1_sparse": 0.4854,
-            "top1_dense": 0.9499,
+            "top1_sparse": 0.513,
+            "top1_dense": 0.9566,
             "top1_bm25": 158.5211,
             "max_bm25": 158.5211,
-            "max_sparse": 0.4854,
-            "max_dense": 0.9499
+            "max_sparse": 0.513,
+            "max_dense": 0.9566
           }
         },
         {
@@ -5252,14 +5277,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.38,
+          "latency_ms": 2.48,
           "diag": {
-            "top1_sparse": 0.432,
-            "top1_dense": 0.8617,
+            "top1_sparse": 0.4274,
+            "top1_dense": 0.8671,
             "top1_bm25": 131.4583,
             "max_bm25": 131.4583,
-            "max_sparse": 0.432,
-            "max_dense": 0.8617
+            "max_sparse": 0.4274,
+            "max_dense": 0.8671
           }
         },
         {
@@ -5283,14 +5308,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.42,
+          "latency_ms": 3.41,
           "diag": {
-            "top1_sparse": 0.3613,
-            "top1_dense": 0.8437,
+            "top1_sparse": 0.3578,
+            "top1_dense": 0.8442,
             "top1_bm25": 124.2597,
             "max_bm25": 124.2597,
-            "max_sparse": 0.3613,
-            "max_dense": 0.8437
+            "max_sparse": 0.3578,
+            "max_dense": 0.8442
           }
         },
         {
@@ -5314,14 +5339,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.53,
+          "latency_ms": 3.94,
           "diag": {
-            "top1_sparse": 0.3223,
-            "top1_dense": 0.8011,
+            "top1_sparse": 0.318,
+            "top1_dense": 0.7996,
             "top1_bm25": 124.7687,
             "max_bm25": 124.7687,
-            "max_sparse": 0.3223,
-            "max_dense": 0.8011
+            "max_sparse": 0.318,
+            "max_dense": 0.7996
           }
         },
         {
@@ -5345,14 +5370,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.78,
+          "latency_ms": 4.14,
           "diag": {
-            "top1_sparse": 0.3238,
-            "top1_dense": 0.8208,
+            "top1_sparse": 0.3189,
+            "top1_dense": 0.8181,
             "top1_bm25": 106.1241,
             "max_bm25": 106.1241,
-            "max_sparse": 0.3238,
-            "max_dense": 0.8208
+            "max_sparse": 0.3189,
+            "max_dense": 0.8181
           }
         },
         {
@@ -5376,14 +5401,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.78,
+          "latency_ms": 4.64,
           "diag": {
-            "top1_sparse": 0.3262,
-            "top1_dense": 0.7863,
+            "top1_sparse": 0.3232,
+            "top1_dense": 0.7906,
             "top1_bm25": 98.0775,
             "max_bm25": 98.0775,
-            "max_sparse": 0.3262,
-            "max_dense": 0.7863
+            "max_sparse": 0.3232,
+            "max_dense": 0.7906
           }
         },
         {
@@ -5407,14 +5432,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.21,
+          "latency_ms": 3.73,
           "diag": {
-            "top1_sparse": 0.2413,
-            "top1_dense": 0.7278,
+            "top1_sparse": 0.2447,
+            "top1_dense": 0.7465,
             "top1_bm25": 81.4304,
             "max_bm25": 81.4304,
-            "max_sparse": 0.2413,
-            "max_dense": 0.7278
+            "max_sparse": 0.2447,
+            "max_dense": 0.7465
           }
         },
         {
@@ -5438,14 +5463,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.4,
+          "latency_ms": 3.77,
           "diag": {
-            "top1_sparse": 0.3419,
-            "top1_dense": 0.8653,
+            "top1_sparse": 0.3343,
+            "top1_dense": 0.8621,
             "top1_bm25": 146.9386,
             "max_bm25": 146.9386,
-            "max_sparse": 0.3419,
-            "max_dense": 0.8653
+            "max_sparse": 0.3343,
+            "max_dense": 0.8621
           }
         },
         {
@@ -5469,14 +5494,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.18,
+          "latency_ms": 2.66,
           "diag": {
-            "top1_sparse": 0.4088,
-            "top1_dense": 0.8986,
+            "top1_sparse": 0.402,
+            "top1_dense": 0.8973,
             "top1_bm25": 141.8631,
             "max_bm25": 141.8631,
-            "max_sparse": 0.4088,
-            "max_dense": 0.8986
+            "max_sparse": 0.402,
+            "max_dense": 0.8973
           }
         },
         {
@@ -5500,14 +5525,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 5.27,
+          "latency_ms": 3.55,
           "diag": {
-            "top1_sparse": 0.2565,
-            "top1_dense": 0.7136,
+            "top1_sparse": 0.2513,
+            "top1_dense": 0.7102,
             "top1_bm25": 85.1925,
             "max_bm25": 85.1925,
-            "max_sparse": 0.2565,
-            "max_dense": 0.7136
+            "max_sparse": 0.2513,
+            "max_dense": 0.7102
           }
         },
         {
@@ -5531,14 +5556,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.85,
+          "latency_ms": 4.2,
           "diag": {
-            "top1_sparse": 0.2671,
-            "top1_dense": 0.7892,
+            "top1_sparse": 0.2598,
+            "top1_dense": 0.7862,
             "top1_bm25": 106.2112,
             "max_bm25": 106.2112,
-            "max_sparse": 0.2671,
-            "max_dense": 0.7892
+            "max_sparse": 0.2598,
+            "max_dense": 0.7862
           }
         },
         {
@@ -5566,12 +5591,12 @@
           "ndcg5": 0.906,
           "latency_ms": 2.98,
           "diag": {
-            "top1_sparse": 0.2625,
-            "top1_dense": 0.7475,
+            "top1_sparse": 0.2607,
+            "top1_dense": 0.75,
             "top1_bm25": 93.1102,
             "max_bm25": 96.0955,
-            "max_sparse": 0.2625,
-            "max_dense": 0.7736
+            "max_sparse": 0.2607,
+            "max_dense": 0.7798
           }
         },
         {
@@ -5595,14 +5620,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.35,
+          "latency_ms": 4.0,
           "diag": {
-            "top1_sparse": 0.37,
-            "top1_dense": 0.8946,
+            "top1_sparse": 0.3619,
+            "top1_dense": 0.8935,
             "top1_bm25": 152.7242,
             "max_bm25": 152.7242,
-            "max_sparse": 0.37,
-            "max_dense": 0.8946
+            "max_sparse": 0.3619,
+            "max_dense": 0.8935
           }
         },
         {
@@ -5626,14 +5651,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.21,
+          "latency_ms": 3.2,
           "diag": {
-            "top1_sparse": 0.2858,
-            "top1_dense": 0.7407,
+            "top1_sparse": 0.281,
+            "top1_dense": 0.7395,
             "top1_bm25": 105.3739,
             "max_bm25": 105.3739,
-            "max_sparse": 0.2858,
-            "max_dense": 0.7407
+            "max_sparse": 0.281,
+            "max_dense": 0.745
           }
         },
         {
@@ -5658,14 +5683,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.42,
+          "latency_ms": 4.37,
           "diag": {
-            "top1_sparse": 0.3111,
-            "top1_dense": 0.8213,
+            "top1_sparse": 0.3087,
+            "top1_dense": 0.8225,
             "top1_bm25": 106.713,
             "max_bm25": 106.713,
-            "max_sparse": 0.3111,
-            "max_dense": 0.8213
+            "max_sparse": 0.3087,
+            "max_dense": 0.8225
           }
         },
         {
@@ -5689,14 +5714,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.49,
+          "latency_ms": 3.38,
           "diag": {
-            "top1_sparse": 0.4516,
-            "top1_dense": 0.9039,
+            "top1_sparse": 0.45,
+            "top1_dense": 0.9059,
             "top1_bm25": 143.343,
             "max_bm25": 143.343,
-            "max_sparse": 0.4516,
-            "max_dense": 0.9039
+            "max_sparse": 0.45,
+            "max_dense": 0.9059
           }
         },
         {
@@ -5720,14 +5745,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.95,
+          "latency_ms": 4.0,
           "diag": {
             "top1_sparse": 0.2179,
-            "top1_dense": 0.738,
+            "top1_dense": 0.7439,
             "top1_bm25": 103.531,
             "max_bm25": 103.531,
             "max_sparse": 0.2179,
-            "max_dense": 0.738
+            "max_dense": 0.7439
           }
         },
         {
@@ -5751,14 +5776,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.49,
+          "latency_ms": 3.53,
           "diag": {
-            "top1_sparse": 0.2325,
-            "top1_dense": 0.6698,
+            "top1_sparse": 0.2273,
+            "top1_dense": 0.6671,
             "top1_bm25": 76.1541,
             "max_bm25": 76.1541,
-            "max_sparse": 0.2325,
-            "max_dense": 0.6698
+            "max_sparse": 0.2273,
+            "max_dense": 0.6671
           }
         },
         {
@@ -5782,14 +5807,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.6,
+          "latency_ms": 4.13,
           "diag": {
-            "top1_sparse": 0.4649,
-            "top1_dense": 0.8849,
+            "top1_sparse": 0.463,
+            "top1_dense": 0.8857,
             "top1_bm25": 189.5818,
             "max_bm25": 189.5818,
-            "max_sparse": 0.4649,
-            "max_dense": 0.8849
+            "max_sparse": 0.463,
+            "max_dense": 0.8857
           }
         },
         {
@@ -5813,14 +5838,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.38,
+          "latency_ms": 3.96,
           "diag": {
-            "top1_sparse": 0.5068,
-            "top1_dense": 0.9444,
+            "top1_sparse": 0.505,
+            "top1_dense": 0.9451,
             "top1_bm25": 179.3372,
             "max_bm25": 179.3372,
-            "max_sparse": 0.5068,
-            "max_dense": 0.9444
+            "max_sparse": 0.505,
+            "max_dense": 0.9451
           }
         },
         {
@@ -5833,8 +5858,8 @@
           "retrieved": [
             "algo_gan_2014",
             "algo_ddpm_2020",
-            "paradigm_synthetic_collapse_2024",
             "model_encodec_2022",
+            "paradigm_synthetic_collapse_2024",
             "algo_vae_2013"
           ],
           "abstained": false,
@@ -5844,14 +5869,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.23,
+          "latency_ms": 3.8,
           "diag": {
             "top1_sparse": 0.4208,
-            "top1_dense": 0.9059,
+            "top1_dense": 0.9075,
             "top1_bm25": 98.0605,
             "max_bm25": 98.0605,
             "max_sparse": 0.4208,
-            "max_dense": 0.9059
+            "max_dense": 0.9075
           }
         },
         {
@@ -5864,8 +5889,8 @@
           "retrieved": [
             "app_industrial_vision_mvtec_2021",
             "algo_sift_2004",
-            "algo_hog_2005",
             "app_bmw_figure_humanoid_pilot_2024",
+            "algo_hog_2005",
             "data_imagenet_2009"
           ],
           "abstained": false,
@@ -5875,14 +5900,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.2,
+          "latency_ms": 3.38,
           "diag": {
-            "top1_sparse": 0.346,
-            "top1_dense": 0.8078,
+            "top1_sparse": 0.3384,
+            "top1_dense": 0.8056,
             "top1_bm25": 123.4413,
             "max_bm25": 123.4413,
-            "max_sparse": 0.346,
-            "max_dense": 0.8078
+            "max_sparse": 0.3384,
+            "max_dense": 0.8056
           }
         },
         {
@@ -5909,14 +5934,14 @@
           "recall5": 0.5,
           "mrr5": 1.0,
           "ndcg5": 0.6367,
-          "latency_ms": 2.66,
+          "latency_ms": 2.51,
           "diag": {
-            "top1_sparse": 0.2416,
-            "top1_dense": 0.7232,
+            "top1_sparse": 0.2399,
+            "top1_dense": 0.7254,
             "top1_bm25": 54.1112,
             "max_bm25": 54.1112,
-            "max_sparse": 0.2419,
-            "max_dense": 0.7232
+            "max_sparse": 0.2399,
+            "max_dense": 0.7254
           }
         },
         {
@@ -5943,14 +5968,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.14,
+          "latency_ms": 3.63,
           "diag": {
-            "top1_sparse": 0.288,
-            "top1_dense": 0.657,
+            "top1_sparse": 0.2755,
+            "top1_dense": 0.646,
             "top1_bm25": 107.4855,
             "max_bm25": 107.4855,
-            "max_sparse": 0.288,
-            "max_dense": 0.657
+            "max_sparse": 0.2755,
+            "max_dense": 0.646
           }
         },
         {
@@ -5976,14 +6001,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.26,
+          "latency_ms": 3.05,
           "diag": {
-            "top1_sparse": 0.2664,
-            "top1_dense": 0.5701,
+            "top1_sparse": 0.2654,
+            "top1_dense": 0.5753,
             "top1_bm25": 78.6553,
             "max_bm25": 78.6553,
-            "max_sparse": 0.3142,
-            "max_dense": 0.7516
+            "max_sparse": 0.3092,
+            "max_dense": 0.7473
           }
         },
         {
@@ -6008,14 +6033,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.8,
+          "latency_ms": 2.54,
           "diag": {
-            "top1_sparse": 0.5115,
-            "top1_dense": 0.9426,
+            "top1_sparse": 0.523,
+            "top1_dense": 0.9459,
             "top1_bm25": 134.8282,
             "max_bm25": 134.8282,
-            "max_sparse": 0.5115,
-            "max_dense": 0.9426
+            "max_sparse": 0.523,
+            "max_dense": 0.9459
           }
         },
         {
@@ -6028,8 +6053,8 @@
             "sys_lightgbm_2017"
           ],
           "retrieved": [
-            "algo_gbdt_2001",
             "sys_lightgbm_2017",
+            "algo_gbdt_2001",
             "sys_xgboost_2016",
             "sys_michelangelo_eta_2017",
             "algo_nsga2_evolutionary_2002"
@@ -6041,14 +6066,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.5,
+          "latency_ms": 2.76,
           "diag": {
-            "top1_sparse": 0.3728,
-            "top1_dense": 0.7683,
-            "top1_bm25": 67.8237,
+            "top1_sparse": 0.2959,
+            "top1_dense": 0.7584,
+            "top1_bm25": 60.7763,
             "max_bm25": 67.8237,
-            "max_sparse": 0.3728,
-            "max_dense": 0.8011
+            "max_sparse": 0.3614,
+            "max_dense": 0.8084
           }
         },
         {
@@ -6061,8 +6086,8 @@
             "arch_agent_skills_2025"
           ],
           "retrieved": [
-            "proto_mcp_2024",
             "proto_function_calling_2023",
+            "proto_mcp_2024",
             "sys_codex_app_server_2026",
             "arch_agent_skills_2025",
             "arch_agent_harness_2024"
@@ -6074,14 +6099,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.9675,
-          "latency_ms": 3.66,
+          "latency_ms": 2.5,
           "diag": {
-            "top1_sparse": 0.2166,
-            "top1_dense": 0.6072,
-            "top1_bm25": 66.2442,
+            "top1_sparse": 0.2688,
+            "top1_dense": 0.6625,
+            "top1_bm25": 65.0413,
             "max_bm25": 66.2442,
-            "max_sparse": 0.2209,
-            "max_dense": 0.6072
+            "max_sparse": 0.2688,
+            "max_dense": 0.6625
           }
         },
         {
@@ -6107,14 +6132,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.9675,
-          "latency_ms": 3.82,
+          "latency_ms": 3.93,
           "diag": {
-            "top1_sparse": 0.4136,
-            "top1_dense": 0.8367,
+            "top1_sparse": 0.4129,
+            "top1_dense": 0.8399,
             "top1_bm25": 166.7378,
             "max_bm25": 166.7378,
-            "max_sparse": 0.4136,
-            "max_dense": 0.8367
+            "max_sparse": 0.4129,
+            "max_dense": 0.8399
           }
         },
         {
@@ -6140,14 +6165,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.76,
+          "latency_ms": 3.43,
           "diag": {
-            "top1_sparse": 0.4297,
-            "top1_dense": 0.8628,
+            "top1_sparse": 0.4175,
+            "top1_dense": 0.8647,
             "top1_bm25": 115.345,
             "max_bm25": 115.345,
-            "max_sparse": 0.4297,
-            "max_dense": 0.8628
+            "max_sparse": 0.4175,
+            "max_dense": 0.8647
           }
         },
         {
@@ -6162,9 +6187,9 @@
           ],
           "retrieved": [
             "model_ldm_sd_2022",
-            "algo_ddpm_2020",
             "algo_flow_matching_2023",
             "model_dit_2022",
+            "algo_ddpm_2020",
             "model_video_world_2024"
           ],
           "abstained": false,
@@ -6174,14 +6199,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.59,
+          "latency_ms": 2.36,
           "diag": {
-            "top1_sparse": 0.3674,
-            "top1_dense": 0.7914,
+            "top1_sparse": 0.3792,
+            "top1_dense": 0.8088,
             "top1_bm25": 95.3429,
             "max_bm25": 95.3429,
-            "max_sparse": 0.3674,
-            "max_dense": 0.7914
+            "max_sparse": 0.3792,
+            "max_dense": 0.8088
           }
         },
         {
@@ -6207,14 +6232,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.37,
+          "latency_ms": 2.34,
           "diag": {
-            "top1_sparse": 0.2678,
-            "top1_dense": 0.875,
+            "top1_sparse": 0.2646,
+            "top1_dense": 0.8772,
             "top1_bm25": 43.5174,
             "max_bm25": 43.5174,
-            "max_sparse": 0.2678,
-            "max_dense": 0.875
+            "max_sparse": 0.2646,
+            "max_dense": 0.8772
           }
         },
         {
@@ -6239,14 +6264,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.6,
+          "latency_ms": 2.58,
           "diag": {
-            "top1_sparse": 0.4701,
-            "top1_dense": 0.9499,
+            "top1_sparse": 0.4978,
+            "top1_dense": 0.9571,
             "top1_bm25": 117.8055,
             "max_bm25": 121.1228,
-            "max_sparse": 0.4701,
-            "max_dense": 0.9499
+            "max_sparse": 0.4978,
+            "max_dense": 0.9571
           }
         },
         {
@@ -6272,14 +6297,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.906,
-          "latency_ms": 2.96,
+          "latency_ms": 2.86,
           "diag": {
-            "top1_sparse": 0.5018,
-            "top1_dense": 0.9201,
+            "top1_sparse": 0.4767,
+            "top1_dense": 0.9087,
             "top1_bm25": 139.6348,
             "max_bm25": 139.6348,
-            "max_sparse": 0.5018,
-            "max_dense": 0.9201
+            "max_sparse": 0.4767,
+            "max_dense": 0.9087
           }
         },
         {
@@ -6306,14 +6331,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.9047,
-          "latency_ms": 3.25,
+          "latency_ms": 3.01,
           "diag": {
-            "top1_sparse": 0.4007,
-            "top1_dense": 0.7779,
+            "top1_sparse": 0.3849,
+            "top1_dense": 0.7866,
             "top1_bm25": 109.8984,
             "max_bm25": 109.8984,
-            "max_sparse": 0.4007,
-            "max_dense": 0.7779
+            "max_sparse": 0.3849,
+            "max_dense": 0.7866
           }
         },
         {
@@ -6340,14 +6365,14 @@
           "recall5": 0.75,
           "mrr5": 1.0,
           "ndcg5": 0.7877,
-          "latency_ms": 3.04,
+          "latency_ms": 2.93,
           "diag": {
-            "top1_sparse": 0.4777,
-            "top1_dense": 0.9394,
+            "top1_sparse": 0.4749,
+            "top1_dense": 0.9404,
             "top1_bm25": 141.0505,
             "max_bm25": 141.0505,
-            "max_sparse": 0.4777,
-            "max_dense": 0.9394
+            "max_sparse": 0.4749,
+            "max_dense": 0.9404
           }
         },
         {
@@ -6363,8 +6388,8 @@
             "sys_distbelief_2012",
             "sys_deepseek_v3_pipeline_2024",
             "sys_megatron_lm_2019",
-            "algo_word2vec_2013",
-            "sys_flashattention_2022"
+            "sys_flashattention_2022",
+            "algo_word2vec_2013"
           ],
           "abstained": false,
           "hit1": 1.0,
@@ -6373,14 +6398,14 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.73,
+          "latency_ms": 2.45,
           "diag": {
-            "top1_sparse": 0.3481,
-            "top1_dense": 0.7759,
+            "top1_sparse": 0.3475,
+            "top1_dense": 0.7798,
             "top1_bm25": 84.7175,
             "max_bm25": 84.7175,
-            "max_sparse": 0.3481,
-            "max_dense": 0.7759
+            "max_sparse": 0.3475,
+            "max_dense": 0.7798
           }
         },
         {
@@ -6391,14 +6416,14 @@
           "retrieved": [],
           "abstained": true,
           "abstention_correct": 1.0,
-          "latency_ms": 2.27,
+          "latency_ms": 2.32,
           "diag": {
-            "top1_sparse": 0.1198,
-            "top1_dense": 0.4915,
+            "top1_sparse": 0.1167,
+            "top1_dense": 0.4889,
             "top1_bm25": 18.5169,
             "max_bm25": 18.5169,
-            "max_sparse": 0.1198,
-            "max_dense": 0.4915
+            "max_sparse": 0.1167,
+            "max_dense": 0.4889
           }
         },
         {
@@ -6409,14 +6434,14 @@
           "retrieved": [],
           "abstained": true,
           "abstention_correct": 1.0,
-          "latency_ms": 2.34,
+          "latency_ms": 2.68,
           "diag": {
-            "top1_sparse": 0.0771,
-            "top1_dense": 0.3697,
+            "top1_sparse": 0.0749,
+            "top1_dense": 0.3642,
             "top1_bm25": 19.4868,
             "max_bm25": 19.4868,
-            "max_sparse": 0.0944,
-            "max_dense": 0.4688
+            "max_sparse": 0.093,
+            "max_dense": 0.4683
           }
         },
         {
@@ -6427,14 +6452,14 @@
           "retrieved": [],
           "abstained": true,
           "abstention_correct": 1.0,
-          "latency_ms": 1.65,
+          "latency_ms": 1.79,
           "diag": {
-            "top1_sparse": 0.0768,
-            "top1_dense": 0.5053,
+            "top1_sparse": 0.0762,
+            "top1_dense": 0.508,
             "top1_bm25": 9.8344,
             "max_bm25": 11.6579,
-            "max_sparse": 0.0768,
-            "max_dense": 0.518
+            "max_sparse": 0.0762,
+            "max_dense": 0.5176
           }
         },
         {
@@ -6445,14 +6470,14 @@
           "retrieved": [],
           "abstained": true,
           "abstention_correct": 1.0,
-          "latency_ms": 2.45,
+          "latency_ms": 2.42,
           "diag": {
-            "top1_sparse": 0.1411,
-            "top1_dense": 0.603,
+            "top1_sparse": 0.1353,
+            "top1_dense": 0.6107,
             "top1_bm25": 38.0452,
             "max_bm25": 38.0452,
-            "max_sparse": 0.1411,
-            "max_dense": 0.603
+            "max_sparse": 0.1353,
+            "max_dense": 0.6107
           }
         },
         {
@@ -6463,14 +6488,14 @@
           "retrieved": [],
           "abstained": true,
           "abstention_correct": 1.0,
-          "latency_ms": 2.65,
+          "latency_ms": 3.17,
           "diag": {
-            "top1_sparse": 0.0921,
-            "top1_dense": 0.4604,
+            "top1_sparse": 0.0915,
+            "top1_dense": 0.4633,
             "top1_bm25": 23.3488,
             "max_bm25": 25.6573,
             "max_sparse": 0.1222,
-            "max_dense": 0.4844
+            "max_dense": 0.486
           }
         },
         {
@@ -6481,14 +6506,14 @@
           "retrieved": [],
           "abstained": true,
           "abstention_correct": 1.0,
-          "latency_ms": 1.98,
+          "latency_ms": 2.2,
           "diag": {
-            "top1_sparse": 0.1328,
-            "top1_dense": 0.5904,
+            "top1_sparse": 0.1284,
+            "top1_dense": 0.5893,
             "top1_bm25": 30.8599,
             "max_bm25": 30.8599,
-            "max_sparse": 0.143,
-            "max_dense": 0.5904
+            "max_sparse": 0.1367,
+            "max_dense": 0.5893
           }
         },
         {
@@ -6499,14 +6524,14 @@
           "retrieved": [],
           "abstained": true,
           "abstention_correct": 1.0,
-          "latency_ms": 2.5,
+          "latency_ms": 2.53,
           "diag": {
-            "top1_sparse": 0.099,
-            "top1_dense": 0.4915,
+            "top1_sparse": 0.0964,
+            "top1_dense": 0.4903,
             "top1_bm25": 17.4128,
             "max_bm25": 17.7873,
-            "max_sparse": 0.1184,
-            "max_dense": 0.4915
+            "max_sparse": 0.1161,
+            "max_dense": 0.4903
           }
         },
         {
@@ -6517,14 +6542,14 @@
           "retrieved": [],
           "abstained": true,
           "abstention_correct": 1.0,
-          "latency_ms": 2.32,
+          "latency_ms": 2.46,
           "diag": {
-            "top1_sparse": 0.1044,
-            "top1_dense": 0.4533,
+            "top1_sparse": 0.0958,
+            "top1_dense": 0.4445,
             "top1_bm25": 23.7408,
             "max_bm25": 23.7408,
-            "max_sparse": 0.1103,
-            "max_dense": 0.4629
+            "max_sparse": 0.1031,
+            "max_dense": 0.4592
           }
         },
         {
@@ -6535,14 +6560,14 @@
           "retrieved": [],
           "abstained": true,
           "abstention_correct": 1.0,
-          "latency_ms": 1.98,
+          "latency_ms": 2.16,
           "diag": {
-            "top1_sparse": 0.1578,
-            "top1_dense": 0.7558,
+            "top1_sparse": 0.1539,
+            "top1_dense": 0.7581,
             "top1_bm25": 12.1447,
             "max_bm25": 20.941,
-            "max_sparse": 0.1578,
-            "max_dense": 0.7558
+            "max_sparse": 0.1539,
+            "max_dense": 0.7581
           }
         },
         {
@@ -6553,14 +6578,14 @@
           "retrieved": [],
           "abstained": true,
           "abstention_correct": 1.0,
-          "latency_ms": 2.65,
+          "latency_ms": 2.73,
           "diag": {
-            "top1_sparse": 0.1123,
-            "top1_dense": 0.5248,
+            "top1_sparse": 0.11,
+            "top1_dense": 0.5208,
             "top1_bm25": 22.8424,
             "max_bm25": 22.8424,
-            "max_sparse": 0.1123,
-            "max_dense": 0.5248
+            "max_sparse": 0.11,
+            "max_dense": 0.5208
           }
         }
       ]

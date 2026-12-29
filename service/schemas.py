@@ -2,8 +2,16 @@
 
 from __future__ import annotations
 
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Literal, Optional
 from pydantic import BaseModel, Field
+
+
+RetrievalStrategy = Literal[
+    "hybrid_rrf_rerank",
+    "bm25_baseline",
+    "bm25_graph_1hop",
+    "dense_svd_semantic",
+]
 
 
 class HealthResponse(BaseModel):
@@ -34,6 +42,14 @@ class EntityListResponse(BaseModel):
     items: List[EntitySummary]
 
 
+class LiteratureRef(BaseModel):
+    literature_id: str
+    title: str
+    relation_type: str
+    display_date: Optional[str] = None
+    source_url: Optional[str] = None
+
+
 class EntityDetailResponse(BaseModel):
     id: str
     name: str
@@ -47,6 +63,7 @@ class EntityDetailResponse(BaseModel):
     source_url: Optional[str] = None
     lineage: Dict[str, List[Dict[str, Any]]]
     benchmarks: List[Dict[str, Any]]
+    related_literature: List[LiteratureRef] = Field(default_factory=list)
 
 
 class RAGQueryRequest(BaseModel):
@@ -54,6 +71,16 @@ class RAGQueryRequest(BaseModel):
     top_k: int = Field(default=5, ge=1, le=20, description="Number of retrieved entities")
     include_lineage: bool = Field(default=True, description="Include 1-hop graph lineage & benchmarks")
     use_llm: bool = Field(default=False, description="Call OpenAI-compatible LLM when OPENAI_API_KEY is set")
+    strategy: RetrievalStrategy = Field(
+        default="hybrid_rrf_rerank",
+        description="Retrieval strategy (default: hybrid_rrf_rerank with sparse cosine abstention gate)",
+    )
+    gate_threshold: Optional[float] = Field(
+        default=None,
+        ge=0.0,
+        le=1.0,
+        description="Optional override for abstention gate threshold",
+    )
 
 
 class CitationItem(BaseModel):
@@ -63,6 +90,7 @@ class CitationItem(BaseModel):
     display_date: Optional[str] = None
     score: float
     source_url: Optional[str] = None
+    related_literature: List[LiteratureRef] = Field(default_factory=list)
 
 
 class ToolTraceStep(BaseModel):
@@ -79,3 +107,9 @@ class RAGQueryResponse(BaseModel):
     lineage: Dict[str, List[Dict[str, Any]]]
     tool_trace: List[ToolTraceStep]
     latency_ms: float
+    # Backward-compatible optional fields added for abstention & strategy transparency
+    abstained: bool = False
+    abstention_reason: Optional[str] = None
+    strategy: str = "hybrid_rrf_rerank"
+    gate_score: Optional[float] = None
+    gate_threshold: Optional[float] = None

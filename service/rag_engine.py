@@ -20,6 +20,9 @@ from urllib import request as urllib_request
 from urllib.error import URLError
 
 
+from service.retriever import DEFAULT_STRATEGY, SharedKnowledgeRetriever
+
+
 TOKEN_RE = re.compile(r"[a-z0-9_+#.-]+|[\u4e00-\u9fff]+", re.IGNORECASE)
 CJK_STOPCHARS = set("的是什么了与和在有中对为及等用如何怎吗呢")
 
@@ -71,7 +74,20 @@ class SQLiteGraphRAG:
         self.doc_map: Dict[str, IndexedDoc] = {}
         self.df: Counter = Counter()
         self.avg_dl: float = 1.0
+        self._retriever: Optional[SharedKnowledgeRetriever] = None
+        self._literature_map: Dict[str, List[Dict[str, Any]]] = {}
         self._load_index()
+
+    @property
+    def retriever(self) -> SharedKnowledgeRetriever:
+        if self._retriever is None:
+            self._retriever = SharedKnowledgeRetriever(
+                db_path=self.db_path,
+                docs=self.docs,
+                tokenize_fn=tokenize_bilingual,
+                bm25_search_fn=self.search_entities,
+            )
+        return self._retriever
 
     def _connect(self) -> sqlite3.Connection:
         conn = sqlite3.connect(self.db_path)
@@ -148,6 +164,51 @@ class SQLiteGraphRAG:
         self.docs = docs
         self.df = df
         self.avg_dl = (total_len / len(docs)) if docs else 1.0
+        self._load_literature_map()
+
+    def _load_literature_map(self) -> None:
+        """Preload tech -> literature links prioritizing `proposed_in` over `depends_on`/others."""
+        conn = self._connect()
+        lit_map: Dict[str, List[Dict[str, Any]]] = {}
+        try:
+            rows = conn.execute(
+                """
+                SELECT r.source_id AS entity_id,
+                       r.relation_type,
+                       l.id AS literature_id,
+                       l.name AS title,
+                       l.display_date,
+                       l.source_url
+                FROM entity_relations r
+                JOIN entities l ON r.target_id = l.id
+                WHERE l.entity_type = 'literature'
+                ORDER BY r.source_id ASC,
+                         CASE
+                           WHEN r.relation_type = 'proposed_in' THEN 0
+                           WHEN r.relation_type = 'depends_on' THEN 1
+                           ELSE 2
+                         END,
+                         COALESCE(l.year_start, 9999) ASC,
+                         l.id ASC
+                """
+            ).fetchall()
+        finally:
+            conn.close()
+
+        for row in rows:
+            item = {
+                "literature_id": row["literature_id"],
+                "title": row["title"],
+                "relation_type": row["relation_type"],
+                "display_date": row["display_date"],
+                "source_url": (row["source_url"] or "").strip() or None,
+            }
+            lit_map.setdefault(row["entity_id"], []).append(item)
+        self._literature_map = lit_map
+
+    def get_related_literature(self, entity_id: str, limit: int = 10) -> List[Dict[str, Any]]:
+        """Return linked literature entities for a technical entity, prioritizing proposed_in."""
+        return list(self._literature_map.get(entity_id, [])[:limit])
 
     def search_entities(self, query: str, top_k: int = 5) -> List[Dict[str, Any]]:
         """Tool 1: BM25 lexical search over all indexed technical entities."""
@@ -302,32 +363,90 @@ class SQLiteGraphRAG:
         top_k: int = 5,
         include_lineage: bool = True,
         use_llm: bool = False,
+        strategy: str = DEFAULT_STRATEGY,
+        gate_threshold: Optional[float] = None,
     ) -> Dict[str, Any]:
-        """Run lightweight Tool-Calling Agent workflow: retrieve -> expand graph -> synthesize."""
+        """Run unified retrieval/abstention -> graph expansion -> synthesis workflow."""
         t0 = time.perf_counter()
         tool_trace: List[Dict[str, Any]] = []
 
-        # Step 1: Lexical retrieval
-        hits = self.search_entities(question, top_k=top_k)
+        # Step 1: Shared multi-strategy retrieval & calibrated abstention gate
+        retrieval = self.retriever.retrieve(
+            question,
+            strategy=strategy,
+            top_k=top_k,
+            gate_threshold=gate_threshold,
+        )
         tool_trace.append(
             {
                 "tool": "search_entities",
-                "input": {"query": question, "top_k": top_k},
-                "result_count": len(hits),
+                "input": {
+                    "query": question,
+                    "top_k": top_k,
+                    "strategy": retrieval.strategy,
+                    "abstained": retrieval.abstained,
+                    "gate_score": retrieval.gate_score,
+                    "gate_threshold": retrieval.gate_threshold,
+                },
+                "result_count": len(retrieval.items),
             }
         )
 
-        if not hits:
+        if retrieval.abstained or not retrieval.items:
             elapsed_ms = round((time.perf_counter() - t0) * 1000, 2)
+            if retrieval.gate_threshold is not None:
+                refusal_msg = (
+                    f"未在知识库中检索到足够相关的技术实体，已触发拒答保护"
+                    f"（策略：{retrieval.strategy}，相关性得分 {retrieval.gate_score} < 阈值 {retrieval.gate_threshold}，"
+                    f"原因：{retrieval.abstention_reason}）。"
+                    "请尝试使用 AI 技术演化相关具体概念提问（如 Transformer、XGBoost、ResNet、SVM）。"
+                )
+            else:
+                refusal_msg = (
+                    "未在知识库中检索到高度相关的技术实体，请尝试更换具体技术名称"
+                    "（如 Transformer、XGBoost、ResNet、SVM）。"
+                )
             return {
                 "question": question,
-                "mode": "extractive_fallback",
-                "answer": "未在知识库中检索到高度相关的技术实体，请尝试更换具体技术名称（如 Transformer、XGBoost、ResNet、SVM）。",
+                "mode": "abstained",
+                "answer": refusal_msg,
                 "citations": [],
                 "lineage": {},
                 "tool_trace": tool_trace,
                 "latency_ms": elapsed_ms,
+                "abstained": True,
+                "abstention_reason": retrieval.abstention_reason or "no_candidate",
+                "strategy": retrieval.strategy,
+                "gate_score": retrieval.gate_score,
+                "gate_threshold": retrieval.gate_threshold,
             }
+
+        hits: List[Dict[str, Any]] = []
+        for eid, score in retrieval.items:
+            doc = self.doc_map.get(eid)
+            if doc is None:
+                continue
+            related_lit = self.get_related_literature(doc.entity_id)
+            direct_url = (doc.source_url or "").strip() or None
+            primary_lit_url = next(
+                (item["source_url"] for item in related_lit if item.get("source_url")),
+                None,
+            )
+            hits.append(
+                {
+                    "entity_id": doc.entity_id,
+                    "name": doc.name,
+                    "entity_type": doc.entity_type,
+                    "display_date": doc.display_date,
+                    "domain_name": doc.domain_name,
+                    "score": round(float(score), 4),
+                    "problem_origin": doc.problem_origin,
+                    "core_mechanism": doc.core_mechanism,
+                    "known_bottlenecks": doc.known_bottlenecks,
+                    "source_url": direct_url or primary_lit_url,
+                    "related_literature": related_lit,
+                }
+            )
 
         # Step 2: Graph lineage + benchmark expansion on top entity
         primary = hits[0]
@@ -392,6 +511,12 @@ class SQLiteGraphRAG:
                 lines.append(
                     f"代表评测证据：{b0['dataset_or_env']} 上 {b0['metric_name']} = {b0['reported_value']}。"
                 )
+            if primary.get("related_literature"):
+                lit_parts = []
+                for lit in primary["related_literature"][:3]:
+                    url_part = f" ({lit['source_url']})" if lit.get("source_url") else ""
+                    lit_parts.append(f"{lit['title']} [{lit['relation_type']}]{url_part}")
+                lines.append(f"关联文献：{'；'.join(lit_parts)}。")
             answer_text = "\n".join(lines)
 
         citations = [
@@ -402,6 +527,7 @@ class SQLiteGraphRAG:
                 "display_date": h["display_date"],
                 "score": h["score"],
                 "source_url": h["source_url"],
+                "related_literature": h["related_literature"],
             }
             for h in hits
         ]
@@ -415,4 +541,9 @@ class SQLiteGraphRAG:
             "lineage": lineage,
             "tool_trace": tool_trace,
             "latency_ms": elapsed_ms,
+            "abstained": False,
+            "abstention_reason": None,
+            "strategy": retrieval.strategy,
+            "gate_score": retrieval.gate_score,
+            "gate_threshold": retrieval.gate_threshold,
         }
