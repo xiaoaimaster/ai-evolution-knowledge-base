@@ -1,0 +1,157 @@
+{
+  "dataset_name": "ai-evolution-knowledge-base-challenge",
+  "version": "1.0.0",
+  "description": "Compact independent challenge benchmark split into regression_probes (known P0 issues), dev (threshold/rule design), and holdout (locked blind evaluation). Kept strictly separate from the fixed 60-query regression set.",
+  "splits": {
+    "regression_probes": [
+      {
+        "id": "R01",
+        "category": "polite_natural_query",
+        "question": "请问 LightGBM 相比传统 GBDT 改进了什么？",
+        "expected_entity_ids": ["sys_lightgbm_2017"]
+      },
+      {
+        "id": "R02",
+        "category": "short_alias",
+        "question": "RAG",
+        "expected_entity_ids": ["model_rag_2020"]
+      },
+      {
+        "id": "R03",
+        "category": "short_alias_wrapped",
+        "question": "什么是 RAG？",
+        "expected_entity_ids": ["model_rag_2020"]
+      },
+      {
+        "id": "R04",
+        "category": "ambiguity_short_name",
+        "question": "Transformer",
+        "expected_entity_ids": ["arch_transformer_2017"]
+      },
+      {
+        "id": "R05",
+        "category": "homonym_version_negative",
+        "question": "React 19",
+        "expected_entity_ids": []
+      },
+      {
+        "id": "R06",
+        "category": "homonym_short_name",
+        "question": "ReAct",
+        "expected_entity_ids": ["paradigm_react_2022"]
+      }
+    ],
+    "dev": [
+      {
+        "id": "D01",
+        "category": "short_alias",
+        "question": "LoRA",
+        "expected_entity_ids": ["algo_lora_quant_2021"]
+      },
+      {
+        "id": "D02",
+        "category": "short_alias",
+        "question": "DPO",
+        "expected_entity_ids": ["paradigm_rlhf_dpo_2023"]
+      },
+      {
+        "id": "D03",
+        "category": "polite_natural_query",
+        "question": "麻烦问一下残差连接解决了深层网络什么问题？",
+        "expected_entity_ids": ["arch_resnet_2015"]
+      },
+      {
+        "id": "D04",
+        "category": "semantic_paraphrase",
+        "question": "大模型推理时怎么靠草稿模型加速生成但不改变输出分布？",
+        "expected_entity_ids": ["algo_speculative_decoding_2023"]
+      },
+      {
+        "id": "D05",
+        "category": "ambiguity_short_name",
+        "question": "BERT",
+        "expected_entity_ids": ["model_bert_2018"]
+      },
+      {
+        "id": "D06",
+        "category": "multi_entity",
+        "question": "从 CLIP 到 LLaVA 的多模态对齐演进涉及哪些节点？",
+        "expected_entity_ids": ["model_clip_2021", "model_llava_2023"]
+      },
+      {
+        "id": "D07",
+        "category": "hard_negative",
+        "question": "Vue 3.5 的响应式系统与 Svelte 5 Runes 细粒度信号有什么区别？",
+        "expected_entity_ids": []
+      },
+      {
+        "id": "D08",
+        "category": "hard_negative",
+        "question": "ElasticSearch 倒排索引分片与 Raft 选主机制如何配合？",
+        "expected_entity_ids": []
+      },
+      {
+        "id": "D09",
+        "category": "hard_negative",
+        "question": "Nginx 反向代理连接池与 HTTP/3 QUIC 拥塞控制参数怎么调？",
+        "expected_entity_ids": []
+      }
+    ],
+    "holdout": [
+      {
+        "id": "H01",
+        "category": "short_alias",
+        "question": "ViT",
+        "expected_entity_ids": ["model_vit_2020"]
+      },
+      {
+        "id": "H02",
+        "category": "short_alias",
+        "question": "QLoRA",
+        "expected_entity_ids": ["algo_lora_quant_2021"]
+      },
+      {
+        "id": "H03",
+        "category": "polite_natural_query",
+        "question": "能否解释下怎样在不重训权重的情况下用少量示例让模型适应新任务？",
+        "expected_entity_ids": ["model_gpt3_2020"]
+      },
+      {
+        "id": "H04",
+        "category": "semantic_paraphrase",
+        "question": "请介绍一下避免 KV 显存碎片化的分页管理方案",
+        "expected_entity_ids": ["sys_paged_attention_vllm_2023"]
+      },
+      {
+        "id": "H05",
+        "category": "version_alias",
+        "question": "GPT-3",
+        "expected_entity_ids": ["model_gpt3_2020"]
+      },
+      {
+        "id": "H06",
+        "category": "multi_entity",
+        "question": "潜空间扩散 LDM 与扩散变换器 DiT 之间是什么演化关系？",
+        "expected_entity_ids": ["model_ldm_sd_2022", "model_dit_2022"]
+      },
+      {
+        "id": "H07",
+        "category": "hard_negative",
+        "question": "PostgreSQL 17 的 VACUUM 内存管理与 WAL 逻辑复制槽故障转移怎么配置？",
+        "expected_entity_ids": []
+      },
+      {
+        "id": "H08",
+        "category": "hard_negative",
+        "question": "Terraform 多环境状态锁与 AWS IAM 最小权限策略如何编排？",
+        "expected_entity_ids": []
+      },
+      {
+        "id": "H09",
+        "category": "hard_negative",
+        "question": "Flutter 3.24 与 React 18 并发渲染在移动端列表滚动优化上的差异是什么？",
+        "expected_entity_ids": []
+      }
+    ]
+  }
+}

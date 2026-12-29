@@ -33,8 +33,8 @@
       "source_url_present_rate": 1.0,
       "citation_grounding_rate": 1.0,
       "latency_ms": {
-        "p50": 1.74,
-        "p95": 3.67
+        "p50": 1.61,
+        "p95": 2.85
       },
       "by_category": {
         "exact_technical": {
@@ -91,7 +91,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 216.3,
+          "latency_ms": 202.41,
           "diag": {
             "max_bm25": 31.8165
           }
@@ -117,7 +117,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.49,
+          "latency_ms": 1.21,
           "diag": {
             "max_bm25": 80.4622
           }
@@ -143,7 +143,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.32,
+          "latency_ms": 1.2,
           "diag": {
             "max_bm25": 53.908
           }
@@ -169,7 +169,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.69,
+          "latency_ms": 1.41,
           "diag": {
             "max_bm25": 157.9675
           }
@@ -195,7 +195,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.53,
+          "latency_ms": 1.35,
           "diag": {
             "max_bm25": 114.5528
           }
@@ -221,7 +221,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.42,
+          "latency_ms": 1.33,
           "diag": {
             "max_bm25": 132.0475
           }
@@ -247,7 +247,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.45,
+          "latency_ms": 1.46,
           "diag": {
             "max_bm25": 141.0196
           }
@@ -273,7 +273,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.62,
+          "latency_ms": 1.61,
           "diag": {
             "max_bm25": 136.7832
           }
@@ -299,7 +299,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.84,
+          "latency_ms": 1.9,
           "diag": {
             "max_bm25": 117.4783
           }
@@ -325,7 +325,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.8,
+          "latency_ms": 1.37,
           "diag": {
             "max_bm25": 90.0402
           }
@@ -351,7 +351,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.63,
+          "latency_ms": 1.37,
           "diag": {
             "max_bm25": 97.999
           }
@@ -377,7 +377,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.58,
+          "latency_ms": 1.6,
           "diag": {
             "max_bm25": 86.4153
           }
@@ -429,7 +429,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.19,
+          "latency_ms": 1.1,
           "diag": {
             "max_bm25": 158.5211
           }
@@ -455,7 +455,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.26,
+          "latency_ms": 1.14,
           "diag": {
             "max_bm25": 131.4583
           }
@@ -481,7 +481,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.22,
+          "latency_ms": 2.1,
           "diag": {
             "max_bm25": 124.2597
           }
@@ -507,7 +507,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.69,
+          "latency_ms": 2.18,
           "diag": {
             "max_bm25": 124.7687
           }
@@ -533,7 +533,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.7,
+          "latency_ms": 2.29,
           "diag": {
             "max_bm25": 106.1241
           }
@@ -559,7 +559,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.04,
+          "latency_ms": 2.94,
           "diag": {
             "max_bm25": 98.0775
           }
@@ -585,7 +585,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.45,
+          "latency_ms": 2.07,
           "diag": {
             "max_bm25": 81.4304
           }
@@ -611,7 +611,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.72,
+          "latency_ms": 2.55,
           "diag": {
             "max_bm25": 146.9386
           }
@@ -637,7 +637,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.05,
+          "latency_ms": 1.92,
           "diag": {
             "max_bm25": 141.8631
           }
@@ -663,7 +663,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.66,
+          "latency_ms": 2.4,
           "diag": {
             "max_bm25": 85.1925
           }
@@ -689,7 +689,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.58,
+          "latency_ms": 2.72,
           "diag": {
             "max_bm25": 106.2112
           }
@@ -717,7 +717,7 @@
           "recall5": 1.0,
           "mrr5": 0.5,
           "ndcg5": 0.7328,
-          "latency_ms": 2.38,
+          "latency_ms": 1.92,
           "diag": {
             "max_bm25": 96.0955
           }
@@ -743,7 +743,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.58,
+          "latency_ms": 2.76,
           "diag": {
             "max_bm25": 152.7242
           }
@@ -769,7 +769,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.54,
+          "latency_ms": 2.2,
           "diag": {
             "max_bm25": 105.3739
           }
@@ -796,7 +796,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.68,
+          "latency_ms": 2.19,
           "diag": {
             "max_bm25": 106.713
           }
@@ -822,7 +822,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.0,
+          "latency_ms": 1.86,
           "diag": {
             "max_bm25": 143.343
           }
@@ -848,7 +848,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.67,
+          "latency_ms": 2.39,
           "diag": {
             "max_bm25": 103.531
           }
@@ -874,7 +874,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.69,
+          "latency_ms": 2.03,
           "diag": {
             "max_bm25": 76.1541
           }
@@ -900,7 +900,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.09,
+          "latency_ms": 2.85,
           "diag": {
             "max_bm25": 189.5818
           }
@@ -926,7 +926,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.6,
+          "latency_ms": 2.51,
           "diag": {
             "max_bm25": 179.3372
           }
@@ -952,7 +952,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.46,
+          "latency_ms": 2.22,
           "diag": {
             "max_bm25": 98.0605
           }
@@ -978,7 +978,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.21,
+          "latency_ms": 2.09,
           "diag": {
             "max_bm25": 123.4413
           }
@@ -1007,7 +1007,7 @@
           "recall5": 0.25,
           "mrr5": 1.0,
           "ndcg5": 0.3904,
-          "latency_ms": 1.5,
+          "latency_ms": 1.35,
           "diag": {
             "max_bm25": 54.1112
           }
@@ -1036,7 +1036,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.9558,
-          "latency_ms": 1.92,
+          "latency_ms": 1.75,
           "diag": {
             "max_bm25": 107.4855
           }
@@ -1064,7 +1064,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.92,
+          "latency_ms": 1.85,
           "diag": {
             "max_bm25": 78.6553
           }
@@ -1091,7 +1091,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.55,
+          "latency_ms": 1.6,
           "diag": {
             "max_bm25": 134.8282
           }
@@ -1119,7 +1119,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.4,
+          "latency_ms": 1.72,
           "diag": {
             "max_bm25": 67.8237
           }
@@ -1147,7 +1147,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.9675,
-          "latency_ms": 1.51,
+          "latency_ms": 1.67,
           "diag": {
             "max_bm25": 66.2442
           }
@@ -1175,7 +1175,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.87,
+          "latency_ms": 1.81,
           "diag": {
             "max_bm25": 166.7378
           }
@@ -1203,7 +1203,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.65,
+          "latency_ms": 1.39,
           "diag": {
             "max_bm25": 115.345
           }
@@ -1232,7 +1232,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.58,
+          "latency_ms": 1.16,
           "diag": {
             "max_bm25": 95.3429
           }
@@ -1260,7 +1260,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.9675,
-          "latency_ms": 1.46,
+          "latency_ms": 1.02,
           "diag": {
             "max_bm25": 43.5174
           }
@@ -1287,7 +1287,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.74,
+          "latency_ms": 1.16,
           "diag": {
             "max_bm25": 121.1228
           }
@@ -1315,7 +1315,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.47,
+          "latency_ms": 1.6,
           "diag": {
             "max_bm25": 139.6348
           }
@@ -1344,7 +1344,7 @@
           "recall5": 0.75,
           "mrr5": 1.0,
           "ndcg5": 0.8319,
-          "latency_ms": 2.23,
+          "latency_ms": 1.91,
           "diag": {
             "max_bm25": 109.8984
           }
@@ -1373,7 +1373,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.93,
+          "latency_ms": 1.64,
           "diag": {
             "max_bm25": 141.0505
           }
@@ -1401,7 +1401,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.58,
+          "latency_ms": 1.44,
           "diag": {
             "max_bm25": 84.7175
           }
@@ -1420,7 +1420,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.43,
+          "latency_ms": 1.09,
           "diag": {
             "max_bm25": 18.5169
           }
@@ -1439,7 +1439,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.32,
+          "latency_ms": 1.14,
           "diag": {
             "max_bm25": 19.4868
           }
@@ -1458,7 +1458,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 0.65,
+          "latency_ms": 0.62,
           "diag": {
             "max_bm25": 11.6579
           }
@@ -1477,7 +1477,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.19,
+          "latency_ms": 1.18,
           "diag": {
             "max_bm25": 38.0452
           }
@@ -1496,7 +1496,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.64,
+          "latency_ms": 1.35,
           "diag": {
             "max_bm25": 25.6573
           }
@@ -1515,7 +1515,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 0.93,
+          "latency_ms": 0.81,
           "diag": {
             "max_bm25": 30.8599
           }
@@ -1534,7 +1534,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.68,
+          "latency_ms": 1.34,
           "diag": {
             "max_bm25": 17.7873
           }
@@ -1553,7 +1553,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.23,
+          "latency_ms": 1.0,
           "diag": {
             "max_bm25": 23.7408
           }
@@ -1572,7 +1572,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 0.92,
+          "latency_ms": 0.78,
           "diag": {
             "max_bm25": 20.941
           }
@@ -1591,7 +1591,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.69,
+          "latency_ms": 1.47,
           "diag": {
             "max_bm25": 22.8424
           }
@@ -1617,8 +1617,8 @@
       "source_url_present_rate": 1.0,
       "citation_grounding_rate": 1.0,
       "latency_ms": {
-        "p50": 1.9,
-        "p95": 3.31
+        "p50": 1.6,
+        "p95": 2.56
       },
       "by_category": {
         "exact_technical": {
@@ -1675,7 +1675,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.74,
+          "latency_ms": 1.39,
           "diag": {
             "max_bm25_graph": 31.8165
           }
@@ -1701,7 +1701,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.43,
+          "latency_ms": 1.19,
           "diag": {
             "max_bm25_graph": 85.3873
           }
@@ -1727,7 +1727,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.63,
+          "latency_ms": 1.19,
           "diag": {
             "max_bm25_graph": 58.4052
           }
@@ -1753,7 +1753,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.68,
+          "latency_ms": 1.59,
           "diag": {
             "max_bm25_graph": 168.6776
           }
@@ -1779,7 +1779,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.51,
+          "latency_ms": 1.52,
           "diag": {
             "max_bm25_graph": 126.82
           }
@@ -1805,7 +1805,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.48,
+          "latency_ms": 1.5,
           "diag": {
             "max_bm25_graph": 137.2914
           }
@@ -1831,7 +1831,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.6,
+          "latency_ms": 1.49,
           "diag": {
             "max_bm25_graph": 158.7349
           }
@@ -1857,7 +1857,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.68,
+          "latency_ms": 1.42,
           "diag": {
             "max_bm25_graph": 136.7832
           }
@@ -1883,7 +1883,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.68,
+          "latency_ms": 1.41,
           "diag": {
             "max_bm25_graph": 124.9909
           }
@@ -1909,7 +1909,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.27,
+          "latency_ms": 1.18,
           "diag": {
             "max_bm25_graph": 90.0402
           }
@@ -1935,7 +1935,7 @@
           "recall5": 1.0,
           "mrr5": 0.5,
           "ndcg5": 0.6309,
-          "latency_ms": 1.41,
+          "latency_ms": 1.96,
           "diag": {
             "max_bm25_graph": 100.2738
           }
@@ -1961,7 +1961,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.9,
+          "latency_ms": 1.71,
           "diag": {
             "max_bm25_graph": 86.4153
           }
@@ -1987,7 +1987,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.18,
+          "latency_ms": 1.51,
           "diag": {
             "max_bm25_graph": 130.7224
           }
@@ -2013,7 +2013,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.46,
+          "latency_ms": 1.02,
           "diag": {
             "max_bm25_graph": 173.9573
           }
@@ -2039,7 +2039,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.38,
+          "latency_ms": 1.07,
           "diag": {
             "max_bm25_graph": 131.4583
           }
@@ -2065,7 +2065,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.38,
+          "latency_ms": 2.04,
           "diag": {
             "max_bm25_graph": 132.3368
           }
@@ -2091,7 +2091,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.19,
+          "latency_ms": 2.11,
           "diag": {
             "max_bm25_graph": 124.7687
           }
@@ -2117,7 +2117,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.01,
+          "latency_ms": 2.29,
           "diag": {
             "max_bm25_graph": 127.0993
           }
@@ -2143,7 +2143,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.55,
+          "latency_ms": 2.56,
           "diag": {
             "max_bm25_graph": 98.0775
           }
@@ -2169,7 +2169,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.97,
+          "latency_ms": 1.84,
           "diag": {
             "max_bm25_graph": 97.593
           }
@@ -2195,7 +2195,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.55,
+          "latency_ms": 2.34,
           "diag": {
             "max_bm25_graph": 146.9386
           }
@@ -2221,7 +2221,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.04,
+          "latency_ms": 1.8,
           "diag": {
             "max_bm25_graph": 141.8631
           }
@@ -2247,7 +2247,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.53,
+          "latency_ms": 2.11,
           "diag": {
             "max_bm25_graph": 85.1925
           }
@@ -2273,7 +2273,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.89,
+          "latency_ms": 2.93,
           "diag": {
             "max_bm25_graph": 106.2112
           }
@@ -2301,7 +2301,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.906,
-          "latency_ms": 2.27,
+          "latency_ms": 2.11,
           "diag": {
             "max_bm25_graph": 126.062
           }
@@ -2327,7 +2327,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.79,
+          "latency_ms": 2.45,
           "diag": {
             "max_bm25_graph": 160.5716
           }
@@ -2353,7 +2353,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.5,
+          "latency_ms": 2.44,
           "diag": {
             "max_bm25_graph": 136.3902
           }
@@ -2380,7 +2380,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.63,
+          "latency_ms": 2.52,
           "diag": {
             "max_bm25_graph": 136.4068
           }
@@ -2406,7 +2406,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.86,
+          "latency_ms": 2.13,
           "diag": {
             "max_bm25_graph": 156.1292
           }
@@ -2432,7 +2432,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.31,
+          "latency_ms": 2.46,
           "diag": {
             "max_bm25_graph": 103.531
           }
@@ -2458,7 +2458,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.4,
+          "latency_ms": 2.22,
           "diag": {
             "max_bm25_graph": 85.5459
           }
@@ -2484,7 +2484,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.9,
+          "latency_ms": 2.56,
           "diag": {
             "max_bm25_graph": 200.4383
           }
@@ -2510,7 +2510,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.58,
+          "latency_ms": 2.12,
           "diag": {
             "max_bm25_graph": 209.1733
           }
@@ -2536,7 +2536,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.49,
+          "latency_ms": 2.13,
           "diag": {
             "max_bm25_graph": 98.0605
           }
@@ -2562,7 +2562,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.4,
+          "latency_ms": 2.56,
           "diag": {
             "max_bm25_graph": 123.4413
           }
@@ -2591,7 +2591,7 @@
           "recall5": 0.5,
           "mrr5": 1.0,
           "ndcg5": 0.5414,
-          "latency_ms": 1.64,
+          "latency_ms": 1.44,
           "diag": {
             "max_bm25_graph": 71.1759
           }
@@ -2620,7 +2620,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.9829,
-          "latency_ms": 2.08,
+          "latency_ms": 1.73,
           "diag": {
             "max_bm25_graph": 117.0669
           }
@@ -2648,7 +2648,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.4,
+          "latency_ms": 1.9,
           "diag": {
             "max_bm25_graph": 108.7941
           }
@@ -2675,7 +2675,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.02,
+          "latency_ms": 1.48,
           "diag": {
             "max_bm25_graph": 162.2906
           }
@@ -2703,7 +2703,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.59,
+          "latency_ms": 1.64,
           "diag": {
             "max_bm25_graph": 78.4539
           }
@@ -2731,7 +2731,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.8855,
-          "latency_ms": 1.5,
+          "latency_ms": 2.13,
           "diag": {
             "max_bm25_graph": 112.584
           }
@@ -2759,7 +2759,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.92,
+          "latency_ms": 2.02,
           "diag": {
             "max_bm25_graph": 200.4504
           }
@@ -2787,7 +2787,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.73,
+          "latency_ms": 1.6,
           "diag": {
             "max_bm25_graph": 143.0418
           }
@@ -2816,7 +2816,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.5,
+          "latency_ms": 1.36,
           "diag": {
             "max_bm25_graph": 95.3429
           }
@@ -2844,7 +2844,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.9675,
-          "latency_ms": 1.47,
+          "latency_ms": 1.08,
           "diag": {
             "max_bm25_graph": 68.3347
           }
@@ -2871,7 +2871,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.89,
+          "latency_ms": 1.23,
           "diag": {
             "max_bm25_graph": 147.04
           }
@@ -2899,7 +2899,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.02,
+          "latency_ms": 1.42,
           "diag": {
             "max_bm25_graph": 168.9835
           }
@@ -2928,7 +2928,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.9829,
-          "latency_ms": 2.16,
+          "latency_ms": 1.56,
           "diag": {
             "max_bm25_graph": 122.6593
           }
@@ -2957,7 +2957,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.84,
+          "latency_ms": 1.56,
           "diag": {
             "max_bm25_graph": 159.9576
           }
@@ -2985,7 +2985,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.48,
+          "latency_ms": 1.77,
           "diag": {
             "max_bm25_graph": 94.1791
           }
@@ -3004,7 +3004,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.11,
+          "latency_ms": 1.33,
           "diag": {
             "max_bm25_graph": 18.5169
           }
@@ -3023,7 +3023,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.07,
+          "latency_ms": 1.41,
           "diag": {
             "max_bm25_graph": 19.4868
           }
@@ -3042,7 +3042,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 0.81,
+          "latency_ms": 0.7,
           "diag": {
             "max_bm25_graph": 11.6579
           }
@@ -3061,7 +3061,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.3,
+          "latency_ms": 1.15,
           "diag": {
             "max_bm25_graph": 43.9933
           }
@@ -3080,7 +3080,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 2.03,
+          "latency_ms": 1.36,
           "diag": {
             "max_bm25_graph": 28.011
           }
@@ -3099,7 +3099,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.04,
+          "latency_ms": 0.82,
           "diag": {
             "max_bm25_graph": 30.8599
           }
@@ -3118,7 +3118,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.65,
+          "latency_ms": 1.28,
           "diag": {
             "max_bm25_graph": 17.7873
           }
@@ -3137,7 +3137,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.19,
+          "latency_ms": 0.96,
           "diag": {
             "max_bm25_graph": 30.6461
           }
@@ -3156,7 +3156,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.33,
+          "latency_ms": 0.79,
           "diag": {
             "max_bm25_graph": 25.4772
           }
@@ -3175,7 +3175,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 2.19,
+          "latency_ms": 1.61,
           "diag": {
             "max_bm25_graph": 22.8424
           }
@@ -3201,8 +3201,8 @@
       "source_url_present_rate": 1.0,
       "citation_grounding_rate": 1.0,
       "latency_ms": {
-        "p50": 2.57,
-        "p95": 3.8
+        "p50": 2.08,
+        "p95": 3.64
       },
       "by_category": {
         "exact_technical": {
@@ -3259,7 +3259,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.63,
+          "latency_ms": 2.09,
           "diag": {
             "max_dense": 0.5191
           }
@@ -3285,7 +3285,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.76,
+          "latency_ms": 2.44,
           "diag": {
             "max_dense": 0.6592
           }
@@ -3311,7 +3311,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.78,
+          "latency_ms": 1.95,
           "diag": {
             "max_dense": 0.6352
           }
@@ -3337,7 +3337,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.69,
+          "latency_ms": 1.97,
           "diag": {
             "max_dense": 0.7563
           }
@@ -3363,7 +3363,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.02,
+          "latency_ms": 1.79,
           "diag": {
             "max_dense": 0.7358
           }
@@ -3389,7 +3389,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.95,
+          "latency_ms": 1.66,
           "diag": {
             "max_dense": 0.7095
           }
@@ -3415,7 +3415,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.27,
+          "latency_ms": 1.78,
           "diag": {
             "max_dense": 0.782
           }
@@ -3441,7 +3441,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.23,
+          "latency_ms": 1.96,
           "diag": {
             "max_dense": 0.7531
           }
@@ -3467,7 +3467,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.0,
+          "latency_ms": 1.88,
           "diag": {
             "max_dense": 0.7402
           }
@@ -3493,7 +3493,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.88,
+          "latency_ms": 2.18,
           "diag": {
             "max_dense": 0.7466
           }
@@ -3519,7 +3519,7 @@
           "recall5": 1.0,
           "mrr5": 0.5,
           "ndcg5": 0.6309,
-          "latency_ms": 3.01,
+          "latency_ms": 2.08,
           "diag": {
             "max_dense": 0.6789
           }
@@ -3545,7 +3545,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.53,
+          "latency_ms": 2.28,
           "diag": {
             "max_dense": 0.72
           }
@@ -3571,7 +3571,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.91,
+          "latency_ms": 1.73,
           "diag": {
             "max_dense": 0.6593
           }
@@ -3597,7 +3597,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.93,
+          "latency_ms": 1.3,
           "diag": {
             "max_dense": 0.8014
           }
@@ -3623,7 +3623,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.96,
+          "latency_ms": 1.6,
           "diag": {
             "max_dense": 0.7132
           }
@@ -3649,7 +3649,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.96,
+          "latency_ms": 2.84,
           "diag": {
             "max_dense": 0.674
           }
@@ -3675,7 +3675,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.46,
+          "latency_ms": 3.5,
           "diag": {
             "max_dense": 0.631
           }
@@ -3701,7 +3701,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.47,
+          "latency_ms": 3.67,
           "diag": {
             "max_dense": 0.6434
           }
@@ -3727,7 +3727,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.34,
+          "latency_ms": 3.17,
           "diag": {
             "max_dense": 0.627
           }
@@ -3753,7 +3753,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.9,
+          "latency_ms": 2.15,
           "diag": {
             "max_dense": 0.5709
           }
@@ -3779,7 +3779,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.09,
+          "latency_ms": 2.47,
           "diag": {
             "max_dense": 0.6773
           }
@@ -3805,7 +3805,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.06,
+          "latency_ms": 2.08,
           "diag": {
             "max_dense": 0.724
           }
@@ -3831,7 +3831,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.78,
+          "latency_ms": 2.72,
           "diag": {
             "max_dense": 0.5496
           }
@@ -3857,7 +3857,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 4.15,
+          "latency_ms": 4.24,
           "diag": {
             "max_dense": 0.6019
           }
@@ -3885,9 +3885,9 @@
           "recall5": 1.0,
           "mrr5": 0.5,
           "ndcg5": 0.7328,
-          "latency_ms": 2.88,
+          "latency_ms": 2.55,
           "diag": {
-            "max_dense": 0.5972
+            "max_dense": 0.5986
           }
         },
         {
@@ -3911,7 +3911,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.29,
+          "latency_ms": 2.63,
           "diag": {
             "max_dense": 0.7074
           }
@@ -3937,7 +3937,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.24,
+          "latency_ms": 2.46,
           "diag": {
             "max_dense": 0.579
           }
@@ -3964,7 +3964,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.23,
+          "latency_ms": 3.64,
           "diag": {
             "max_dense": 0.6427
           }
@@ -3990,7 +3990,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.77,
+          "latency_ms": 3.34,
           "diag": {
             "max_dense": 0.7463
           }
@@ -4016,7 +4016,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.8,
+          "latency_ms": 3.39,
           "diag": {
             "max_dense": 0.5598
           }
@@ -4042,7 +4042,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.46,
+          "latency_ms": 2.93,
           "diag": {
             "max_dense": 0.5132
           }
@@ -4068,7 +4068,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 4.21,
+          "latency_ms": 3.33,
           "diag": {
             "max_dense": 0.7377
           }
@@ -4094,7 +4094,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.41,
+          "latency_ms": 2.68,
           "diag": {
             "max_dense": 0.7911
           }
@@ -4120,7 +4120,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.11,
+          "latency_ms": 2.55,
           "diag": {
             "max_dense": 0.7371
           }
@@ -4146,7 +4146,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.02,
+          "latency_ms": 2.74,
           "diag": {
             "max_dense": 0.6421
           }
@@ -4175,9 +4175,9 @@
           "recall5": 0.5,
           "mrr5": 1.0,
           "ndcg5": 0.6367,
-          "latency_ms": 2.32,
+          "latency_ms": 1.92,
           "diag": {
-            "max_dense": 0.5555
+            "max_dense": 0.5548
           }
         },
         {
@@ -4204,7 +4204,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.9829,
-          "latency_ms": 2.45,
+          "latency_ms": 2.2,
           "diag": {
             "max_dense": 0.5163
           }
@@ -4232,7 +4232,7 @@
           "recall5": 0.6667,
           "mrr5": 1.0,
           "ndcg5": 0.7039,
-          "latency_ms": 2.98,
+          "latency_ms": 2.76,
           "diag": {
             "max_dense": 0.5939
           }
@@ -4259,7 +4259,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.46,
+          "latency_ms": 2.04,
           "diag": {
             "max_dense": 0.7979
           }
@@ -4287,7 +4287,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.87,
+          "latency_ms": 1.81,
           "diag": {
             "max_dense": 0.6276
           }
@@ -4315,7 +4315,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.9675,
-          "latency_ms": 2.0,
+          "latency_ms": 1.73,
           "diag": {
             "max_dense": 0.5247
           }
@@ -4343,7 +4343,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.05,
+          "latency_ms": 2.35,
           "diag": {
             "max_dense": 0.6904
           }
@@ -4371,7 +4371,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.9675,
-          "latency_ms": 2.67,
+          "latency_ms": 1.97,
           "diag": {
             "max_dense": 0.7082
           }
@@ -4400,7 +4400,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.57,
+          "latency_ms": 1.89,
           "diag": {
             "max_dense": 0.6585
           }
@@ -4428,7 +4428,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.89,
+          "latency_ms": 1.87,
           "diag": {
             "max_dense": 0.6628
           }
@@ -4455,7 +4455,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.95,
+          "latency_ms": 2.01,
           "diag": {
             "max_dense": 0.7964
           }
@@ -4483,7 +4483,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.906,
-          "latency_ms": 2.14,
+          "latency_ms": 2.35,
           "diag": {
             "max_dense": 0.7575
           }
@@ -4512,7 +4512,7 @@
           "recall5": 0.75,
           "mrr5": 1.0,
           "ndcg5": 0.7537,
-          "latency_ms": 2.69,
+          "latency_ms": 2.49,
           "diag": {
             "max_dense": 0.646
           }
@@ -4541,7 +4541,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.02,
+          "latency_ms": 2.08,
           "diag": {
             "max_dense": 0.7775
           }
@@ -4569,7 +4569,7 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.21,
+          "latency_ms": 1.95,
           "diag": {
             "max_dense": 0.6285
           }
@@ -4588,7 +4588,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.83,
+          "latency_ms": 1.42,
           "diag": {
             "max_dense": 0.3586
           }
@@ -4607,7 +4607,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.93,
+          "latency_ms": 1.67,
           "diag": {
             "max_dense": 0.3369
           }
@@ -4626,7 +4626,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.27,
+          "latency_ms": 0.94,
           "diag": {
             "max_dense": 0.362
           }
@@ -4645,7 +4645,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.69,
+          "latency_ms": 1.58,
           "diag": {
             "max_dense": 0.4443
           }
@@ -4664,7 +4664,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.85,
+          "latency_ms": 1.68,
           "diag": {
             "max_dense": 0.3457
           }
@@ -4683,7 +4683,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.26,
+          "latency_ms": 1.37,
           "diag": {
             "max_dense": 0.428
           }
@@ -4702,7 +4702,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 2.71,
+          "latency_ms": 2.06,
           "diag": {
             "max_dense": 0.3524
           }
@@ -4721,7 +4721,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 2.09,
+          "latency_ms": 1.64,
           "diag": {
             "max_dense": 0.3231
           }
@@ -4740,7 +4740,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 1.56,
+          "latency_ms": 1.41,
           "diag": {
             "max_dense": 0.5467
           }
@@ -4759,7 +4759,7 @@
           ],
           "abstained": false,
           "abstention_correct": 0.0,
-          "latency_ms": 2.27,
+          "latency_ms": 2.0,
           "diag": {
             "max_dense": 0.3771
           }
@@ -4785,8 +4785,8 @@
       "source_url_present_rate": 1.0,
       "citation_grounding_rate": 1.0,
       "latency_ms": {
-        "p50": 2.73,
-        "p95": 4.2
+        "p50": 2.56,
+        "p95": 3.4
       },
       "by_category": {
         "exact_technical": {
@@ -4843,14 +4843,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.45,
+          "latency_ms": 2.59,
           "diag": {
             "top1_sparse": 0.2178,
             "top1_dense": 0.6813,
             "top1_bm25": 31.8165,
             "max_bm25": 31.8165,
             "max_sparse": 0.2178,
-            "max_dense": 0.6813
+            "max_dense": 0.6813,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "FlashAttention 如何在不改变数学结果的前提下减少显存读写"
           }
         },
         {
@@ -4874,14 +4877,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.23,
+          "latency_ms": 2.26,
           "diag": {
             "top1_sparse": 0.3246,
             "top1_dense": 0.8394,
             "top1_bm25": 80.4622,
             "max_bm25": 80.4622,
             "max_sparse": 0.3246,
-            "max_dense": 0.8394
+            "max_dense": 0.8394,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "MCP 模型上下文协议解决了什么集成痛点"
           }
         },
         {
@@ -4905,14 +4911,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.22,
+          "latency_ms": 2.14,
           "diag": {
             "top1_sparse": 0.3182,
             "top1_dense": 0.8059,
             "top1_bm25": 53.908,
             "max_bm25": 53.908,
             "max_sparse": 0.3182,
-            "max_dense": 0.8059
+            "max_dense": 0.8059,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "PagedAttention 和 vLLM 是如何优化大模型推理显存利用率的"
           }
         },
         {
@@ -4936,14 +4945,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.82,
+          "latency_ms": 2.31,
           "diag": {
             "top1_sparse": 0.4322,
             "top1_dense": 0.9309,
             "top1_bm25": 157.9675,
             "max_bm25": 157.9675,
             "max_sparse": 0.4322,
-            "max_dense": 0.9309
+            "max_dense": 0.9309,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "HNSW 分层可导航小世界图是如何实现高效向量近邻检索的"
           }
         },
         {
@@ -4967,14 +4979,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.61,
+          "latency_ms": 2.13,
           "diag": {
             "top1_sparse": 0.4653,
             "top1_dense": 0.8815,
             "top1_bm25": 114.5528,
             "max_bm25": 114.5528,
             "max_sparse": 0.4653,
-            "max_dense": 0.8815
+            "max_dense": 0.8815,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "Agent Harness 智能体运行脚手架包含哪些核心工程机制"
           }
         },
         {
@@ -4998,14 +5013,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.42,
+          "latency_ms": 1.95,
           "diag": {
             "top1_sparse": 0.4326,
             "top1_dense": 0.8586,
             "top1_bm25": 132.0475,
             "max_bm25": 132.0475,
             "max_sparse": 0.4326,
-            "max_dense": 0.8586
+            "max_dense": 0.8586,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "DeepSeek-V3 全栈工程主线在集群训练和部署上做了哪些优化"
           }
         },
         {
@@ -5029,14 +5047,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.56,
+          "latency_ms": 1.99,
           "diag": {
             "top1_sparse": 0.5024,
             "top1_dense": 0.9325,
             "top1_bm25": 141.0196,
             "max_bm25": 141.0196,
             "max_sparse": 0.5024,
-            "max_dense": 0.9325
+            "max_dense": 0.9325,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "ALCE 基准如何评测检索增强生成中的幻觉抑制与带引文生成"
           }
         },
         {
@@ -5060,14 +5081,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.68,
+          "latency_ms": 3.17,
           "diag": {
             "top1_sparse": 0.4509,
             "top1_dense": 0.9158,
             "top1_bm25": 136.7832,
             "max_bm25": 136.7832,
             "max_sparse": 0.4509,
-            "max_dense": 0.9158
+            "max_dense": 0.9158,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "LoRA 低秩适配与权重量化如何降低大模型微调和部署成本"
           }
         },
         {
@@ -5091,14 +5115,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.52,
+          "latency_ms": 2.6,
           "diag": {
             "top1_sparse": 0.4474,
             "top1_dense": 0.8978,
             "top1_bm25": 117.4783,
             "max_bm25": 117.4783,
             "max_sparse": 0.4474,
-            "max_dense": 0.8978
+            "max_dense": 0.8978,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "Mamba 选择性状态空间模型相比传统注意力机制有什么优势"
           }
         },
         {
@@ -5122,14 +5149,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.57,
+          "latency_ms": 2.16,
           "diag": {
             "top1_sparse": 0.4305,
             "top1_dense": 0.9168,
             "top1_bm25": 90.0402,
             "max_bm25": 90.0402,
             "max_sparse": 0.4305,
-            "max_dense": 0.9168
+            "max_dense": 0.9168,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "Speculative Decoding 投机采样怎样在不损精度前提下加速解码"
           }
         },
         {
@@ -5153,14 +5183,17 @@
           "recall5": 1.0,
           "mrr5": 0.5,
           "ndcg5": 0.6309,
-          "latency_ms": 2.42,
+          "latency_ms": 2.28,
           "diag": {
             "top1_sparse": 0.4294,
             "top1_dense": 0.8132,
             "top1_bm25": 86.6332,
             "max_bm25": 97.999,
             "max_sparse": 0.4294,
-            "max_dense": 0.835
+            "max_dense": 0.835,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "LongMemEval 基准从哪些维度评测智能体的跨会话长期记忆"
           }
         },
         {
@@ -5184,14 +5217,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.3,
+          "latency_ms": 2.93,
           "diag": {
             "top1_sparse": 0.3881,
             "top1_dense": 0.8986,
             "top1_bm25": 86.4153,
             "max_bm25": 86.4153,
             "max_sparse": 0.3881,
-            "max_dense": 0.8986
+            "max_dense": 0.8986,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "MemGPT 是如何借鉴操作系统虚拟内存来管理大模型上下文的"
           }
         },
         {
@@ -5215,14 +5251,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 1.97,
+          "latency_ms": 2.36,
           "diag": {
             "top1_sparse": 0.3964,
             "top1_dense": 0.8008,
             "top1_bm25": 122.0665,
             "max_bm25": 122.0665,
             "max_sparse": 0.3964,
-            "max_dense": 0.8008
+            "max_dense": 0.8008,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "MYCIN 专家系统如何用确定性因子处理医疗诊断中的不确定性"
           }
         },
         {
@@ -5246,14 +5285,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.36,
+          "latency_ms": 2.51,
           "diag": {
             "top1_sparse": 0.513,
             "top1_dense": 0.9566,
             "top1_bm25": 158.5211,
             "max_bm25": 158.5211,
             "max_sparse": 0.513,
-            "max_dense": 0.9566
+            "max_dense": 0.9566,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "3D Gaussian Splatting 如何实现实时辐射场光栅化渲染"
           }
         },
         {
@@ -5277,14 +5319,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.48,
+          "latency_ms": 2.44,
           "diag": {
             "top1_sparse": 0.4274,
             "top1_dense": 0.8671,
             "top1_bm25": 131.4583,
             "max_bm25": 131.4583,
             "max_sparse": 0.4274,
-            "max_dense": 0.8671
+            "max_dense": 0.8671,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "Sparse Autoencoder 稀疏自编码器在机制可解释性中起什么作用"
           }
         },
         {
@@ -5308,14 +5353,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.41,
+          "latency_ms": 3.21,
           "diag": {
             "top1_sparse": 0.3578,
             "top1_dense": 0.8442,
             "top1_bm25": 124.2597,
             "max_bm25": 124.2597,
             "max_sparse": 0.3578,
-            "max_dense": 0.8442
+            "max_dense": 0.8442,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "不用每次换任务都重新收集标注数据微调权重，只在提示词里给几个示例就能干活的是什么范式"
           }
         },
         {
@@ -5339,14 +5387,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.94,
+          "latency_ms": 3.16,
           "diag": {
             "top1_sparse": 0.318,
             "top1_dense": 0.7996,
             "top1_bm25": 124.7687,
             "max_bm25": 124.7687,
             "max_sparse": 0.318,
-            "max_dense": 0.7996
+            "max_dense": 0.7996,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "大模型只靠内部自言自语推理很容易把错误放大，怎么把思考步骤和调用外部环境观察交替起来"
           }
         },
         {
@@ -5370,14 +5421,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 4.14,
+          "latency_ms": 3.08,
           "diag": {
             "top1_sparse": 0.3189,
             "top1_dense": 0.8181,
             "top1_bm25": 106.1241,
             "max_bm25": 106.1241,
             "max_sparse": 0.3189,
-            "max_dense": 0.8181
+            "max_dense": 0.8181,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "把模型能力拆成外挂知识库与参数记忆两部分，先检索实时事实再生成回答以减少胡说八道的方法"
           }
         },
         {
@@ -5401,14 +5455,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 4.64,
+          "latency_ms": 3.4,
           "diag": {
             "top1_sparse": 0.3232,
             "top1_dense": 0.7906,
             "top1_bm25": 98.0775,
             "max_bm25": 98.0775,
             "max_sparse": 0.3232,
-            "max_dense": 0.7906
+            "max_dense": 0.7906,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "深层网络层数一多梯度传不下去甚至训练退化，靠恒等跳跃连接把输入直接加到输出上的是哪种网络"
           }
         },
         {
@@ -5432,14 +5489,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.73,
+          "latency_ms": 2.73,
           "diag": {
             "top1_sparse": 0.2447,
             "top1_dense": 0.7465,
             "top1_bm25": 81.4304,
             "max_bm25": 81.4304,
             "max_sparse": 0.2447,
-            "max_dense": 0.7465
+            "max_dense": 0.7465,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "不用写死每个客户端连接 GitHub 和数据库的胶水代码，号称 AI 领域 USB-C 的统一接口标准"
           }
         },
         {
@@ -5463,14 +5523,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.77,
+          "latency_ms": 2.82,
           "diag": {
             "top1_sparse": 0.3343,
             "top1_dense": 0.8621,
             "top1_bm25": 146.9386,
             "max_bm25": 146.9386,
             "max_sparse": 0.3343,
-            "max_dense": 0.8621
+            "max_dense": 0.8621,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "千万级高维向量做暴力余弦扫描太慢，借鉴跳表多层高速路思路加快近似近邻查找的是什么索引结构"
           }
         },
         {
@@ -5494,14 +5557,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.66,
+          "latency_ms": 2.25,
           "diag": {
             "top1_sparse": 0.402,
             "top1_dense": 0.8973,
             "top1_bm25": 141.8631,
             "max_bm25": 141.8631,
             "max_sparse": 0.402,
-            "max_dense": 0.8973
+            "max_dense": 0.8973,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "在真实电脑桌面环境中评测智能体操作软件、浏览器和文件系统的基准叫什么"
           }
         },
         {
@@ -5525,14 +5591,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.55,
+          "latency_ms": 3.08,
           "diag": {
             "top1_sparse": 0.2513,
             "top1_dense": 0.7102,
             "top1_bm25": 85.1925,
             "max_bm25": 85.1925,
             "max_sparse": 0.2513,
-            "max_dense": 0.7102
+            "max_dense": 0.7102,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "通过让一个小模型快速起草多个 token、再由大模型一次并行校验接受来提速的技术"
           }
         },
         {
@@ -5556,14 +5625,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 4.2,
+          "latency_ms": 3.7,
           "diag": {
             "top1_sparse": 0.2598,
             "top1_dense": 0.7862,
             "top1_bm25": 106.2112,
             "max_bm25": 106.2112,
             "max_sparse": 0.2598,
-            "max_dense": 0.7862
+            "max_dense": 0.7862,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "不断拿模型自己生成的数据去训练下一代模型，导致分布尾部长尾信息丢失、输出越来越退化是什么现象"
           }
         },
         {
@@ -5589,14 +5661,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.906,
-          "latency_ms": 2.98,
+          "latency_ms": 3.33,
           "diag": {
-            "top1_sparse": 0.2607,
-            "top1_dense": 0.75,
+            "top1_sparse": 0.2663,
+            "top1_dense": 0.7513,
             "top1_bm25": 93.1102,
             "max_bm25": 96.0955,
-            "max_sparse": 0.2607,
-            "max_dense": 0.7798
+            "max_sparse": 0.2663,
+            "max_dense": 0.7788,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "在聊天间隙趁用户不在线时，后台偷偷整理历史记忆、核对原文并纠正错误记忆的机制"
           }
         },
         {
@@ -5620,14 +5695,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 4.0,
+          "latency_ms": 3.34,
           "diag": {
             "top1_sparse": 0.3619,
             "top1_dense": 0.8935,
             "top1_bm25": 152.7242,
             "max_bm25": 152.7242,
             "max_sparse": 0.3619,
-            "max_dense": 0.8935
+            "max_dense": 0.8935,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "把工具说明书和工作流封装成模块化技能包，按需渐进加载避免一次性塞爆上下文的是什么设计"
           }
         },
         {
@@ -5651,14 +5729,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.2,
+          "latency_ms": 2.8,
           "diag": {
             "top1_sparse": 0.281,
             "top1_dense": 0.7395,
             "top1_bm25": 105.3739,
             "max_bm25": 105.3739,
             "max_sparse": 0.281,
-            "max_dense": 0.745
+            "max_dense": 0.745,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "限制智能体在隔离环境里执行命令，并在删文件、外部写入前强制人类审批确认的工程护栏"
           }
         },
         {
@@ -5683,14 +5764,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 4.37,
+          "latency_ms": 2.98,
           "diag": {
             "top1_sparse": 0.3087,
             "top1_dense": 0.8225,
             "top1_bm25": 106.713,
             "max_bm25": 106.713,
             "max_sparse": 0.3087,
-            "max_dense": 0.8225
+            "max_dense": 0.8225,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "用客观可自动判对错的数学和代码测试结果当奖励信号做强化学习，让模型涌现长推理链的范式"
           }
         },
         {
@@ -5714,14 +5798,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.38,
+          "latency_ms": 2.99,
           "diag": {
             "top1_sparse": 0.45,
             "top1_dense": 0.9059,
             "top1_bm25": 143.343,
             "max_bm25": 143.343,
             "max_sparse": 0.45,
-            "max_dense": 0.9059
+            "max_dense": 0.9059,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "随机对照现场实验实测开源开发者使用 AI 编程工具到底有没有变快、反而耗时增加的研究是哪个"
           }
         },
         {
@@ -5745,14 +5832,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 4.0,
+          "latency_ms": 4.19,
           "diag": {
             "top1_sparse": 0.2179,
             "top1_dense": 0.7439,
             "top1_bm25": 103.531,
             "max_bm25": 103.531,
             "max_sparse": 0.2179,
-            "max_dense": 0.7439
+            "max_dense": 0.7439,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "把图像切成小块当成词元序列，直接用标准注意力机制统一处理视觉任务而不依赖卷积的是哪个模型"
           }
         },
         {
@@ -5776,14 +5866,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.53,
+          "latency_ms": 3.23,
           "diag": {
             "top1_sparse": 0.2273,
             "top1_dense": 0.6671,
             "top1_bm25": 76.1541,
             "max_bm25": 76.1541,
             "max_sparse": 0.2273,
-            "max_dense": 0.6671
+            "max_dense": 0.6671,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "把文本描述和图片映射到同一个向量空间，通过对比学习实现零样本图文匹配的代表模型"
           }
         },
         {
@@ -5807,14 +5900,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 4.13,
+          "latency_ms": 2.97,
           "diag": {
             "top1_sparse": 0.463,
             "top1_dense": 0.8857,
             "top1_bm25": 189.5818,
             "max_bm25": 189.5818,
             "max_sparse": 0.463,
-            "max_dense": 0.8857
+            "max_dense": 0.8857,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "每轮训练一棵新浅树去拟合当前损失函数的负梯度残差，逐步累加提升预测精度的树集成方法"
           }
         },
         {
@@ -5838,14 +5934,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.96,
+          "latency_ms": 2.74,
           "diag": {
             "top1_sparse": 0.505,
             "top1_dense": 0.9451,
             "top1_bm25": 179.3372,
             "max_bm25": 179.3372,
             "max_sparse": 0.505,
-            "max_dense": 0.9451
+            "max_dense": 0.9451,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "用已走真实代价加上到终点的乐观启发式估计来引导最短路径搜索、避免盲目扩散的经典算法"
           }
         },
         {
@@ -5869,14 +5968,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.8,
+          "latency_ms": 3.28,
           "diag": {
             "top1_sparse": 0.4208,
             "top1_dense": 0.9075,
             "top1_bm25": 98.0605,
             "max_bm25": 98.0605,
             "max_sparse": 0.4208,
-            "max_dense": 0.9075
+            "max_dense": 0.9075,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "把生成器和判别器放到零和博弈里互相较量，逼着模型学会合成逼真样本的生成模型叫什么"
           }
         },
         {
@@ -5900,14 +6002,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.38,
+          "latency_ms": 3.08,
           "diag": {
             "top1_sparse": 0.3384,
             "top1_dense": 0.8056,
             "top1_bm25": 123.4413,
             "max_bm25": 123.4413,
             "max_sparse": 0.3384,
-            "max_dense": 0.8056
+            "max_dense": 0.8056,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "在工厂流水线上做表面瑕疵异常检测，只用正常样本特征库做近邻比对的工业视觉基准与方法"
           }
         },
         {
@@ -5934,14 +6039,17 @@
           "recall5": 0.5,
           "mrr5": 1.0,
           "ndcg5": 0.6367,
-          "latency_ms": 2.51,
+          "latency_ms": 2.8,
           "diag": {
-            "top1_sparse": 0.2399,
-            "top1_dense": 0.7254,
+            "top1_sparse": 0.2436,
+            "top1_dense": 0.7224,
             "top1_bm25": 54.1112,
             "max_bm25": 54.1112,
-            "max_sparse": 0.2399,
-            "max_dense": 0.7254
+            "max_sparse": 0.2436,
+            "max_dense": 0.7224,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "从 RNN、LSTM 到 Seq2Seq 注意力再到 Transformer，序列建模演进的关键节点"
           }
         },
         {
@@ -5968,14 +6076,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.63,
+          "latency_ms": 2.73,
           "diag": {
             "top1_sparse": 0.2755,
             "top1_dense": 0.646,
             "top1_bm25": 107.4855,
             "max_bm25": 107.4855,
             "max_sparse": 0.2755,
-            "max_dense": 0.646
+            "max_dense": 0.646,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "RAG 体系中，基础 RAG、语义分块与元数据过滤、GraphRAG 和引文幻觉抑制分别解决什么问题"
           }
         },
         {
@@ -6001,14 +6112,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.05,
+          "latency_ms": 2.57,
           "diag": {
             "top1_sparse": 0.2654,
             "top1_dense": 0.5753,
             "top1_bm25": 78.6553,
             "max_bm25": 78.6553,
             "max_sparse": 0.3092,
-            "max_dense": 0.7473
+            "max_dense": 0.7473,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "大模型后训练从指令微调 SFT、偏好对齐 RLHF/DPO 到推理时计算扩展是如何演进的"
           }
         },
         {
@@ -6033,14 +6147,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.54,
+          "latency_ms": 2.56,
           "diag": {
             "top1_sparse": 0.523,
             "top1_dense": 0.9459,
             "top1_bm25": 134.8282,
             "max_bm25": 134.8282,
             "max_sparse": 0.523,
-            "max_dense": 0.9459
+            "max_dense": 0.9459,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "目标检测从两阶段 Faster R-CNN 到单阶段实时检测 YOLO 的核心思路差异"
           }
         },
         {
@@ -6066,14 +6183,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.76,
+          "latency_ms": 2.37,
           "diag": {
             "top1_sparse": 0.2959,
             "top1_dense": 0.7584,
             "top1_bm25": 60.7763,
             "max_bm25": 67.8237,
             "max_sparse": 0.3614,
-            "max_dense": 0.8084
+            "max_dense": 0.8084,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "梯度提升树从 GBDT 演进到 XGBoost 和 LightGBM 做了哪些工程与算法加速"
           }
         },
         {
@@ -6099,14 +6219,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.9675,
-          "latency_ms": 2.5,
+          "latency_ms": 2.26,
           "diag": {
             "top1_sparse": 0.2688,
             "top1_dense": 0.6625,
             "top1_bm25": 65.0413,
             "max_bm25": 66.2442,
             "max_sparse": 0.2688,
-            "max_dense": 0.6625
+            "max_dense": 0.6625,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "智能体工具调用生态中，Function Calling、MCP 协议与 Agent Skills 各自承担什么层次的职责"
           }
         },
         {
@@ -6132,14 +6255,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.9675,
-          "latency_ms": 3.93,
+          "latency_ms": 2.29,
           "diag": {
             "top1_sparse": 0.4129,
             "top1_dense": 0.8399,
             "top1_bm25": 166.7378,
             "max_bm25": 166.7378,
             "max_sparse": 0.4129,
-            "max_dense": 0.8399
+            "max_dense": 0.8399,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "智能体记忆架构如何划分短期工作记忆、跨会话长期记忆和后台记忆整理"
           }
         },
         {
@@ -6165,14 +6291,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 3.43,
+          "latency_ms": 2.12,
           "diag": {
             "top1_sparse": 0.4175,
             "top1_dense": 0.8647,
             "top1_bm25": 115.345,
             "max_bm25": 115.345,
             "max_sparse": 0.4175,
-            "max_dense": 0.8647
+            "max_dense": 0.8647,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "视觉语言模型从 CLIP 图文对齐到 BLIP-2 和 LLaVA 视觉指令微调是怎么衔接的"
           }
         },
         {
@@ -6199,14 +6328,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.36,
+          "latency_ms": 2.0,
           "diag": {
             "top1_sparse": 0.3792,
             "top1_dense": 0.8088,
             "top1_bm25": 95.3429,
             "max_bm25": 95.3429,
             "max_sparse": 0.3792,
-            "max_dense": 0.8088
+            "max_dense": 0.8088,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "扩散生成模型从 DDPM、潜空间 Stable Diffusion 到 DiT 和 Flow Matching 的演进脉络"
           }
         },
         {
@@ -6232,14 +6364,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.34,
+          "latency_ms": 1.76,
           "diag": {
             "top1_sparse": 0.2646,
             "top1_dense": 0.8772,
             "top1_bm25": 43.5174,
             "max_bm25": 43.5174,
             "max_sparse": 0.2646,
-            "max_dense": 0.8772
+            "max_dense": 0.8772,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "具身智能 VLA 模型从 RT-2 到 OpenVLA 和 pi0.5 经历了哪些升级"
           }
         },
         {
@@ -6264,14 +6399,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.58,
+          "latency_ms": 2.25,
           "diag": {
             "top1_sparse": 0.4978,
             "top1_dense": 0.9571,
             "top1_bm25": 117.8055,
             "max_bm25": 121.1228,
             "max_sparse": 0.4978,
-            "max_dense": 0.9571
+            "max_dense": 0.9571,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "神经辐射场 NeRF 和 3D Gaussian Splatting 在三维重建与渲染速度上有什么区别"
           }
         },
         {
@@ -6297,14 +6435,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 0.906,
-          "latency_ms": 2.86,
+          "latency_ms": 2.76,
           "diag": {
             "top1_sparse": 0.4767,
             "top1_dense": 0.9087,
             "top1_bm25": 139.6348,
             "max_bm25": 139.6348,
             "max_sparse": 0.4767,
-            "max_dense": 0.9087
+            "max_dense": 0.9087,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "信息检索从经典词法 BM25 到 HNSW 向量索引和 Meta Andromeda 个性化检索引擎是如何发展的"
           }
         },
         {
@@ -6338,7 +6479,10 @@
             "top1_bm25": 109.8984,
             "max_bm25": 109.8984,
             "max_sparse": 0.3849,
-            "max_dense": 0.7866
+            "max_dense": 0.7866,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "早期符号 AI 从逻辑理论机、归结原理到 MYCIN 和 R1/XCON 生产级专家系统的发展过程"
           }
         },
         {
@@ -6365,14 +6509,17 @@
           "recall5": 0.75,
           "mrr5": 1.0,
           "ndcg5": 0.7877,
-          "latency_ms": 2.93,
+          "latency_ms": 2.73,
           "diag": {
             "top1_sparse": 0.4749,
             "top1_dense": 0.9404,
             "top1_bm25": 141.0505,
             "max_bm25": 141.0505,
             "max_sparse": 0.4749,
-            "max_dense": 0.9404
+            "max_dense": 0.9404,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "Agent Harness 脚手架里，上下文工程、沙盒权限门控与错误重试护栏分别管什么"
           }
         },
         {
@@ -6398,14 +6545,17 @@
           "recall5": 1.0,
           "mrr5": 1.0,
           "ndcg5": 1.0,
-          "latency_ms": 2.45,
+          "latency_ms": 2.37,
           "diag": {
             "top1_sparse": 0.3475,
             "top1_dense": 0.7798,
             "top1_bm25": 84.7175,
             "max_bm25": 84.7175,
             "max_sparse": 0.3475,
-            "max_dense": 0.7798
+            "max_dense": 0.7798,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "大规模分布式训练从 DistBelief、Megatron-LM 到 DeepSeek-V3 全栈训练主线是如何演进的"
           }
         },
         {
@@ -6416,14 +6566,17 @@
           "retrieved": [],
           "abstained": true,
           "abstention_correct": 1.0,
-          "latency_ms": 2.32,
+          "latency_ms": 2.18,
           "diag": {
             "top1_sparse": 0.1167,
             "top1_dense": 0.4889,
             "top1_bm25": 18.5169,
             "max_bm25": 18.5169,
             "max_sparse": 0.1167,
-            "max_dense": 0.4889
+            "max_dense": 0.4889,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "如何配置 Kubernetes Ingress Nginx 的 HTTPS 证书自动续期与限流策略"
           }
         },
         {
@@ -6434,14 +6587,17 @@
           "retrieved": [],
           "abstained": true,
           "abstention_correct": 1.0,
-          "latency_ms": 2.68,
+          "latency_ms": 2.41,
           "diag": {
             "top1_sparse": 0.0749,
             "top1_dense": 0.3642,
             "top1_bm25": 19.4868,
             "max_bm25": 19.4868,
             "max_sparse": 0.093,
-            "max_dense": 0.4683
+            "max_dense": 0.4683,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "Redis Cluster 集群在做主从切换和哈希槽迁移时如何避免脑裂"
           }
         },
         {
@@ -6452,14 +6608,17 @@
           "retrieved": [],
           "abstained": true,
           "abstention_correct": 1.0,
-          "latency_ms": 1.79,
+          "latency_ms": 1.66,
           "diag": {
             "top1_sparse": 0.0762,
             "top1_dense": 0.508,
             "top1_bm25": 9.8344,
             "max_bm25": 11.6579,
             "max_sparse": 0.0762,
-            "max_dense": 0.5176
+            "max_dense": 0.5176,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "MySQL InnoDB 的 MVCC ReadView 与间隙锁如何防止幻读"
           }
         },
         {
@@ -6470,14 +6629,17 @@
           "retrieved": [],
           "abstained": true,
           "abstention_correct": 1.0,
-          "latency_ms": 2.42,
+          "latency_ms": 2.28,
           "diag": {
             "top1_sparse": 0.1353,
             "top1_dense": 0.6107,
             "top1_bm25": 38.0452,
             "max_bm25": 38.0452,
             "max_sparse": 0.1353,
-            "max_dense": 0.6107
+            "max_dense": 0.6107,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "Kafka ISR 副本同步机制和消费者组 Rebalance 协议的具体步骤"
           }
         },
         {
@@ -6488,14 +6650,17 @@
           "retrieved": [],
           "abstained": true,
           "abstention_correct": 1.0,
-          "latency_ms": 3.17,
+          "latency_ms": 2.2,
           "diag": {
             "top1_sparse": 0.0915,
             "top1_dense": 0.4633,
             "top1_bm25": 23.3488,
             "max_bm25": 25.6573,
             "max_sparse": 0.1222,
-            "max_dense": 0.486
+            "max_dense": 0.486,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "2026 年沪深 300 指数成分股半年定期调整的具体市值门槛"
           }
         },
         {
@@ -6506,14 +6671,17 @@
           "retrieved": [],
           "abstained": true,
           "abstention_correct": 1.0,
-          "latency_ms": 2.2,
+          "latency_ms": 1.6,
           "diag": {
             "top1_sparse": 0.1284,
             "top1_dense": 0.5893,
             "top1_bm25": 30.8599,
             "max_bm25": 30.8599,
             "max_sparse": 0.1367,
-            "max_dense": 0.5893
+            "max_dense": 0.5893,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "React 19 Server Actions 与 Next.js App Router 缓存失效怎么配合使用"
           }
         },
         {
@@ -6524,14 +6692,17 @@
           "retrieved": [],
           "abstained": true,
           "abstention_correct": 1.0,
-          "latency_ms": 2.53,
+          "latency_ms": 2.07,
           "diag": {
             "top1_sparse": 0.0964,
             "top1_dense": 0.4903,
             "top1_bm25": 17.4128,
             "max_bm25": 17.7873,
             "max_sparse": 0.1161,
-            "max_dense": 0.4903
+            "max_dense": 0.4903,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "中国民法典中关于房屋租赁合同优先购买权的行使期限是多久"
           }
         },
         {
@@ -6542,14 +6713,17 @@
           "retrieved": [],
           "abstained": true,
           "abstention_correct": 1.0,
-          "latency_ms": 2.46,
+          "latency_ms": 2.01,
           "diag": {
             "top1_sparse": 0.0958,
             "top1_dense": 0.4445,
             "top1_bm25": 23.7408,
             "max_bm25": 23.7408,
             "max_sparse": 0.1031,
-            "max_dense": 0.4592
+            "max_dense": 0.4592,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "Go 语言 GMP 调度器中 work stealing 和系统调用阻塞的切换细节"
           }
         },
         {
@@ -6560,14 +6734,17 @@
           "retrieved": [],
           "abstained": true,
           "abstention_correct": 1.0,
-          "latency_ms": 2.16,
+          "latency_ms": 1.87,
           "diag": {
             "top1_sparse": 0.1539,
             "top1_dense": 0.7581,
             "top1_bm25": 12.1447,
             "max_bm25": 20.941,
             "max_sparse": 0.1539,
-            "max_dense": 0.7581
+            "max_dense": 0.7581,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "Spring Boot 3 集成 Spring Security OAuth2 Resource Server 如何自定义 JWT 校验"
           }
         },
         {
@@ -6578,14 +6755,17 @@
           "retrieved": [],
           "abstained": true,
           "abstention_correct": 1.0,
-          "latency_ms": 2.73,
+          "latency_ms": 2.25,
           "diag": {
             "top1_sparse": 0.11,
             "top1_dense": 0.5208,
             "top1_bm25": 22.8424,
             "max_bm25": 22.8424,
             "max_sparse": 0.11,
-            "max_dense": 0.5208
+            "max_dense": 0.5208,
+            "exact_alias_hit": false,
+            "version_conflict": false,
+            "q_core": "手冲咖啡中浅烘耶加雪菲的理想水温、研磨度与三段式注水比例是多少"
           }
         }
       ]

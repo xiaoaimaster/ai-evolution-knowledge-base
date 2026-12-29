@@ -5,6 +5,7 @@ __pycache__
 .pytest_cache
 reports
 frontier-radar/runs
+knowledge-base/.chroma
 *.zip
 eval
 tests

@@ -3,6 +3,7 @@ __pycache__/
 .DS_Store
 .env
 knowledge-base/ai_knowledge.db
+knowledge-base/.chroma/
 knowledge-base/AI技术演化知识库_2026增量完整版.html
 knowledge-base/rebuilt/
 knowledge-base/.kb-*/

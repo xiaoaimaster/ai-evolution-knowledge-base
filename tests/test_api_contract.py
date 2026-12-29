@@ -309,3 +309,32 @@ def test_rag_query_citations_include_linked_literature_urls():
     assert len(first["related_literature"]) >= 1
     assert first["related_literature"][0]["relation_type"] == "proposed_in"
     assert "关联文献：" in body["answer"]
+
+
+# ---------------------------------------------------------------------------
+# 7. P1-1 Alias, Short-Query, Polite-Wrapper & Version Disambiguation Probes
+# ---------------------------------------------------------------------------
+CHALLENGE_PATH = REPO_ROOT / "eval" / "eval_challenge.json"
+
+
+def _load_regression_probes() -> list[tuple[str, str, list[str]]]:
+    splits = json.loads(CHALLENGE_PATH.read_text(encoding="utf-8"))["splits"]
+    return [(q["id"], q["question"], q["expected_entity_ids"]) for q in splits["regression_probes"]]
+
+
+@pytest.mark.parametrize("qid,question,expected_ids", _load_regression_probes())
+def test_p1_regression_probes(qid: str, question: str, expected_ids: list[str]):
+    resp = api_post(
+        "/api/v1/rag/query",
+        {"question": question, "top_k": 5, "include_lineage": True, "use_llm": False},
+    )
+    assert resp.status_code == 200, qid
+    body = resp.json()
+    if not expected_ids:
+        assert body["abstained"] is True, f"{qid} ({question}) should abstain, got {body['citations']}"
+        assert body["citations"] == []
+    else:
+        assert body["abstained"] is False, f"{qid} ({question}) falsely abstained: {body['abstention_reason']}"
+        assert body["citations"][0]["entity_id"] in expected_ids, (
+            f"{qid} ({question}) expected top1 in {expected_ids}, got {[c['entity_id'] for c in body['citations'][:3]]}"
+        )
